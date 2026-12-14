@@ -1,5 +1,7 @@
 """Snapshot-bound review, conservative repair proposals, and regression evidence."""
 import copy
+import os
+import stat
 from pathlib import Path
 import tempfile
 from engine import (snapshot, plan, run, execute, normalize_path, profile_names,
@@ -139,6 +141,30 @@ def repair_proposal(root,cfg,artifact,output):
             'notice':'Review before replacement and compare the source hash again. Full project checks and release attestations must be rerun after applying.'}
 
 
+def _proposal_path(value):
+    """Allow expanded Windows short directory names, not symlinks or traversal."""
+    path = Path(value)
+    error = 'use a canonical proposal path without symlink aliases or parent traversal'
+    if '..' in path.parts:
+        raise ValueError(error)
+    path = path.absolute()
+    resolved = path.resolve()
+    if path == resolved:
+        return resolved
+    # Windows TEMP may use an 8.3 spelling for a parent directory. Resolve
+    # only that difference; never treat a reparse point as a plain directory.
+    if (os.name != 'nt' or path.name != resolved.name or
+            len(path.parts) != len(resolved.parts)):
+        raise ValueError(error)
+    for lexical, real in zip((path, *path.parents), (resolved, *resolved.parents)):
+        if lexical.lstat().st_file_attributes & stat.FILE_ATTRIBUTE_REPARSE_POINT:
+            raise ValueError(error)
+        if lexical.name.casefold() != real.name.casefold():
+            if '~' not in lexical.name or not lexical.samefile(real):
+                raise ValueError(error)
+    return resolved
+
+
 def assess_proposal(root,cfg,artifact,proposal):
     """Compare an externally produced edit in a temporary copy, without applying it.
 
@@ -147,9 +173,7 @@ def assess_proposal(root,cfg,artifact,proposal):
     """
     root=Path(root).resolve();normalize_path(root,artifact)
     if artifact not in cfg['artifacts']:raise ValueError('proposal target must be a declared artifact')
-    proposal_path=Path(proposal).absolute()
-    proposal=proposal_path.resolve();source=inside(root,artifact)
-    if proposal_path!=proposal:raise ValueError('use a canonical proposal path without symlink aliases or parent traversal')
+    proposal=_proposal_path(proposal);source=inside(root,artifact)
     if not proposal.is_file() or proposal==source:raise ValueError('proposal must be a separate existing file')
     paths=sorted(cfg['artifacts']+cfg.get('dependencies',[]))
     for p in paths:normalize_path(root,p)

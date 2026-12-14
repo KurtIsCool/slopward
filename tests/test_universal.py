@@ -1,5 +1,6 @@
 """Regression tests for the public, prompt-first, domain-neutral release."""
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -17,6 +18,12 @@ class UniversalTests(unittest.TestCase):
         expected = (ROOT / 'SLOPWARD.txt').read_text(encoding='utf-8')
         result = subprocess.run([sys.executable, str(ROOT / 'slopward.py'), 'prompt'], capture_output=True, text=True, encoding='utf-8', check=True, timeout=10)
         self.assertEqual(result.stdout, expected)
+
+    def test_redirected_prompt_preserves_utf8_bytes_with_legacy_codepage(self):
+        env = dict(os.environ, PYTHONIOENCODING='cp1252')
+        result = subprocess.run([sys.executable, str(ROOT / 'slopward.py'), 'prompt'],
+                                capture_output=True, env=env, check=True, timeout=10)
+        self.assertEqual(result.stdout, (ROOT / 'SLOPWARD.txt').read_bytes())
 
     def test_general_profile_names(self):
         names = {p.stem for p in (ROOT / 'profiles').glob('*.json')}

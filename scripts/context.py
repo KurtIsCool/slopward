@@ -71,8 +71,13 @@ def main(argv=None):
             print('\n'.join(available_modules()))
             return 0
         result = compose(a.module, a.core, a.effort, a.max_chars)
-        print(json.dumps(result, ensure_ascii=False, indent=2) if a.json else result['text'],
-              end='\n' if a.json else '')
+        output = json.dumps(result, ensure_ascii=False, indent=2) + '\n' if a.json else result['text']
+        # Redirected Windows stdout may use a legacy code page. Emit the
+        # same UTF-8 bytes as the distributed prompt, including LF endings.
+        if not sys.stdout.isatty() and hasattr(sys.stdout, 'buffer'):
+            sys.stdout.buffer.write(output.encode('utf-8'))
+        else:
+            sys.stdout.write(output)
         return 0
     except (OSError, ValueError) as e:
         print(str(e), file=sys.stderr)

@@ -77,6 +77,8 @@ def local_link_error(root, source, target, public_files=None):
     path = unquote(parsed.path)
     if '{{' in path or '<' in path:
         return None
+    # Compare two resolved paths even when Windows TEMP uses an 8.3 prefix.
+    root = Path(root).resolve()
     # This file generates README.md, so its links are relative to repository root.
     parent = root if source == 'docs/README.template.md' else (root / source).parent
     resolved = ((root / path.lstrip('/')) if path.startswith('/') else (parent / path)).resolve()

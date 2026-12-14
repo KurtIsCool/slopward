@@ -161,6 +161,14 @@ class CoverageTests(unittest.TestCase):
         with candidate.open('wb') as f:f.truncate(64*1024*1024+1)
         with self.assertRaisesRegex(ValueError,'staging limit'):assess_proposal(self.root,cfg,'answer.py',candidate)
 
+    def test_proposal_rejects_parent_traversal(self):
+        self.write('answer.py','x=1\n')
+        self.write('candidate.py','x=2\n')
+        (self.root/'child').mkdir()
+        with self.assertRaisesRegex(ValueError,'canonical'):
+            assess_proposal(self.root,self.cfg(['answer.py']),'answer.py',
+                            self.root/'child'/'..'/'candidate.py')
+
     def test_proposal_detects_mutation_during_before_check(self):
         self.write('answer.py','x=1\n');candidate=self.write('candidate.py','x=2\n');cfg=self.cfg(['answer.py'])
         real_run=run

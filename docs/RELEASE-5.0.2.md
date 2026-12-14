@@ -7,6 +7,7 @@ Can an AI shorten an announcement while keeping its no-walk-ins rule? Use the [p
 - The GitHub example and offline **Copy Slopward + example** button combine the same prompt and fictional brief. The regular copy path still supports focused modules.
 - If the browser denies clipboard access, the page selects the text for manual copying. No analytics or sign-up were added.
 - GitHub Actions use full upstream commit references with version comments. Review these pins when updating workflows. Discovery stays opt-in.
+- Windows users can redirect the prompt to UTF-8 text. Local link and repair checks handle short Windows temporary-directory names without accepting symlink or traversal proposals.
 - The original prompt, MIT attribution, evaluation records and examples remain intact. The [pilot](EVALUATION.md) did not establish an advantage over the baseline.
 
 ## Files

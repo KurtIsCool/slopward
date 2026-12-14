@@ -99,6 +99,11 @@ class PublicationTests(unittest.TestCase):
         self.assertIn('escapes', local_link_error(self.root, 'README.md', '../outside.txt'))
         self.assertIn('missing', local_link_error(self.root, 'README.md', 'docs/missing.md'))
 
+    def test_local_links_canonicalize_root_before_checking_containment(self):
+        root = self.root / 'docs' / '..'
+        self.assertIsNone(local_link_error(root, 'README.md', 'docs/guide.md'))
+        self.assertIn('escapes', local_link_error(root, 'README.md', '../outside.txt'))
+
     def test_local_links_must_exist_inside_the_published_archive(self):
         excluded = self.root / 'docs/private/note.txt'
         excluded.parent.mkdir(parents=True)

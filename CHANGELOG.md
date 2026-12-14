@@ -5,6 +5,7 @@
 - Added a [one-paste practice task](docs/TRY.md) for GitHub and a matching offline copy button with a manual fallback.
 - Simplified the first steps in the README. The default prompt and pilot evidence are unchanged.
 - Pinned Actions to exact upstream commits and tested the example against both prompt surfaces.
+- Fixed Windows handling of short temporary-directory names and UTF-8 prompt output when redirected.
 
 See the [launch notes](docs/RELEASE-5.0.2.md).
 
