@@ -1,0 +1,50 @@
+{
+  "profile": "audio",
+  "gates": [
+    {
+      "id": "brief",
+      "requirement": "Record the intended audience, task, constraints and acceptance criteria; compare actual output to those criteria.",
+      "allow_na": false
+    },
+    {
+      "id": "substance",
+      "requirement": "Check correctness, specificity, source boundaries and absence of fabricated facts or hidden placeholders.",
+      "allow_na": false
+    },
+    {
+      "id": "craft",
+      "requirement": "Review the actual deliverable for intentional decisions, clarity and fit to the approved style.",
+      "allow_na": false
+    },
+    {
+      "id": "verification",
+      "requirement": "Use independent checks or reproduction, including a known failure case; report all skipped checks.",
+      "allow_na": false
+    },
+    {
+      "id": "handoff",
+      "requirement": "Confirm final file or working product, rights, provenance and disclosed limitations.",
+      "allow_na": false
+    },
+    {
+      "id": "performance",
+      "requirement": "Review intelligibility, timing, pronunciation, expressive intent and natural phrasing.",
+      "allow_na": false
+    },
+    {
+      "id": "mix",
+      "requirement": "Inspect peaks, clipping, loudness, balance and noise using a chosen project target.",
+      "allow_na": false
+    },
+    {
+      "id": "sync",
+      "requirement": "Confirm audio aligns with picture or other timing requirements, when applicable.",
+      "allow_na": true
+    },
+    {
+      "id": "provenance",
+      "requirement": "Verify sample, music, voice permissions and relevant disclosure requirements.",
+      "allow_na": false
+    }
+  ]
+}

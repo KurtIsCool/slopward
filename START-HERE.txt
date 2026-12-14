@@ -1,0 +1,30 @@
+SLOPWARD 5.0.2
+
+Try a fictional task first: open START.html and choose Copy Slopward + example.
+Paste it in an AI chat. Check whether the rewrite kept the Friday deadline and the no-walk-ins rule.
+
+For your own work:
+1. Open SLOPWARD.txt.
+2. Paste or attach the whole file in your AI conversation.
+3. Add your task or draft.
+
+Example:
+Apply Slopward to this draft. Preserve my meaning and voice. Return the improved draft.
+
+For a new task:
+Use Slopward for this task: [what you need].
+
+You can also open START.html for an offline copy/download page.
+SLOPWARD.md is an identical alternative; use one copy, not both.
+No installation or Python is needed for the prompt.
+The protocol works through the AI you use; it does not add tools or permanent memory.
+
+For developers:
+Read README.md, docs/PLATFORM.md and docs/SLOPBENCH.md.
+The optional tools require Python 3.10+.
+Read docs/EVALUATION.md for what was actually tested and what remains unverified.
+
+For publishing to GitHub:
+Read docs/PUBLISH.md and docs/RELEASE-CHECKLIST.md.
+README.md includes the three comparison PNGs under docs/assets/.
+Editable example pages and their briefs are under examples/showcase/.

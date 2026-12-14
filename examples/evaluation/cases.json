@@ -1,0 +1,8 @@
+[
+  {"id":"clean","file":"clean.md","defects":[]},
+  {"id":"placeholder","file":"placeholder.md","defects":["placeholder"]},
+  {"id":"chat-leak","file":"leak.md","defects":["chat-leak"]},
+  {"id":"legitimate-mention","file":"legit-code.md","defects":[]},
+  {"id":"quoted-code","file":"quoted.md","defects":[]},
+  {"id":"two-defects","file":"both.md","defects":["placeholder","chat-leak"]}
+]

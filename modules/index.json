@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "notice": "Optional original guidance. Load only modules relevant to the task. None grants tools, permission, installation or verified capability.",
+  "modules": [
+    {
+      "id": "writing",
+      "title": "Writing and editing",
+      "path": "modules/writing.md",
+      "when": [
+        "drafting",
+        "editing",
+        "storytelling",
+        "summarizing"
+      ]
+    },
+    {
+      "id": "code",
+      "title": "Code and systems",
+      "path": "modules/code.md",
+      "when": [
+        "programming",
+        "debugging",
+        "refactoring",
+        "automation"
+      ]
+    },
+    {
+      "id": "research",
+      "title": "Research and evidence",
+      "path": "modules/research.md",
+      "when": [
+        "fact checking",
+        "research",
+        "literature review",
+        "source synthesis"
+      ]
+    },
+    {
+      "id": "math-data",
+      "title": "Mathematics and data",
+      "path": "modules/math-data.md",
+      "when": [
+        "calculation",
+        "statistics",
+        "spreadsheets",
+        "data analysis"
+      ]
+    },
+    {
+      "id": "design",
+      "title": "Design, interfaces and documents",
+      "path": "modules/design.md",
+      "when": [
+        "UI",
+        "layout",
+        "slides",
+        "visual communication"
+      ]
+    },
+    {
+      "id": "media",
+      "title": "Images, audio and motion",
+      "path": "modules/media.md",
+      "when": [
+        "images",
+        "video",
+        "audio",
+        "animation",
+        "creative media"
+      ]
+    },
+    {
+      "id": "planning",
+      "title": "Plans and automation",
+      "path": "modules/planning.md",
+      "when": [
+        "planning",
+        "workflows",
+        "scheduling",
+        "decision support"
+      ]
+    },
+    {
+      "id": "learning",
+      "title": "Learning and explanations",
+      "path": "modules/learning.md",
+      "when": [
+        "teaching",
+        "tutoring",
+        "explanations",
+        "study material"
+      ]
+    },
+    {
+      "id": "translation",
+      "title": "Translation and localization",
+      "path": "modules/translation.md",
+      "when": [
+        "translation",
+        "localization",
+        "multilingual editing"
+      ]
+    },
+    {
+      "id": "conversation",
+      "title": "Conversation and everyday help",
+      "path": "modules/conversation.md",
+      "when": [
+        "conversation",
+        "personal messages",
+        "brief answers"
+      ]
+    },
+    {
+      "id": "business",
+      "title": "Business and professional work",
+      "path": "modules/business.md",
+      "when": [
+        "business writing",
+        "strategy",
+        "proposals",
+        "professional communication"
+      ]
+    }
+  ]
+}

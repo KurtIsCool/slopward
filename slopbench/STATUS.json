@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "status": "DEVELOPER_SMOKE_ONLY_NO_GENERAL_EFFICACY_CLAIM",
+  "corpus": "60 original public starter tasks, corrected version1.0.1;40 development,20 validation,12 domains",
+  "conditions_supported": [
+    "baseline",
+    "generic",
+    "v4",
+    "v5",
+    "verified"
+  ],
+  "conditions_observed": [
+    "baseline",
+    "v4",
+    "v5"
+  ],
+  "actual_model_outputs": 72,
+  "selected_tasks_per_condition": 24,
+  "model_outputs_included": true,
+  "human_judgments_included": false,
+  "model_reviewers": 2,
+  "corpus_grading_errata": "ERRATA.md",
+  "frozen_pilot": "pilot/README.md",
+  "efficacy_claim": null,
+  "notice": "A single inherited model with batched tasks and unavailable provider settings is a developer smoke trial, not an independent cross-model efficacy study. All conditions passed the recorded observable checks. Raw model judgments include a disclosed overly strict rubric; original evidence is preserved. Public validation is not a sealed holdout."
+}

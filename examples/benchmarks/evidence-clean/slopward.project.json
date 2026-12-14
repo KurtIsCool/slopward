@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "profile": "evidence-media",
+  "phase": "preflight",
+  "artifacts": [
+    "scene.json"
+  ],
+  "instructions": [],
+  "dependencies": [
+    "source.txt"
+  ],
+  "media_manifest": "scene.json"
+}

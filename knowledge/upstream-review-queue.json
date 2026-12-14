@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "notice": "Retained v4 inspection metadata. No new source inspection, copied upstream instructions, or empirical promotion is implied.",
+  "records": [
+    {
+      "repo": "miqdadbadjuber/anti-slop",
+      "commit": "aff9f88931fd0b168d4d350e6a94c17cd9682c7e",
+      "state": "source-inspected-only",
+      "sources": [
+        {
+          "path": "README.md",
+          "blob_sha": "fc49d1ea728bbad855136abadcc1e75bc5c3c8cb",
+          "url": "https://github.com/miqdadbadjuber/anti-slop/blob/aff9f88931fd0b168d4d350e6a94c17cd9682c7e/README.md",
+          "scope": "first 100 lines returned by GitHub connector; not full source audit"
+        }
+      ],
+      "extraction_status": "NOT_PERFORMED",
+      "license_status": "NOT_TESTED",
+      "proposed_question": "Agent coding rules and skill installer; evaluate rule conflicts and workflow overhead."
+    },
+    {
+      "repo": "antfu/eslint-plugin-slop",
+      "commit": "98391afefc5000c0a40dfaf83c647dce479a80ee",
+      "state": "source-inspected-only",
+      "sources": [
+        {
+          "path": "README.md",
+          "blob_sha": "f882e6a22c852bbe6e3c74aefcfcb908e022c746",
+          "url": "https://github.com/antfu/eslint-plugin-slop/blob/98391afefc5000c0a40dfaf83c647dce479a80ee/README.md",
+          "scope": "first 100 lines returned by GitHub connector; not full source audit"
+        }
+      ],
+      "extraction_status": "NOT_PERFORMED",
+      "license_status": "NOT_TESTED",
+      "proposed_question": "ESLint rules and recent-change modes; check false alarms from stylistic rules, not just syntax."
+    },
+    {
+      "repo": "pbakaus/impeccable",
+      "commit": "d5d8b7526ed8818e8715ae446ed60dc3d949c900",
+      "state": "source-inspected-only",
+      "sources": [
+        {
+          "path": "README.md",
+          "blob_sha": "a7227e8cf1af591264f72b9827f60529bf8a17e2",
+          "url": "https://github.com/pbakaus/impeccable/blob/d5d8b7526ed8818e8715ae446ed60dc3d949c900/README.md",
+          "scope": "first 100 lines returned by GitHub connector; not full source audit"
+        }
+      ],
+      "extraction_status": "NOT_PERFORMED",
+      "license_status": "NOT_TESTED",
+      "proposed_question": "Agent design and critique skills; test with rendered interfaces and project style constraints."
+    },
+    {
+      "repo": "blader/humanizer",
+      "commit": "a32f24407364c74c812b43c15926d638bee1e072",
+      "state": "source-inspected-only",
+      "sources": [
+        {
+          "path": "README.md",
+          "blob_sha": "86dc45f76a5755a85c57013088b38c6dd2e73e18",
+          "url": "https://github.com/blader/humanizer/blob/a32f24407364c74c812b43c15926d638bee1e072/README.md",
+          "scope": "first 100 lines returned by GitHub connector; not full source audit"
+        }
+      ],
+      "extraction_status": "NOT_PERFORMED",
+      "license_status": "NOT_TESTED",
+      "proposed_question": "Writing revision guidance; test meaning preservation and reader preference, not detector evasion."
+    },
+    {
+      "repo": "Vchitect/VBench",
+      "commit": "fd18b3d055cb0fc6f066ca90fe2c3c8cbb698490",
+      "state": "source-inspected-only",
+      "sources": [
+        {
+          "path": "README.md",
+          "blob_sha": "738f1ff9908b3351ba8aefd2edc3384929b0de8a",
+          "url": "https://github.com/Vchitect/VBench/blob/fd18b3d055cb0fc6f066ca90fe2c3c8cbb698490/README.md",
+          "scope": "first 100 lines returned by GitHub connector; not full source audit"
+        }
+      ],
+      "extraction_status": "NOT_PERFORMED",
+      "license_status": "NOT_TESTED",
+      "proposed_question": "Generated-video model evaluation; not established for authored asset-based animation."
+    },
+    {
+      "repo": "Liyan06/MiniCheck",
+      "commit": "b58b9fa69acbd1015ec970fa65dd752413a053d2",
+      "state": "source-inspected-only",
+      "sources": [
+        {
+          "path": "README.md",
+          "blob_sha": "57f803867a42a6bae08060bf7c4c29fdbdd60446",
+          "url": "https://github.com/Liyan06/MiniCheck/blob/b58b9fa69acbd1015ec970fa65dd752413a053d2/README.md",
+          "scope": "first 100 lines returned by GitHub connector; not full source audit"
+        }
+      ],
+      "extraction_status": "NOT_PERFORMED",
+      "license_status": "NOT_TESTED",
+      "proposed_question": "Grounded claim checking; verify against actual science source passages and uncertainty."
+    }
+  ]
+}

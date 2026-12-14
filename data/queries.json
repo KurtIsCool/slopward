@@ -1,0 +1,2214 @@
+{
+  "repository_queries": [
+    {
+      "profile": "core",
+      "group": "topic",
+      "q": "topic:anti-slop"
+    },
+    {
+      "profile": "core",
+      "group": "topic",
+      "q": "topic:anti-ai-slop"
+    },
+    {
+      "profile": "core",
+      "group": "topic",
+      "q": "topic:ai-slop"
+    },
+    {
+      "profile": "core",
+      "group": "topic",
+      "q": "topic:ai-slop-detection"
+    },
+    {
+      "profile": "core",
+      "group": "topic",
+      "q": "topic:slop-detector"
+    },
+    {
+      "profile": "core",
+      "group": "topic",
+      "q": "topic:ai-slop-detector"
+    },
+    {
+      "profile": "core",
+      "group": "topic",
+      "q": "topic:ai-slop-fixer"
+    },
+    {
+      "profile": "core",
+      "group": "topic",
+      "q": "topic:ai-slop-remover"
+    },
+    {
+      "profile": "core",
+      "group": "topic",
+      "q": "topic:ai-slop-reduction"
+    },
+    {
+      "profile": "core",
+      "group": "topic",
+      "q": "topic:ai-slop-linter"
+    },
+    {
+      "profile": "core",
+      "group": "topic",
+      "q": "topic:antislop"
+    },
+    {
+      "profile": "core",
+      "group": "topic",
+      "q": "topic:ai-slop-free"
+    },
+    {
+      "profile": "core",
+      "group": "topic",
+      "q": "topic:deslop-ai"
+    },
+    {
+      "profile": "core",
+      "group": "topic",
+      "q": "topic:de-slop"
+    },
+    {
+      "profile": "core",
+      "group": "topic",
+      "q": "topic:workslop"
+    },
+    {
+      "profile": "core",
+      "group": "topic",
+      "q": "topic:unslop"
+    },
+    {
+      "profile": "core",
+      "group": "topic",
+      "q": "topic:sloplint"
+    },
+    {
+      "profile": "core",
+      "group": "topic",
+      "q": "topic:prose-linter"
+    },
+    {
+      "profile": "core",
+      "group": "topic",
+      "q": "topic:no-ai-slop"
+    },
+    {
+      "profile": "core",
+      "group": "topic",
+      "q": "topic:ai-code-quality"
+    },
+    {
+      "profile": "core",
+      "group": "topic",
+      "q": "topic:ai-writing-patterns"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"anti-slop\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"anti slop\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"anti-ai-slop\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"anti AI slop\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"AI slop\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"LLM slop\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"workslop\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"agent slop\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"code slop\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"writing slop\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"design slop\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"UI slop\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"frontend slop\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"AI-generated slop\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"slop detector\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"slop linter\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"slop remover\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"slop cleaner\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"slop filter\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "filtering-extra",
+      "q": "\"slop blocker\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"slop guard\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"slop audit\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"slop checker\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"slop prevention\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"stop slop\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"no slop\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"kill slop\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"unslop\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"de-slop\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"deslop\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"antislop\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"sloplint\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"slopless\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"humanizer skill\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"avoid AI writing\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"avoid AI design\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"AI writing patterns\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"AI writing tells\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"AI design tells\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"AI code smells\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"AI pull request spam\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"AI-generated PR spam\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"AI reply spam\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"AI content blocker\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"AI image blocklist\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"AI-generated content filter\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"AI-generated YouTube spam\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"AI-generated art filter\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"anti IA\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"anti slop IA\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"anti basura IA\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"AI \u5473\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"\u53bbAI\u5473\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"\u53bbAI\u8154\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"AI\u3063\u307d\u3044\u6587\u7ae0\" in:name,description,readme"
+    },
+    {
+      "profile": "core",
+      "group": "keyword",
+      "q": "\"AI \ud2f0 \uc81c\uac70\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:ai-text-detector"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:ai-content-detector"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:ai-generated-text-detection"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:ai-text-detection"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:ai-detection"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:synthetic-media"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:deepfake-detection"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:ai-generated-image-detection"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:ai-generated-video-detection"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:content-provenance"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:c2pa"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:hallucination-detection"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:factuality"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:ai-evaluation"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:llm-evaluation"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:humanizer"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:ai-writing"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:ai-code-review"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:agent-skills"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:ai-blocker"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:no-ai"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:anti-ai"
+    },
+    {
+      "profile": "full",
+      "group": "writing",
+      "q": "\"prose linter\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "writing",
+      "q": "\"AI text humanizer\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "writing",
+      "q": "\"LLM writing style\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "writing",
+      "q": "\"AI writing style guide\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "writing",
+      "q": "\"AI copywriting audit\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "writing",
+      "q": "\"AI fiction prose patterns\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "writing",
+      "q": "\"AI-generated text detection\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "writing",
+      "q": "\"AI authorship detection\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "writing",
+      "q": "\"LLM generated text detector\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "writing",
+      "q": "\"machine generated text detection\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "writing",
+      "q": "\"AI academic writing detector\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "writing",
+      "q": "\"AI text detection benchmark\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "writing",
+      "q": "\"AI-generated text classifier\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "design",
+      "q": "\"frontend design skill\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "design",
+      "q": "\"design review agent skill\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "design",
+      "q": "\"UI design quality agent\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "design",
+      "q": "\"visual QA AI agent\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "design",
+      "q": "\"AI UI design audit\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "design",
+      "q": "\"AI typography audit\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "design",
+      "q": "\"UI screenshot critique\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "design",
+      "q": "\"AI design system skill\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "design",
+      "q": "\"creative direction AI skill\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "design",
+      "q": "\"AI motion design skill\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "design",
+      "q": "\"AI landing page audit\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "design",
+      "q": "\"AI slide quality\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "design",
+      "q": "\"AI presentation design skill\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "design",
+      "q": "\"AI document design skill\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "code",
+      "q": "\"AI code quality\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "code",
+      "q": "\"AI generated code lint\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "code",
+      "q": "\"AI code review agent\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "code",
+      "q": "\"AI generated code detector\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "code",
+      "q": "\"AI code verification\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "code",
+      "q": "\"AI coding agent quality gate\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "code",
+      "q": "\"AI coding agent guardrails\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "code",
+      "q": "\"AI code overengineering\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "code",
+      "q": "\"agent test verification\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "code",
+      "q": "\"LLM code hallucination\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "code",
+      "q": "\"hallucinated package detection\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "code",
+      "q": "\"AI code duplicate detection\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "code",
+      "q": "\"AI pull request filtering\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "code",
+      "q": "\"AI issue spam detection\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "media",
+      "q": "\"AI generated image detection\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "media",
+      "q": "\"synthetic image detection\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "media",
+      "q": "\"AI image detector\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "media",
+      "q": "\"AI generated video detection\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "media",
+      "q": "\"synthetic video detection\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "media",
+      "q": "\"AI video detector\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "media",
+      "q": "\"AI video quality evaluation\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "media",
+      "q": "\"video generation benchmark\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "media",
+      "q": "\"text to video evaluation\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "media",
+      "q": "\"AI image quality evaluation\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "media",
+      "q": "\"AI image artifact detection\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "media",
+      "q": "\"AI animation quality\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "media",
+      "q": "\"AI music detection\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "media",
+      "q": "\"AI generated music detection\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "media",
+      "q": "\"synthetic audio detection\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "media",
+      "q": "\"AI voice detection\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "media",
+      "q": "\"audio deepfake detection\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "media",
+      "q": "\"deepfake detection benchmark\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "media",
+      "q": "\"AI generated media detector\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "provenance",
+      "q": "\"C2PA verification\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "provenance",
+      "q": "\"content credentials verification\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "provenance",
+      "q": "\"synthetic media provenance\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "provenance",
+      "q": "\"AI content provenance\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "provenance",
+      "q": "\"AI watermark detection\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "provenance",
+      "q": "\"image provenance verification\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "provenance",
+      "q": "\"audio watermark detection\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "provenance",
+      "q": "\"synthetic media authentication\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "fact-eval",
+      "q": "\"LLM hallucination detection\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "fact-eval",
+      "q": "\"LLM factuality evaluation\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "fact-eval",
+      "q": "\"citation hallucination detection\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "fact-eval",
+      "q": "\"AI citation verification\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "fact-eval",
+      "q": "\"RAG faithfulness evaluation\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "fact-eval",
+      "q": "\"LLM groundedness evaluation\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "fact-eval",
+      "q": "\"LLM fact checking\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "fact-eval",
+      "q": "\"AI answer verification\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "fact-eval",
+      "q": "\"LLM judge evaluation\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "fact-eval",
+      "q": "\"LLM evaluation guardrails\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "filtering",
+      "q": "\"AI content filter browser extension\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "filtering",
+      "q": "\"AI generated image blocklist\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "filtering",
+      "q": "\"AI search result blocker\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "filtering",
+      "q": "\"AI content uBlacklist\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "filtering",
+      "q": "\"AI content uBlock\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "filtering",
+      "q": "\"AI generated YouTube blocker\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "filtering",
+      "q": "\"AI social media spam filter\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "filtering",
+      "q": "\"AI generated comments detection\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "filtering",
+      "q": "\"AI art blocklist\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "model-research",
+      "q": "\"LLM slop fine tuning\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "model-research",
+      "q": "\"AI slop training data\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "model-research",
+      "q": "\"model repetitive phrase detection\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "model-research",
+      "q": "\"AI writing preference data\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "model-research",
+      "q": "\"LLM synthetic data quality\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "model-research",
+      "q": "\"AI model sycophancy detection\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "creative",
+      "q": "\"AI animation review\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "creative",
+      "q": "\"animation quality gate\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "creative",
+      "q": "\"AI cinematography skill\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "creative",
+      "q": "\"storyboard review agent\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "creative",
+      "q": "\"AI storyboarding critique\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "creative",
+      "q": "\"shot continuity evaluation\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "creative",
+      "q": "\"AI filmmaking quality\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "creative",
+      "q": "\"AI film editing skill\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "creative",
+      "q": "\"video editing agent skill\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "creative",
+      "q": "\"AI video production quality\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "creative",
+      "q": "\"animation continuity checker\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "creative",
+      "q": "\"AI video temporal consistency\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "creative",
+      "q": "\"generated video artifact detection\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "creative",
+      "q": "\"AI motion graphics skill\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "creative",
+      "q": "\"AI audio quality evaluation\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "creative",
+      "q": "\"synthetic speech quality assessment\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "creative",
+      "q": "\"AI voiceover quality\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "creative",
+      "q": "\"AI sound design skill\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "creative",
+      "q": "\"AI pixel art quality\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "creative",
+      "q": "\"AI game asset quality\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "creative",
+      "q": "\"AI 3D model quality\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "creative",
+      "q": "\"AI texture quality evaluation\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "engineering",
+      "q": "\"AI code slop\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "engineering",
+      "q": "\"AI code smell detection\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "engineering",
+      "q": "\"vibe coding quality\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "engineering",
+      "q": "\"vibe code audit\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "engineering",
+      "q": "\"agent code review skill\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "engineering",
+      "q": "\"AI-generated test quality\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "engineering",
+      "q": "\"AI fake tests\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "engineering",
+      "q": "\"agent verification evidence\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "engineering",
+      "q": "\"coding agent regression testing\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "engineering",
+      "q": "\"AI-generated dependencies\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "engineering",
+      "q": "\"AI coding security review\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "engineering",
+      "q": "\"AI code maintainability\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "engineering",
+      "q": "\"AI code complexity audit\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "engineering",
+      "q": "\"AI PR spam mitigation\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "engineering",
+      "q": "\"agent work verification\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "engineering",
+      "q": "\"AI code review hallucination\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "engineering",
+      "q": "\"AI code bloat\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "engineering",
+      "q": "\"coding agent acceptance criteria\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "engineering",
+      "q": "\"AI test mutation testing\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "engineering",
+      "q": "\"AI generated code clone detection\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "writing-quality",
+      "q": "\"AI prose quality\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "writing-quality",
+      "q": "\"AI prose lint\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "writing-quality",
+      "q": "\"AI prose checker\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "writing-quality",
+      "q": "\"LLM style checker\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "writing-quality",
+      "q": "\"AI style linter\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "writing-quality",
+      "q": "\"human writing style skill\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "writing-quality",
+      "q": "\"AI writing clich\u00e9\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "writing-quality",
+      "q": "\"AI writing clich\u00e9 detector\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "writing-quality",
+      "q": "\"AI copy quality\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "writing-quality",
+      "q": "\"technical writing agent skill\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "writing-quality",
+      "q": "\"plain language agent skill\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "writing-quality",
+      "q": "\"AI scriptwriting slop\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "writing-quality",
+      "q": "\"AI fiction editing skill\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "writing-quality",
+      "q": "\"AI content quality gate\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "writing-quality",
+      "q": "\"AI generic copy\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "writing-quality",
+      "q": "\"AI writing repetition\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "writing-quality",
+      "q": "\"AI vocabulary detector\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "writing-quality",
+      "q": "\"AI writing voice audit\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "writing-quality",
+      "q": "\"AI-generated documentation quality\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "writing-quality",
+      "q": "\"source locked rewrite\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "writing-quality",
+      "q": "\"AI output critique\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "design-quality",
+      "q": "\"AI design slop\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "design-quality",
+      "q": "\"design taste skill\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "design-quality",
+      "q": "\"AI design quality check\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "design-quality",
+      "q": "\"generic UI detection\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "design-quality",
+      "q": "\"AI UI linter\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "design-quality",
+      "q": "\"AI generated frontend audit\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "design-quality",
+      "q": "\"design taste agent\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "design-quality",
+      "q": "\"AI visual hierarchy\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "design-quality",
+      "q": "\"UI accessibility agent skill\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "design-quality",
+      "q": "\"AI generated slide audit\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "design-quality",
+      "q": "\"AI generated documents review\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "design-quality",
+      "q": "\"AI graphic design review\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "design-quality",
+      "q": "\"AI typography quality\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "design-quality",
+      "q": "\"AI visual critique skill\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "design-quality",
+      "q": "\"AI-generated dashboard quality\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "design-quality",
+      "q": "\"AI image composition evaluation\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "design-quality",
+      "q": "\"AI image aesthetics benchmark\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "design-quality",
+      "q": "\"UI screenshot testing AI\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "design-quality",
+      "q": "\"AI motion review\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "integrity",
+      "q": "\"AI source verification\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "integrity",
+      "q": "\"LLM citation checker\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "integrity",
+      "q": "\"LLM claim verification\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "integrity",
+      "q": "\"AI fact checking benchmark\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "integrity",
+      "q": "\"AI generated bibliography detection\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "integrity",
+      "q": "\"LLM fabricated reference\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "integrity",
+      "q": "\"AI generated misinformation detection\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "integrity",
+      "q": "\"AI content integrity\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "integrity",
+      "q": "\"AI answer quality gate\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "integrity",
+      "q": "\"LLM unsupported claims\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "integrity",
+      "q": "\"LLM answer completeness\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "integrity",
+      "q": "\"AI output evaluator\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "integrity",
+      "q": "\"LLM factual consistency benchmark\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "integrity",
+      "q": "\"AI benchmark contamination detection\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "integrity",
+      "q": "\"AI synthetic data deduplication\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "integrity",
+      "q": "\"AI-generated spam detection\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "integrity",
+      "q": "\"AI review spam detector\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "filtering-extra",
+      "q": "\"slop blacklist\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "filtering-extra",
+      "q": "\"slop blocklist\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "filtering-extra",
+      "q": "\"AI slop YouTube\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "filtering-extra",
+      "q": "\"AI slop Chrome extension\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "filtering-extra",
+      "q": "\"AI slop Firefox extension\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "filtering-extra",
+      "q": "\"AI search spam filter\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "filtering-extra",
+      "q": "\"AI art blocker\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "filtering-extra",
+      "q": "\"AI music filter\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "filtering-extra",
+      "q": "\"AI social content blocker\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "filtering-extra",
+      "q": "\"AI content moderation filter\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "filtering-extra",
+      "q": "\"AI content farm detector\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "filtering-extra",
+      "q": "\"synthetic content classifier\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "filtering-extra",
+      "q": "\"AI disclosure filter\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "multilingual",
+      "q": "\"anti slop espa\u00f1ol\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "multilingual",
+      "q": "\"sin basura IA\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "multilingual",
+      "q": "\"texte IA d\u00e9tecteur\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "multilingual",
+      "q": "\"anti-slop fran\u00e7ais\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "multilingual",
+      "q": "\"KI Text Erkennung\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "multilingual",
+      "q": "\"KI Slop\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "multilingual",
+      "q": "\"anti slop portugu\u00eas\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "multilingual",
+      "q": "\"detector texto IA\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "multilingual",
+      "q": "\"deteksi tulisan AI\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "multilingual",
+      "q": "\"anti slop bahasa indonesia\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "multilingual",
+      "q": "\"\u53bbAI\u5316\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "multilingual",
+      "q": "\"\u53bb\u9664AI\u5473\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "multilingual",
+      "q": "\"AI\u5199\u4f5c\u68c0\u6d4b\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "multilingual",
+      "q": "\"AI\u751f\u6210\u5185\u5bb9\u68c0\u6d4b\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "multilingual",
+      "q": "\"AI\u30b9\u30ed\u30c3\u30d7\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "multilingual",
+      "q": "\"AI\u6587\u7ae0\u691c\u51fa\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "multilingual",
+      "q": "\"AI\u3063\u307d\u3055\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "multilingual",
+      "q": "\"AI \uc2ac\ub86d\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "multilingual",
+      "q": "\"AI \ubb38\uccb4 \uad50\uc815\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "multilingual",
+      "q": "\"AI i\u00e7erik tespiti\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "multilingual",
+      "q": "\"\u0430\u043d\u0442\u0438 \u0441\u043b\u043e\u043f\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "multilingual",
+      "q": "\"\u0434\u0435\u0442\u0435\u043a\u0442\u043e\u0440 \u0418\u0418 \u0442\u0435\u043a\u0441\u0442\u0430\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "multilingual",
+      "q": "\"\u0645\u062d\u062a\u0648\u0649 \u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064a\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "multilingual",
+      "q": "\"AI slop Filipino\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "multilingual",
+      "q": "\"AI writing Tagalog\" in:name,description,readme"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:anti-slop-writing"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:anti-slop-design"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:anti-ai-slop-writing"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:slop-linter"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:slop-detection"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:slop-filter"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:slop-blocker"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:unslop-ui"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:design-taste"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:anti-slop-code"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:agent-guardrails"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:ai-quality"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:ai-code-lint"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:ai-content-filter"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:ai-content-detection"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:llm-factuality"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:ai-spam"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:ai-generated-media"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:video-quality-assessment"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:image-quality-assessment"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:ai-watermark"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:ai-art-detection"
+    },
+    {
+      "profile": "full",
+      "group": "topic",
+      "q": "topic:synthetic-speech-detection"
+    }
+  ],
+  "code_queries": [
+    {
+      "q": "\"anti-slop\" filename:SKILL.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"anti-slop\" filename:AGENTS.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"anti-slop\" filename:CLAUDE.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"anti-slop\" filename:README.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI slop\" filename:SKILL.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI slop\" filename:AGENTS.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI slop\" filename:CLAUDE.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI slop\" filename:README.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"avoid AI writing\" filename:SKILL.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"avoid AI writing\" filename:AGENTS.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"avoid AI writing\" filename:CLAUDE.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"avoid AI writing\" filename:README.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI design tells\" filename:SKILL.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI design tells\" filename:AGENTS.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI design tells\" filename:CLAUDE.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI design tells\" filename:README.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"deslop\" filename:SKILL.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"deslop\" filename:AGENTS.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"deslop\" filename:CLAUDE.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"deslop\" filename:README.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"unslop\" filename:SKILL.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"unslop\" filename:AGENTS.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"unslop\" filename:CLAUDE.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"unslop\" filename:README.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"anti AI slop\" filename:SKILL.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"anti AI slop\" filename:AGENTS.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"anti AI slop\" filename:CLAUDE.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"anti AI slop\" filename:GEMINI.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"anti AI slop\" filename:README.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"anti AI slop\" filename:.cursorrules",
+      "group": "code-search"
+    },
+    {
+      "q": "\"anti-ai-slop\" filename:SKILL.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"anti-ai-slop\" filename:AGENTS.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"anti-ai-slop\" filename:CLAUDE.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"anti-ai-slop\" filename:GEMINI.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"anti-ai-slop\" filename:README.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"anti-ai-slop\" filename:.cursorrules",
+      "group": "code-search"
+    },
+    {
+      "q": "\"no AI slop\" filename:SKILL.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"no AI slop\" filename:AGENTS.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"no AI slop\" filename:CLAUDE.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"no AI slop\" filename:GEMINI.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"no AI slop\" filename:README.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"no AI slop\" filename:.cursorrules",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI-generated slop\" filename:SKILL.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI-generated slop\" filename:AGENTS.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI-generated slop\" filename:CLAUDE.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI-generated slop\" filename:GEMINI.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI-generated slop\" filename:README.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI-generated slop\" filename:.cursorrules",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI writing tells\" filename:SKILL.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI writing tells\" filename:AGENTS.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI writing tells\" filename:CLAUDE.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI writing tells\" filename:GEMINI.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI writing tells\" filename:README.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI writing tells\" filename:.cursorrules",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI code smells\" filename:SKILL.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI code smells\" filename:AGENTS.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI code smells\" filename:CLAUDE.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI code smells\" filename:GEMINI.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI code smells\" filename:README.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI code smells\" filename:.cursorrules",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI design slop\" filename:SKILL.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI design slop\" filename:AGENTS.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI design slop\" filename:CLAUDE.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI design slop\" filename:GEMINI.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI design slop\" filename:README.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI design slop\" filename:.cursorrules",
+      "group": "code-search"
+    },
+    {
+      "q": "\"generic AI output\" filename:SKILL.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"generic AI output\" filename:AGENTS.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"generic AI output\" filename:CLAUDE.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"generic AI output\" filename:GEMINI.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"generic AI output\" filename:README.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"generic AI output\" filename:.cursorrules",
+      "group": "code-search"
+    },
+    {
+      "q": "\"workslop\" filename:SKILL.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"workslop\" filename:AGENTS.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"workslop\" filename:CLAUDE.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"workslop\" filename:GEMINI.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"workslop\" filename:README.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"workslop\" filename:.cursorrules",
+      "group": "code-search"
+    },
+    {
+      "q": "\"slop linter\" filename:SKILL.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"slop linter\" filename:AGENTS.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"slop linter\" filename:CLAUDE.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"slop linter\" filename:GEMINI.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"slop linter\" filename:README.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"slop linter\" filename:.cursorrules",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI slop detection\" filename:SKILL.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI slop detection\" filename:AGENTS.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI slop detection\" filename:CLAUDE.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI slop detection\" filename:GEMINI.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI slop detection\" filename:README.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI slop detection\" filename:.cursorrules",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI content quality\" filename:SKILL.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI content quality\" filename:AGENTS.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI content quality\" filename:CLAUDE.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI content quality\" filename:GEMINI.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI content quality\" filename:README.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI content quality\" filename:.cursorrules",
+      "group": "code-search"
+    },
+    {
+      "q": "\"design taste\" filename:SKILL.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"design taste\" filename:AGENTS.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"design taste\" filename:CLAUDE.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"design taste\" filename:GEMINI.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"design taste\" filename:README.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"design taste\" filename:.cursorrules",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI writing patterns\" filename:SKILL.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI writing patterns\" filename:AGENTS.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI writing patterns\" filename:CLAUDE.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI writing patterns\" filename:GEMINI.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI writing patterns\" filename:README.md",
+      "group": "code-search"
+    },
+    {
+      "q": "\"AI writing patterns\" filename:.cursorrules",
+      "group": "code-search"
+    }
+  ],
+  "readme_indexes": [
+    "zhuyansen/awesome-humanizer-skills",
+    "s04/awesome-anti-slop",
+    "ravsau/awesome-ai-slop-removal",
+    "shannhk/avoid-slop",
+    "phcodesage/anti-slop-atlas",
+    "nyrthoughts/anti-slop-design",
+    "ant-research/Awesome-AIGC-Image-Video-Detection",
+    "dxhou/AI-Generated-Video-Detection",
+    "yjtlab/awesome-aigc-image-detection",
+    "aglio-lab/ai-evaluation-tools",
+    "Shad107/ai-hallucination-benchmarks",
+    "romanticamaj/awesome-ui-motion-skills",
+    "obra/superpowers",
+    "mblode/agent-skills"
+  ]
+}

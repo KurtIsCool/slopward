@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Slopward | Quality report</title><style>body{font:15px/1.6 system-ui,sans-serif;background:#101920;color:#e2eeea;max-width:1080px;margin:3rem auto;padding:0 1.2rem}h1{font-size:2.2rem;letter-spacing:-.04em}h2{margin-top:2rem}strong,b{color:#8ce0c8}small{color:#aabbb7}table{width:100%;border-collapse:collapse;overflow-wrap:anywhere}th,td{border-bottom:1px solid #435750;padding:.75rem;text-align:left;vertical-align:top}ul{margin:0;padding-left:1.1rem}.status{border-left:4px solid #8ce0c8;padding:1rem;background:#19272e}.scroll{overflow:auto}code{overflow-wrap:anywhere}</style><body><small>SLOPWARD / QUALITY ENGINE</small><h1>Production review</h1><div class="status"><strong>CHECKS_COMPLETE_MANUAL_REVIEW_REQUIRED</strong><br>evidence-media • 2 checks executed • 0 cached<br><small>Snapshot <code>30e7abf5a45c3e87292a020749ccc72795ab1c7ea7f6375f222207610b284fe8</code></small></div><h2>Automated evidence</h2><div class="scroll"><table><thead><tr><th>Check</th><th>Status</th><th>Execution</th><th>Findings</th></tr></thead><tbody><tr><td>json-syntax:scene.json</td><td>PASS</td><td>executed</td><td><ul></ul></td></tr><tr><td>media-preflight:scene.json</td><td>PASS</td><td>executed</td><td><ul></ul></td></tr></tbody></table></div><h2>Coverage and unverified dimensions</h2><div class="scroll"><pre>[
+  {
+    &quot;artifact&quot;: &quot;scene.json&quot;,
+    &quot;format&quot;: &quot;.json&quot;,
+    &quot;coverage_status&quot;: &quot;LIMITED_CHECKS_RUN&quot;,
+    &quot;automated_checks&quot;: [
+      {
+        &quot;id&quot;: &quot;json-syntax:scene.json&quot;,
+        &quot;adapter&quot;: &quot;json-syntax&quot;,
+        &quot;dimension&quot;: &quot;serialization&quot;,
+        &quot;scope&quot;: &quot;JSON grammar, duplicate keys, and non-finite literals&quot;,
+        &quot;advisory&quot;: false,
+        &quot;status&quot;: &quot;PASS&quot;
+      },
+      {
+        &quot;id&quot;: &quot;media-preflight:scene.json&quot;,
+        &quot;adapter&quot;: &quot;media-preflight&quot;,
+        &quot;dimension&quot;: &quot;manifest-contract&quot;,
+        &quot;scope&quot;: &quot;Declared media manifest structure and bound references&quot;,
+        &quot;advisory&quot;: false,
+        &quot;status&quot;: &quot;PASS&quot;
+      }
+    ],
+    &quot;checked_dimensions&quot;: [
+      &quot;manifest-contract&quot;,
+      &quot;serialization&quot;
+    ],
+    &quot;verification_gaps&quot;: [
+      {
+        &quot;dimension&quot;: &quot;domain-schema&quot;,
+        &quot;status&quot;: &quot;NOT_TESTED&quot;,
+        &quot;reason&quot;: &quot;Parsing does not validate an application-specific data schema.&quot;
+      },
+      {
+        &quot;dimension&quot;: &quot;factual-support&quot;,
+        &quot;status&quot;: &quot;NOT_TESTED&quot;,
+        &quot;reason&quot;: &quot;Values are not established as accurate by parsing.&quot;
+      },
+      {
+        &quot;dimension&quot;: &quot;task-completion&quot;,
+        &quot;status&quot;: &quot;NOT_TESTED&quot;,
+        &quot;reason&quot;: &quot;Compliance with the user brief remains a recorded review requirement.&quot;
+      }
+    ]
+  }
+]</pre></div><h2>Independent reviews still required</h2><ul><li><b>brief</b> — Record the intended audience, task, constraints and acceptance criteria; compare actual output to those criteria.</li><li><b>substance</b> — Check correctness, specificity, source boundaries and absence of fabricated facts or hidden placeholders.</li><li><b>craft</b> — Review the actual deliverable for intentional decisions, clarity and fit to the approved style.</li><li><b>verification</b> — Use independent checks or reproduction, including a known failure case; report all skipped checks.</li><li><b>handoff</b> — Confirm final file or working product, rights, provenance and disclosed limitations.</li><li><b>claims</b> — Trace substantive claims to inspected evidence; preserve uncertainty, context and accurate terminology.</li><li><b>storyboard</b> — Link each shot to a specific fact, mechanism or reveal; avoid gratuitous generic B-roll.</li><li><b>camera</b> — Check that framing and visual transitions communicate the intended evidence. Where zoom or scale changes are used, verify that they are coherent.</li><li><b>visual-craft</b> — Inspect visual hierarchy, legibility, consistency, relevant evidence and intentional style.</li><li><b>format</b> — Review the actual export in its intended viewing context and against the requested aspect ratio, dimensions and accessibility needs.</li><li><b>sound</b> — Review narration accuracy, pronunciation, caption sync, SFX, music and mix.</li><li><b>release</b> — Review the full export, claim-to-evidence correspondence, legibility, continuity and verified delivery specifications.</li></ul><p>Automated checks cover only declared artifacts and rules. A clean report is not creative approval.</p></body></html>

@@ -1,0 +1,65 @@
+{
+  "profile": "evidence-media",
+  "gates": [
+    {
+      "id": "brief",
+      "requirement": "Record the intended audience, task, constraints and acceptance criteria; compare actual output to those criteria.",
+      "allow_na": false
+    },
+    {
+      "id": "substance",
+      "requirement": "Check correctness, specificity, source boundaries and absence of fabricated facts or hidden placeholders.",
+      "allow_na": false
+    },
+    {
+      "id": "craft",
+      "requirement": "Review the actual deliverable for intentional decisions, clarity and fit to the approved style.",
+      "allow_na": false
+    },
+    {
+      "id": "verification",
+      "requirement": "Use independent checks or reproduction, including a known failure case; report all skipped checks.",
+      "allow_na": false
+    },
+    {
+      "id": "handoff",
+      "requirement": "Confirm final file or working product, rights, provenance and disclosed limitations.",
+      "allow_na": false
+    },
+    {
+      "id": "claims",
+      "requirement": "Trace substantive claims to inspected evidence; preserve uncertainty, context and accurate terminology.",
+      "allow_na": false
+    },
+    {
+      "id": "storyboard",
+      "requirement": "Link each shot to a specific fact, mechanism or reveal; avoid gratuitous generic B-roll.",
+      "allow_na": false
+    },
+    {
+      "id": "camera",
+      "requirement": "Check that framing and visual transitions communicate the intended evidence. Where zoom or scale changes are used, verify that they are coherent.",
+      "allow_na": true
+    },
+    {
+      "id": "visual-craft",
+      "requirement": "Inspect visual hierarchy, legibility, consistency, relevant evidence and intentional style.",
+      "allow_na": false
+    },
+    {
+      "id": "format",
+      "requirement": "Review the actual export in its intended viewing context and against the requested aspect ratio, dimensions and accessibility needs.",
+      "allow_na": false
+    },
+    {
+      "id": "sound",
+      "requirement": "Review narration accuracy, pronunciation, caption sync, SFX, music and mix.",
+      "allow_na": true
+    },
+    {
+      "id": "release",
+      "requirement": "Review the full export, claim-to-evidence correspondence, legibility, continuity and verified delivery specifications.",
+      "allow_na": false
+    }
+  ]
+}

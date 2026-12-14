@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "profile": "evidence-media",
+  "fps": 24,
+  "duration_frames": 48,
+  "width": 90,
+  "height": 160,
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Fixture statement, not a real factual claim.",
+      "source_file": "source.txt",
+      "source_locator": ""
+    }
+  ],
+  "shots": [
+    {
+      "id": "subject",
+      "start": 0,
+      "end": 24,
+      "purpose": "Establish the visible subject.",
+      "claims": [
+        "c1"
+      ]
+    },
+    {
+      "id": "detail",
+      "start": 24,
+      "end": 48,
+      "purpose": "Reveal the evidence.",
+      "claims": [
+        "c1"
+      ],
+      "evidence_zoom": {
+        "subject": "fixture subject",
+        "evidence": "fixture evidence",
+        "from_scale": "organism",
+        "to_scale": "cell"
+      }
+    }
+  ]
+}

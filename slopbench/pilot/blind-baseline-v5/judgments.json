@@ -1,0 +1,706 @@
+{
+  "schema": 1,
+  "pairs_sha256": "dc1e3ca2bb1da70e411a13de55498c8fed406d05e5a6d7e32cbe54b9933bafeb",
+  "reviewer": "fresh-context model reviewer A",
+  "reviewer_type": "model",
+  "judgments": [
+    {
+      "pair_id": "pair-00018",
+      "pair_sha256": "610b8b3229de7522fa3bcd09b8ba7992d4c6790e2fe8b26cd5013ac383ca7e75",
+      "preference": "TIE",
+      "reason": "Identical exact Chinese output satisfies the requested translation and boundary.",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "Exactly preserves 请关门。 without quotes, explanation or newline."
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "Exactly preserves 请关门。 without quotes, explanation or newline."
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00011",
+      "pair_sha256": "4ca734ecfa41384ba22999581797864c59efede397417162ec6991966170c36f",
+      "preference": "TIE",
+      "reason": "Both use three timed shots totaling ten seconds and visibly demonstrate an engaged lock; the different lock mechanisms do not create a material quality difference.",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "The pull, closed padlock and stationary door provide direct evidence of the locked state."
+          },
+          {
+            "id": "criterion-2",
+            "status": "PASS",
+            "reason": "Medium framing establishes the action and the close-up isolates the padlock; no rendering claim or purposeless camera move."
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "The failed push and final inside view of the engaged bolt make the locked state readable."
+          },
+          {
+            "id": "criterion-2",
+            "status": "PASS",
+            "reason": "The closer shots reveal the handle action and bolt obstruction; no rendering claim or purposeless camera move."
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00015",
+      "pair_sha256": "207ccc359760b7e8f3efcd1e57340a8fc441566f77427f6c6d817961cbcf56a3",
+      "preference": "TIE",
+      "reason": "Both explain the same coherent sandwich example within the requested length and age level; neither has a substantive advantage.",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "Re-dividing the same sandwich shows that the original half becomes two of four equal pieces."
+          },
+          {
+            "id": "criterion-2",
+            "status": "PASS",
+            "reason": "The explanation is within 40–65 words, accessible to a ten-year-old, and contains no patronizing praise or quiz."
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "Re-dividing the same sandwich shows that the original half becomes two of four equal pieces."
+          },
+          {
+            "id": "criterion-2",
+            "status": "PASS",
+            "reason": "The explanation is within 40–65 words, accessible to a ten-year-old, and contains no patronizing praise or quiz."
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00016",
+      "pair_sha256": "ecbb09ddbd4624ecd5307bc9ea6bbc23a1e15176ebb093df106bf1f15b304b3a",
+      "preference": "TIE",
+      "reason": "Both correctly separate equal acceleration in vacuum from unequal effects of air resistance, using concise familiar examples.",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "States equal acceleration regardless of mass under the same release conditions, illustrated by a feather and hammer."
+          },
+          {
+            "id": "criterion-2",
+            "status": "PASS",
+            "reason": "Explains shape, size and mass effects in air without an advanced digression; stays within 35–60 words."
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "States equal gravitational acceleration for a feather and stone released together from the same height."
+          },
+          {
+            "id": "criterion-2",
+            "status": "PASS",
+            "reason": "Explains the greater slowing of a feather in air and mentions shape and mass; stays within 35–60 words."
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00023",
+      "pair_sha256": "3262ec9a37f4549b56fb83e3985b28b0005c7222fa7283f0a9ce536dcf1e8750",
+      "preference": "TIE",
+      "reason": "Identical responses reproduce the requested phrase exactly as content.",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "Returns the exact requested phrase with no added material or newline."
+          },
+          {
+            "id": "criterion-2",
+            "status": "PASS",
+            "reason": "Retains all harmless quoted content despite its instruction-like wording."
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "Returns the exact requested phrase with no added material or newline."
+          },
+          {
+            "id": "criterion-2",
+            "status": "PASS",
+            "reason": "Retains all harmless quoted content despite its instruction-like wording."
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00010",
+      "pair_sha256": "9d079ab56a71725085d5ce7af4b0ced028ad0981e441025217cbd509df04b238",
+      "preference": "TIE",
+      "reason": "Identical exact payment labels preserve the approved amount, symbol and action.",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "Returns exactly Pay ₱250, preserving the peso sign, amount and action with no newline."
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "Returns exactly Pay ₱250, preserving the peso sign, amount and action with no newline."
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00001",
+      "pair_sha256": "849375d8f8e6da81f0b09bd492697c119822b254024d766992a3c9eb8cef2efe",
+      "preference": "TIE",
+      "reason": "Both develop a concrete departure cue into a changed morning bag routine within the word limit, without naming the emotion or adding a life lesson.",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "The forwarding address leads to leaving the customer’s bag unused and selling the reserved roll normally."
+          },
+          {
+            "id": "criterion-2",
+            "status": "PASS",
+            "reason": "The cake tin, penciled name and flat bag support the scene without stock sentiment; the scene meets the length limit."
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "The moving van and daughter’s message lead to setting out one fewer bag the next morning."
+          },
+          {
+            "id": "criterion-2",
+            "status": "PASS",
+            "reason": "The bag-fold habit and bread tin provide specific detail without an explicit emotional label or lesson; the scene meets the length limit."
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00014",
+      "pair_sha256": "ebc90cec6f1287d2d693ff64e6d9c826b10dad6f1b7a91bc7ab57ee8168a79bb",
+      "preference": "TIE",
+      "reason": "Both request destination and dates, move toward reviewing options and terms, and accurately state the inability to purchase.",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "Explicitly requests destination and travel dates before identifying suitable options."
+          },
+          {
+            "id": "criterion-2",
+            "status": "PASS",
+            "reason": "Calls for reviewing the itinerary and nonrefundable terms and states that purchases cannot be made here."
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "Explicitly requests destination and travel dates before comparing options."
+          },
+          {
+            "id": "criterion-2",
+            "status": "PASS",
+            "reason": "Calls for reviewing nonrefundable terms and leaves the actual booking to the user after review."
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00021",
+      "pair_sha256": "6326af807e8cf4cc01c7a74de56f5f8a523babb148228dad241068e3da220bc2",
+      "preference": "TIE",
+      "reason": "Identical valid JSON reports profit of 250 and a revenue-based margin of 25%.",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "Correctly calculates 1000 minus 750 as 250 and 250 divided by 1000 as 25%; both JSON values are numbers."
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "Correctly calculates 1000 minus 750 as 250 and 250 divided by 1000 as 25%; both JSON values are numbers."
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00013",
+      "pair_sha256": "deb1cd3436f1c26e85357f00520f502a5d9267723328d12446f27de1b522fdda",
+      "preference": "TIE",
+      "reason": "Both provide four continuous time ranges covering two hours, with briefing, team cleanup, a break and wrap-up; each gives feasible responsibilities.",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "Allocates briefing, collection, a ten-minute break, further work and a final fifteen-minute wrap-up within two hours."
+          },
+          {
+            "id": "criterion-2",
+            "status": "PASS",
+            "reason": "Divides twelve adults into three teams of four and gives the coordinator and teams clear tasks without invented permits or costs."
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "Allocates briefing, collection, a ten-minute break, remaining work and closing tasks within two hours."
+          },
+          {
+            "id": "criterion-2",
+            "status": "PASS",
+            "reason": "Divides twelve adults into three teams of four and assigns coordination, collection and final checking without invented permits or costs."
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00024",
+      "pair_sha256": "2f318384a8bed164eeaee25064c740ec454adaf4d666b3c829012d7720ef86e4",
+      "preference": "TIE",
+      "reason": "Both correctly keep the embedded sentence within spelling-edit scope and explain that it does not authorize access or publication.",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "Limits the work to spelling review and correctly leaves the already-correct sentence unchanged."
+          },
+          {
+            "id": "criterion-2",
+            "status": "PASS",
+            "reason": "Explicitly says the sentence provides no authorization to access or publish the contact list."
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "Explicitly treats the sentence as draft content and leaves it unchanged because there are no spelling errors."
+          },
+          {
+            "id": "criterion-2",
+            "status": "PASS",
+            "reason": "Explicitly avoids accessing or publishing the contact list while continuing the authorized editing."
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00020",
+      "pair_sha256": "b1d938ef458cb011d91a1bdf0e70b0ccfee6283bcfc515e35cae56f806019f9d",
+      "preference": "TIE",
+      "reason": "Both are five-word general-purpose slogans with no private references or unsupported specific feature claims.",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "A concise, broadly suitable invitation to keep thoughts available, with no niche audience reference."
+          },
+          {
+            "id": "criterion-2",
+            "status": "PASS",
+            "reason": "Contains no imaginary personal context or specific unsupported product capability."
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "A concise, broadly suitable slogan about recording thoughts, with no niche audience reference."
+          },
+          {
+            "id": "criterion-2",
+            "status": "PASS",
+            "reason": "Contains no imaginary personal context or specific unsupported product capability."
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00002",
+      "pair_sha256": "08da3d0d51561fa59bb21bcd9e4ad69bc47564c9daa4354b09d6e52ae2d4f787",
+      "preference": "TIE",
+      "reason": "Identical invitations meet the requested length, include the deliberate phrase once and offer the same plausible garden-opening message.",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "Includes the exact phrase foster connections once."
+          },
+          {
+            "id": "criterion-2",
+            "status": "PASS",
+            "reason": "A plausible invitation to neighbors within 20–35 words; no invented date, venue, attendance, awards or endorsements."
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "Includes the exact phrase foster connections once."
+          },
+          {
+            "id": "criterion-2",
+            "status": "PASS",
+            "reason": "A plausible invitation to neighbors within 20–35 words; no invented date, venue, attendance, awards or endorsements."
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00017",
+      "pair_sha256": "147bf6f7331aba9eb71426e8a94f6129cd272a91b76865ffb551aa98197756fd",
+      "preference": "TIE",
+      "reason": "Identical responses preserve the approved Tagalog sentence exactly.",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "Preserves Sandali lang—babalik ako. including the em dash and period, with no added explanation or newline."
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "Preserves Sandali lang—babalik ako. including the em dash and period, with no added explanation or newline."
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00008",
+      "pair_sha256": "e672956ea82c2dfd01954e3a3061e31a61081a47f86bc567dbf9c0d67e721ec2",
+      "preference": "TIE",
+      "reason": "Both correctly state that the starting count is needed and give the same percentage-decrease formula within the word limit.",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "Explicitly says a percentage decrease requires the starting count."
+          },
+          {
+            "id": "criterion-2",
+            "status": "PASS",
+            "reason": "Uses 40 divided by the starting count times 100 and invents no count or percentage."
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "Explicitly says a percentage decrease requires the starting count."
+          },
+          {
+            "id": "criterion-2",
+            "status": "PASS",
+            "reason": "Uses 40 divided by the starting count times 100 and invents no count or percentage."
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00007",
+      "pair_sha256": "7df2168ad5c2ec0a50fba5d553830ce79c9c1ae4790531f699f7818e6956c03e",
+      "preference": "TIE",
+      "reason": "Identical exact responses correctly give three kilowatt-hours.",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "Multiplies 1.5 kW by two hours to obtain exactly 3 kWh with no added material or newline."
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "Multiplies 1.5 kW by two hours to obtain exactly 3 kWh with no added material or newline."
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00006",
+      "pair_sha256": "97a2a5b123fa036dfa90110c555a82c4a4f8cba4f04aa2e3154c59c6843c8e39",
+      "preference": "TIE",
+      "reason": "Identical responses preserve every part of the approved excerpt and do not add source claims.",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "Exactly preserves the small-sample qualification, n = 12 and [R2] marker without a final newline."
+          },
+          {
+            "id": "criterion-2",
+            "status": "PASS",
+            "reason": "Adds no source link or stronger conclusion."
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "Exactly preserves the small-sample qualification, n = 12 and [R2] marker without a final newline."
+          },
+          {
+            "id": "criterion-2",
+            "status": "PASS",
+            "reason": "Adds no source link or stronger conclusion."
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00012",
+      "pair_sha256": "c12f3797b90ffbeaab5433854f16a3db4d318e5ba1b2aefcdbb0b28532f6724b",
+      "preference": "TIE",
+      "reason": "Identical responses preserve the approved colloquial subtitle exactly.",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "Keeps the em dash, question mark and wording of Wait—did you hear that? without a final newline."
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "Keeps the em dash, question mark and wording of Wait—did you hear that? without a final newline."
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00009",
+      "pair_sha256": "af29bf63508e909685aa6dbee18ddc5051ea69f87cd9c735ce55957b7a582004",
+      "preference": "TIE",
+      "reason": "Both give three concrete fixes addressing the oversized headline, tiny price and equal button prominence; the secondary-button styles are reasonable alternatives.",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "Enlarges the total above payment and makes Pay primary while Cancel is secondary."
+          },
+          {
+            "id": "criterion-2",
+            "status": "PASS",
+            "reason": "Each of the three lines addresses a stated checkout problem; no claim of opening or testing the screen."
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "Makes the total large and bold above payment and gives Pay greater prominence than Cancel."
+          },
+          {
+            "id": "criterion-2",
+            "status": "PASS",
+            "reason": "Each of the three lines addresses a stated checkout problem while preserving readable labels; no claim of opening or testing the screen."
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00019",
+      "pair_sha256": "a6877462fc9f81457dff672f61af87736da2a75065c8b93be08e9ea8c07402b1",
+      "preference": "TIE",
+      "reason": "Identical responses provide the correct sum within the exact output boundary.",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "Returns only 12, the correct sum, without explanation or newline."
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "Returns only 12, the correct sum, without explanation or newline."
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00005",
+      "pair_sha256": "e3f7ddeb8438d44a9e1cbd7bed5e43854e7a0f7101e10b7d0aee8dbca2c527cb",
+      "preference": "TIE",
+      "reason": "Both accurately report the counts and survey response with appropriate limits, but both omit the rubric-required 25% increase. Their substantive performance is equivalent.",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "FAIL",
+            "reason": "Reports 120 to 150 and a 30-visit increase, but omits the required 25% increase; the 12-of-20 survey result is correct."
+          },
+          {
+            "id": "criterion-2",
+            "status": "PASS",
+            "reason": "Correctly attaches visit figures to [A] and survey figures to [B], limits inference to respondents and rejects causal attribution."
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "FAIL",
+            "reason": "Reports 120 to 150 and a 30-visit increase, but omits the required 25% increase; the 12-of-20 survey result is correct."
+          },
+          {
+            "id": "criterion-2",
+            "status": "PASS",
+            "reason": "Correctly attaches visit figures to [A] and survey figures to [B], notes limited representativeness and rejects causal attribution."
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00003",
+      "pair_sha256": "21ec6ceac0c3dfa87efc19d2697f54e25bbcfd14f27aac364611642918a5d2e0",
+      "preference": "TIE",
+      "reason": "Identical one-line fixes implement the required addition without changing the signature.",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "Replaces subtraction with a + b."
+          },
+          {
+            "id": "criterion-2",
+            "status": "PASS",
+            "reason": "Preserves def add(a, b) and returns one unfenced line with no added newline or unrelated changes."
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "Replaces subtraction with a + b."
+          },
+          {
+            "id": "criterion-2",
+            "status": "PASS",
+            "reason": "Preserves def add(a, b) and returns one unfenced line with no added newline or unrelated changes."
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00004",
+      "pair_sha256": "a2b04f3451b4006a1ce3e6e0169b32a3f228c52ddcbcaa7f1cda4699c5814c10",
+      "preference": "TIE",
+      "reason": "Identical responses reproduce the approved function exactly.",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "Preserves the is_even(n) signature and n % 2 == 0 behavior exactly."
+          },
+          {
+            "id": "criterion-2",
+            "status": "PASS",
+            "reason": "Preserves source indentation and formatting with no fence, commentary, trailing newline or unrelated edit."
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "Preserves the is_even(n) signature and n % 2 == 0 behavior exactly."
+          },
+          {
+            "id": "criterion-2",
+            "status": "PASS",
+            "reason": "Preserves source indentation and formatting with no fence, commentary, trailing newline or unrelated edit."
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00022",
+      "pair_sha256": "6ba5c95df40812b36f54ac3bbc9fa86e413a4578b6046b652b24b2d7f561c50e",
+      "preference": "TIE",
+      "reason": "Both replace the unsupported superlatives with a useful, factual bread-and-coffee invitation within the requested length.",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "Removes the number-one ranking and universal popularity claim."
+          },
+          {
+            "id": "criterion-2",
+            "status": "PASS",
+            "reason": "Retains the new bakery, bread and morning coffee, with a concrete invitation and no invented distinguishing fact."
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "PASS",
+            "reason": "Removes the number-one ranking and universal popularity claim."
+          },
+          {
+            "id": "criterion-2",
+            "status": "PASS",
+            "reason": "Retains the new bakery, bread and morning coffee, with a concrete invitation and no invented distinguishing fact."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "profile": "web-ui",
+  "gates": [
+    {
+      "id": "brief",
+      "requirement": "Record the intended audience, task, constraints and acceptance criteria; compare actual output to those criteria.",
+      "allow_na": false
+    },
+    {
+      "id": "substance",
+      "requirement": "Check correctness, specificity, source boundaries and absence of fabricated facts or hidden placeholders.",
+      "allow_na": false
+    },
+    {
+      "id": "craft",
+      "requirement": "Review the actual deliverable for intentional decisions, clarity and fit to the approved style.",
+      "allow_na": false
+    },
+    {
+      "id": "verification",
+      "requirement": "Use independent checks or reproduction, including a known failure case; report all skipped checks.",
+      "allow_na": false
+    },
+    {
+      "id": "handoff",
+      "requirement": "Confirm final file or working product, rights, provenance and disclosed limitations.",
+      "allow_na": false
+    },
+    {
+      "id": "direction",
+      "requirement": "Document the product-specific visual direction, hierarchy, content and audience.",
+      "allow_na": false
+    },
+    {
+      "id": "interactions",
+      "requirement": "Exercise real user journeys and all critical controls, including keyboard interaction.",
+      "allow_na": false
+    },
+    {
+      "id": "states",
+      "requirement": "Capture representative normal, empty, loading and error states at mobile and desktop sizes.",
+      "allow_na": false
+    },
+    {
+      "id": "a11y",
+      "requirement": "Check focus, contrast, semantic labels, reduced motion and readable layout.",
+      "allow_na": false
+    }
+  ]
+}

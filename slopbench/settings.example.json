@@ -1,0 +1,7 @@
+{
+  "temperature": 0,
+  "max_output_tokens": 1024,
+  "protocol_message_role": "user",
+  "tool_policy": "none",
+  "notes": "Example settings declaration. Configure the actual runner consistently and record unknown or unsupported settings rather than pretending they were controlled. Do not place credentials here."
+}

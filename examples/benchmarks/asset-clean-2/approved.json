@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "revision": "fixture-only",
+  "assets": [
+    {
+      "state": "fixture:prop[variant=standard]",
+      "status": "approved",
+      "sha256": "a9d1b8cfafbe673c4ee116e94c313e1eebba1605aa30ab38a86dbe856d5a291e"
+    }
+  ]
+}

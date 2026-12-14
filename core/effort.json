@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "kind": "descriptive-guidance",
+  "notice": "The receiving AI or user applies these rules. This file does not measure task risk or control model compute automatically.",
+  "default": "infer from the task",
+  "modes": [
+    {
+      "id": "light",
+      "when": ["A simple factual explanation within stable supplied context", "A reversible edit with clear constraints", "A brief conversational reply"],
+      "actions": ["Answer or edit directly", "Check the main requirement and avoid meaning changes"],
+      "avoid": ["Mandatory visible audit", "Unnecessary tools", "Changing already-correct content"]
+    },
+    {
+      "id": "standard",
+      "when": ["A substantial draft or artifact", "Several requirements or mixed domains", "A meaningful chance of omission or regression"],
+      "actions": ["Identify observable acceptance criteria", "Draft or implement", "Check likely costly defects", "Repair concrete findings and recheck affected criteria"],
+      "avoid": ["Treating self-review as independent proof", "Rewriting for novelty alone"]
+    },
+    {
+      "id": "deep",
+      "when": ["A consequential decision", "Complex dependencies or uncertain evidence", "A failure whose cost warrants more checking"],
+      "actions": ["Identify critical assumptions and failure paths", "Use independent sources, tests or actual output inspection where available", "Try realistic counterexamples", "Report specific remaining verification gaps"],
+      "avoid": ["Unlimited critique loops", "Inventing inaccessible evidence", "Confusing an approval attestation with authenticated truth"]
+    }
+  ],
+  "override": "An explicit user budget or requested mode guides effort; it does not authorize false claims or bypass higher-priority requirements.",
+  "stopping_rule": "Stop when applicable criteria are met, a named blocker prevents progress, or additional work has little expected value. Repeat repair only for a concrete defect within the authorized budget."
+}

@@ -1,0 +1,60 @@
+{
+  "profile": "animation",
+  "gates": [
+    {
+      "id": "brief",
+      "requirement": "Record the intended audience, task, constraints and acceptance criteria; compare actual output to those criteria.",
+      "allow_na": false
+    },
+    {
+      "id": "substance",
+      "requirement": "Check correctness, specificity, source boundaries and absence of fabricated facts or hidden placeholders.",
+      "allow_na": false
+    },
+    {
+      "id": "craft",
+      "requirement": "Review the actual deliverable for intentional decisions, clarity and fit to the approved style.",
+      "allow_na": false
+    },
+    {
+      "id": "verification",
+      "requirement": "Use independent checks or reproduction, including a known failure case; report all skipped checks.",
+      "allow_na": false
+    },
+    {
+      "id": "handoff",
+      "requirement": "Confirm final file or working product, rights, provenance and disclosed limitations.",
+      "allow_na": false
+    },
+    {
+      "id": "storyboard",
+      "requirement": "Review shot purpose, readable staging, screen direction, and story beats against the approved animatic.",
+      "allow_na": false
+    },
+    {
+      "id": "motion",
+      "requirement": "Inspect representative keyframes and actual playback for anticipation, timing, weight, contact, arcs, and character acting.",
+      "allow_na": false
+    },
+    {
+      "id": "camera",
+      "requirement": "Review each cut, focal subject, framing, continuity and motivated movement; flag disorienting zooms.",
+      "allow_na": false
+    },
+    {
+      "id": "render",
+      "requirement": "Reopen final video; review frame range, missing or repeated frames, visible artifacts, clipping and render settings.",
+      "allow_na": false
+    },
+    {
+      "id": "sound",
+      "requirement": "Review synchronization, ambience, dialogue/SFX intelligibility, mix consistency and rights.",
+      "allow_na": true
+    },
+    {
+      "id": "edit",
+      "requirement": "Review the full cut at normal speed and inspect any high-risk transition frame by frame.",
+      "allow_na": false
+    }
+  ]
+}

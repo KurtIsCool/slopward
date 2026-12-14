@@ -1,0 +1,192 @@
+{
+  "schema": 1,
+  "notice": "Original craft guidance and synthetic illustrations. These patterns suggest context-sensitive moves; they are not universal style rules or measured performance results.",
+  "patterns": [
+    {
+      "id": "mechanism-before-hype",
+      "domains": [
+        "writing",
+        "business"
+      ],
+      "use_when": "A benefit claim is vague.",
+      "move": "Show the concrete action and its consequence using supplied facts.",
+      "avoid": "Inventing a number or testimonial to create specificity.",
+      "example": {
+        "before": "A powerful productivity solution.",
+        "after": "Your unfinished form is saved locally, so a closed tab does not erase it."
+      },
+      "verification": "Confirm that local saving and recovery are real described behavior."
+    },
+    {
+      "id": "decision-relevant-distinction",
+      "domains": [
+        "business",
+        "planning",
+        "research"
+      ],
+      "use_when": "Options look similar.",
+      "move": "Name the tradeoff that changes the choice under the user's criteria.",
+      "avoid": "Listing every difference with equal weight.",
+      "example": {
+        "before": "Both options have pros and cons.",
+        "after": "Choose A when offline access is essential; choose B when shared editing matters more."
+      },
+      "verification": "Trace the tradeoff to supplied or inspected option behavior."
+    },
+    {
+      "id": "specific-observation",
+      "domains": [
+        "writing",
+        "media"
+      ],
+      "use_when": "A description feels interchangeable.",
+      "move": "Use a relevant visible action, object or sensory detail to imply the intended effect.",
+      "avoid": "Adding decorative adjectives without an observable difference.",
+      "example": {
+        "before": "The room felt lonely.",
+        "after": "Two cups sat on the table. Only one was warm."
+      },
+      "verification": "Check that the detail fits the scene and requested style."
+    },
+    {
+      "id": "causal-story-beat",
+      "domains": [
+        "writing",
+        "media"
+      ],
+      "use_when": "Events occur but do not change the story.",
+      "move": "Let a choice create a consequence that changes the next action.",
+      "avoid": "Random escalation or unexplained reversals.",
+      "example": {
+        "before": "She finds a key, then runs, then sees a door.",
+        "after": "She gives away the only key to save her friend, then reaches the locked exit."
+      },
+      "verification": "Check continuity, character motivation and the consequence of the choice."
+    },
+    {
+      "id": "evidence-next-to-claim",
+      "domains": [
+        "research",
+        "design",
+        "math-data"
+      ],
+      "use_when": "The reader must search for support.",
+      "move": "Put the relevant observation, source locator or calculation near the claim.",
+      "avoid": "Using a citation or chart as decoration.",
+      "example": {
+        "before": "The result improved. See appendix.",
+        "after": "Errors fell from 12 to 8 in the supplied 40-item sample; that is four fewer errors."
+      },
+      "verification": "Recalculate and ensure the evidence supports the same measure and scope."
+    },
+    {
+      "id": "revealing-example",
+      "domains": [
+        "learning",
+        "math-data",
+        "code"
+      ],
+      "use_when": "A concept is correct but hard to apply.",
+      "move": "Choose a small example that exposes the governing rule, then vary one consequential input.",
+      "avoid": "A large example whose incidental detail hides the concept.",
+      "example": {
+        "before": "An average depends on the values.",
+        "after": "For 2, 4 and 9, the mean is 5. Replacing 9 with 90 raises it to 32, showing sensitivity to large values."
+      },
+      "verification": "Recalculate and make sure the example illustrates the intended principle without overgeneralizing."
+    },
+    {
+      "id": "useful-counterexample",
+      "domains": [
+        "learning",
+        "research",
+        "code"
+      ],
+      "use_when": "An apparently sound rule may fail.",
+      "move": "Test the boundary that distinguishes the intended rule from a tempting shortcut.",
+      "avoid": "Adversarial trivia unrelated to likely use.",
+      "example": {
+        "before": "The function works for positive inputs.",
+        "after": "Also check zero and a negative input if the documented domain includes them."
+      },
+      "verification": "Keep the case within the actual contract and state the expected result."
+    },
+    {
+      "id": "visible-action-hierarchy",
+      "domains": [
+        "design"
+      ],
+      "use_when": "A screen has competing elements.",
+      "move": "Give the user's next task a clear label, reading order and focus state.",
+      "avoid": "Making every control equally loud.",
+      "example": {
+        "before": "Three unlabeled icon buttons share the same emphasis.",
+        "after": "Use a clear primary action and readable secondary actions, with meaningful labels."
+      },
+      "verification": "Operate the rendered interface with representative content and keyboard navigation where applicable."
+    },
+    {
+      "id": "earned-brevity",
+      "domains": [
+        "writing",
+        "conversation"
+      ],
+      "use_when": "The answer is longer than its purpose requires.",
+      "move": "Keep the information needed for the next understanding or action; remove repeated setup.",
+      "avoid": "Deleting qualifications that change meaning.",
+      "example": {
+        "before": "I would like to take this opportunity to inform you that the meeting is at noon.",
+        "after": "The meeting is at noon."
+      },
+      "verification": "Check that no required date, condition, tone or context was removed."
+    },
+    {
+      "id": "controlled-contrast",
+      "domains": [
+        "writing",
+        "design",
+        "media"
+      ],
+      "use_when": "The brief needs emphasis or rhythm.",
+      "move": "Vary one meaningful element against a stable context.",
+      "avoid": "Random novelty in every element.",
+      "example": {
+        "before": "Every shot has a different style and frantic motion.",
+        "after": "Hold a stable wide shot, then cut closer when the character makes the crucial choice."
+      },
+      "verification": "Inspect whether the contrast directs attention to the intended moment."
+    },
+    {
+      "id": "honest-next-step",
+      "domains": [
+        "planning",
+        "business",
+        "conversation"
+      ],
+      "use_when": "A blocker prevents completion.",
+      "move": "Name the missing input or capability and provide the useful work already completed.",
+      "avoid": "Pretending success or asking broad permission again.",
+      "example": {
+        "before": "Done, everything is handled.",
+        "after": "The draft is ready. Sending requires the recipient address."
+      },
+      "verification": "Match the stated completion and blocker to the actual task state."
+    },
+    {
+      "id": "preserve-effective-work",
+      "domains": [
+        "writing",
+        "code",
+        "translation"
+      ],
+      "use_when": "The original already meets the brief.",
+      "move": "Keep strong passages or behavior and make only justified changes.",
+      "avoid": "Treating edit volume as a quality metric.",
+      "example": {
+        "before": "Rewrite every sentence to demonstrate improvement.",
+        "after": "Retain the accurate, clear sentence; correct only the identified error."
+      },
+      "verification": "Compare changes with concrete defects and check semantic or behavioral regressions."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "OWNER/REPO",
+  "github_id": "",
+  "visibility": "public",
+  "state": "inspected",
+  "commit": "",
+  "reviewer": "",
+  "rationale": "Replace with actual inspection rationale",
+  "domains": ["code"],
+  "role": "",
+  "conflicts": [],
+  "evidence": [],
+  "license_review": "NOT_TESTED",
+  "permissions_review": "NOT_TESTED",
+  "dependency_review": "NOT_TESTED",
+  "source_review": "NOT_TESTED",
+  "benchmark_review": "NOT_TESTED",
+  "corpus_review": "NOT_TESTED",
+  "benchmark": null,
+  "review_evidence": [],
+  "measured_cost": null,
+  "fork_lineage": "unknown"
+}

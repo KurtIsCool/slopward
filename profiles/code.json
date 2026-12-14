@@ -1,0 +1,55 @@
+{
+  "profile": "code",
+  "gates": [
+    {
+      "id": "brief",
+      "requirement": "Record the intended audience, task, constraints and acceptance criteria; compare actual output to those criteria.",
+      "allow_na": false
+    },
+    {
+      "id": "substance",
+      "requirement": "Check correctness, specificity, source boundaries and absence of fabricated facts or hidden placeholders.",
+      "allow_na": false
+    },
+    {
+      "id": "craft",
+      "requirement": "Review the actual deliverable for intentional decisions, clarity and fit to the approved style.",
+      "allow_na": false
+    },
+    {
+      "id": "verification",
+      "requirement": "Use independent checks or reproduction, including a known failure case; report all skipped checks.",
+      "allow_na": false
+    },
+    {
+      "id": "handoff",
+      "requirement": "Confirm final file or working product, rights, provenance and disclosed limitations.",
+      "allow_na": false
+    },
+    {
+      "id": "behavior",
+      "requirement": "Run representative real-path tests; include positive, negative and regression cases.",
+      "allow_na": false
+    },
+    {
+      "id": "contracts",
+      "requirement": "Check APIs, dependencies, data migrations, input validation and error handling against existing contracts.",
+      "allow_na": false
+    },
+    {
+      "id": "scope",
+      "requirement": "Review diff for duplicated logic, unnecessary abstraction, hidden fallback and unrelated changes.",
+      "allow_na": false
+    },
+    {
+      "id": "security",
+      "requirement": "Review secrets, auth boundaries, dependency provenance and sensitive data handling.",
+      "allow_na": false
+    },
+    {
+      "id": "tests",
+      "requirement": "Demonstrate at least one fixture fails when the relevant behavior is broken.",
+      "allow_na": false
+    }
+  ]
+}

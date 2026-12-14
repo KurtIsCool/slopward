@@ -1,0 +1,209 @@
+{
+  "schema": 1,
+  "snapshot": {
+    "config": {
+      "schema": 1,
+      "profile": "evidence-media",
+      "phase": "preflight",
+      "artifacts": [
+        "scene.json"
+      ],
+      "instructions": [],
+      "dependencies": [
+        "source.txt"
+      ],
+      "media_manifest": "scene.json"
+    },
+    "profile_sha256": "e4a5319e84cc7f020dfe0da649746e84dcdd2935efd01105fe32debf468d180a",
+    "profile_hashes": {
+      "evidence-media": "e4a5319e84cc7f020dfe0da649746e84dcdd2935efd01105fe32debf468d180a"
+    },
+    "engine": "b611172f2ea295a66a41fe2fd216f766adea13e8f50698f8a600d75806f7d000",
+    "files": {
+      "scene.json": "a9d2927b4667109b8a4426ff27c2e2b9b1a22ecbdc724a003d17d95eaf80db0a",
+      "source.txt": "f207d9766f0ca48ae471501e69d0b42c1f2c9f8a8b8b63306fb063aa33e5c7aa"
+    }
+  },
+  "snapshot_id": "30e7abf5a45c3e87292a020749ccc72795ab1c7ea7f6375f222207610b284fe8",
+  "environment": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "results": [
+    {
+      "task": {
+        "id": "json-syntax:scene.json",
+        "adapter": "json-syntax",
+        "artifact": "scene.json",
+        "inputs": [
+          "scene.json",
+          "source.txt"
+        ],
+        "options": {},
+        "advisory": false
+      },
+      "cache_key": "b48789f34ed729f327c2b41c383cda916d7ea96528a8f998071ec3fee570f704",
+      "cached": false,
+      "status": "PASS",
+      "findings": [],
+      "elapsed_ms": 0.676
+    },
+    {
+      "task": {
+        "id": "media-preflight:scene.json",
+        "adapter": "media-preflight",
+        "artifact": "scene.json",
+        "inputs": [
+          "scene.json",
+          "source.txt"
+        ],
+        "options": {
+          "profile": "evidence-media",
+          "bound_paths": [
+            "scene.json",
+            "source.txt"
+          ]
+        },
+        "advisory": false
+      },
+      "cache_key": "d9764340d26a46a449528f58a1de418b9e5a709b6282e7c81356802c001ee740",
+      "cached": false,
+      "status": "PASS",
+      "findings": [],
+      "elapsed_ms": 0.546
+    }
+  ],
+  "cache_hits": 0,
+  "executed": 2,
+  "blockers": [],
+  "status": "CHECKS_COMPLETE_MANUAL_REVIEW_REQUIRED",
+  "manual_gates": [
+    {
+      "id": "brief",
+      "requirement": "Record the intended audience, task, constraints and acceptance criteria; compare actual output to those criteria.",
+      "allow_na": false
+    },
+    {
+      "id": "substance",
+      "requirement": "Check correctness, specificity, source boundaries and absence of fabricated facts or hidden placeholders.",
+      "allow_na": false
+    },
+    {
+      "id": "craft",
+      "requirement": "Review the actual deliverable for intentional decisions, clarity and fit to the approved style.",
+      "allow_na": false
+    },
+    {
+      "id": "verification",
+      "requirement": "Use independent checks or reproduction, including a known failure case; report all skipped checks.",
+      "allow_na": false
+    },
+    {
+      "id": "handoff",
+      "requirement": "Confirm final file or working product, rights, provenance and disclosed limitations.",
+      "allow_na": false
+    },
+    {
+      "id": "claims",
+      "requirement": "Trace substantive claims to inspected evidence; preserve uncertainty, context and accurate terminology.",
+      "allow_na": false
+    },
+    {
+      "id": "storyboard",
+      "requirement": "Link each shot to a specific fact, mechanism or reveal; avoid gratuitous generic B-roll.",
+      "allow_na": false
+    },
+    {
+      "id": "camera",
+      "requirement": "Check that framing and visual transitions communicate the intended evidence. Where zoom or scale changes are used, verify that they are coherent.",
+      "allow_na": true
+    },
+    {
+      "id": "visual-craft",
+      "requirement": "Inspect visual hierarchy, legibility, consistency, relevant evidence and intentional style.",
+      "allow_na": false
+    },
+    {
+      "id": "format",
+      "requirement": "Review the actual export in its intended viewing context and against the requested aspect ratio, dimensions and accessibility needs.",
+      "allow_na": false
+    },
+    {
+      "id": "sound",
+      "requirement": "Review narration accuracy, pronunciation, caption sync, SFX, music and mix.",
+      "allow_na": true
+    },
+    {
+      "id": "release",
+      "requirement": "Review the full export, claim-to-evidence correspondence, legibility, continuity and verified delivery specifications.",
+      "allow_na": false
+    }
+  ],
+  "coverage": [
+    {
+      "artifact": "scene.json",
+      "format": ".json",
+      "coverage_status": "LIMITED_CHECKS_RUN",
+      "automated_checks": [
+        {
+          "id": "json-syntax:scene.json",
+          "adapter": "json-syntax",
+          "dimension": "serialization",
+          "scope": "JSON grammar, duplicate keys, and non-finite literals",
+          "advisory": false,
+          "status": "PASS"
+        },
+        {
+          "id": "media-preflight:scene.json",
+          "adapter": "media-preflight",
+          "dimension": "manifest-contract",
+          "scope": "Declared media manifest structure and bound references",
+          "advisory": false,
+          "status": "PASS"
+        }
+      ],
+      "checked_dimensions": [
+        "manifest-contract",
+        "serialization"
+      ],
+      "verification_gaps": [
+        {
+          "dimension": "domain-schema",
+          "status": "NOT_TESTED",
+          "reason": "Parsing does not validate an application-specific data schema."
+        },
+        {
+          "dimension": "factual-support",
+          "status": "NOT_TESTED",
+          "reason": "Values are not established as accurate by parsing."
+        },
+        {
+          "dimension": "task-completion",
+          "status": "NOT_TESTED",
+          "reason": "Compliance with the user brief remains a recorded review requirement."
+        }
+      ]
+    }
+  ],
+  "coverage_digest": "6c5ce4fddfea8e544140c328db748a35c9098c84ddcb679a874083a22420b09d",
+  "verification_gaps": [
+    {
+      "artifact": "scene.json",
+      "dimension": "domain-schema",
+      "status": "NOT_TESTED",
+      "reason": "Parsing does not validate an application-specific data schema."
+    },
+    {
+      "artifact": "scene.json",
+      "dimension": "factual-support",
+      "status": "NOT_TESTED",
+      "reason": "Values are not established as accurate by parsing."
+    },
+    {
+      "artifact": "scene.json",
+      "dimension": "task-completion",
+      "status": "NOT_TESTED",
+      "reason": "Compliance with the user brief remains a recorded review requirement."
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "version": "5.0.1",
+  "release_kind": "publication_patch",
+  "date": "2026-12-14",
+  "status": "LOCAL_PUBLICATION_CHECKS_PASSED",
+  "software_tests": {
+    "command": "python -m unittest discover -s tests -v",
+    "tests": 204,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "elapsed_seconds": 4.54,
+    "environment": {
+      "os": "Linux",
+      "python": "3.12.16"
+    },
+    "log": "data/verification/publication-tests.log",
+    "log_sha256": "4765202c13e36e936971628bfd18206ca6923e668a8158e5580f1cb643b8a70a",
+    "scope": "Software behavior, not model efficacy or hosted CI."
+  },
+  "cli_checks": [
+    {
+      "command": "python slopward.py bench validate",
+      "status": "VALID",
+      "cases": 60
+    },
+    {
+      "command": "python slopward.py knowledge validate",
+      "status": "STRUCTURE_VALID"
+    },
+    {
+      "command": "python slopward.py lab --split validation",
+      "status": "MEASURED",
+      "scope": "Synthetic checker fixtures only; no new efficacy claim."
+    },
+    {
+      "command": "python slopward.py run --root examples/benchmarks/asset-clean --no-cache",
+      "status": "CHECKS_COMPLETE_MANUAL_REVIEW_REQUIRED"
+    },
+    {
+      "command": "python slopward.py run --root examples/benchmarks/evidence-clean --no-cache",
+      "status": "CHECKS_COMPLETE_MANUAL_REVIEW_REQUIRED"
+    }
+  ],
+  "preserved_history": {
+    "baseline_version": "5.0.0",
+    "baseline_archive_sha256": "937799e9891bc51efcc6b86d7ec20a32300366fe4b3efcb3b16ef7cd826e68ef",
+    "files_compared": 24,
+    "all_byte_identical": true,
+    "files": [
+      "slopbench/pilot/PLAN.json",
+      "slopbench/pilot/README.md",
+      "slopbench/pilot/blind-baseline-v5/judgments.json",
+      "slopbench/pilot/blind-baseline-v5/judgments.template.json",
+      "slopbench/pilot/blind-baseline-v5/mapping.private.json",
+      "slopbench/pilot/blind-baseline-v5/pairs.json",
+      "slopbench/pilot/blind-baseline-v5-report.json",
+      "slopbench/pilot/blind-v4-v5/judgments.json",
+      "slopbench/pilot/blind-v4-v5/judgments.template.json",
+      "slopbench/pilot/blind-v4-v5/mapping.private.json",
+      "slopbench/pilot/blind-v4-v5/pairs.json",
+      "slopbench/pilot/blind-v4-v5-report.json",
+      "slopbench/pilot/constraints-report.json",
+      "slopbench/pilot/corpus-used.json",
+      "slopbench/pilot/responses.json",
+      "slopbench/pilot/run/cases.json",
+      "slopbench/pilot/run/jobs.json",
+      "slopbench/pilot/run/manifest.json",
+      "slopbench/pilot/run/responses.template.json",
+      "SLOPWARD.txt",
+      "SLOPWARD.md",
+      "slopbench/prompts/v4.txt",
+      "data/release-report.json",
+      "data/verification/tests.log"
+    ],
+    "notice": "This is an integrity comparison against the supplied v5 archive, not a signature or new evaluation."
+  },
+  "publication_checks": {
+    "status": "PASS",
+    "checks": [
+      "Byte manifest matches 283 public source files",
+      "Plain-text and Markdown protocol copies are identical",
+      "Inspected 170 local file links (remote URLs and fragment IDs not checked)",
+      "Scanned 281 public UTF-8 files for bounded credential and build-path patterns",
+      "scripts/catalog.py --check passed",
+      "scripts/browser_catalog.py --check passed",
+      "scripts/start_page.py --check passed",
+      "scripts/render_showcase.py --check passed",
+      "examples/showcase/check_code_example.py  passed"
+    ],
+    "not_run": [],
+    "errors": [],
+    "scope": "Local publication checks only; not a security audit, hosted CI run or model-quality benchmark."
+  },
+  "showcase": {
+    "kind": "Original edited demonstrations from fictional briefs",
+    "expected_images": 3,
+    "manifest": "docs/assets/showcase-manifest.json",
+    "scope": "Illustrations of the intended standard; not sampled model outputs or before/after efficacy measurements.",
+    "images": [
+      {
+        "file": "before-after-website.png",
+        "width": 2400,
+        "height": 2360,
+        "bytes": 319956,
+        "sha256": "8551fd41be914fffef53f339134a3c2880a896c5a94cfd29439a2c269165addc"
+      },
+      {
+        "file": "before-after-writing.png",
+        "width": 2400,
+        "height": 2154,
+        "bytes": 295063,
+        "sha256": "07404e031057e2b8ce5fe322c00b8cef2c8976425717a8fcd259fcf6b3bf8033"
+      },
+      {
+        "file": "before-after-code.png",
+        "width": 2400,
+        "height": 2054,
+        "bytes": 201797,
+        "sha256": "a7fc5fc7758f600e101b9d3fbf3a8bdfc9e17aadabad44962ed395d3a4514cc5"
+      }
+    ],
+    "visual_inspection": "All three PNGs opened and inspected; no visible text clipping in final renders.",
+    "integrity_check": "PASS; also passed with python -S (standard library only)."
+  },
+  "hosted_ci": {
+    "status": "NOT_RUN",
+    "configured_os": [
+      "ubuntu-latest",
+      "windows-latest"
+    ],
+    "configured_python": [
+      "3.10",
+      "3.12"
+    ],
+    "notice": "The destination repository must run the matrix before it can be called verified."
+  },
+  "remote_publication": {
+    "repository_created": false,
+    "changes_pushed": false,
+    "release_published": false,
+    "site_deployed": false
+  },
+  "model_efficacy": {
+    "new_evaluation": false,
+    "reference": "docs/EVALUATION.md"
+  },
+  "package_roundtrip": {
+    "extracted_release_check": "PASS",
+    "archive_files": 284,
+    "git_stage_files": 284,
+    "git_staged_bytes_match_archive": true,
+    "git_whitespace_check": "PASS",
+    "same_environment_archive_rebuild_identical": true,
+    "no_commit_or_remote_created": true
+  }
+}

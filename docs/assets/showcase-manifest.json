@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "caption": "Illustrative example · edited demonstration, not a model benchmark.",
+  "purpose": "Original edited demonstrations; no measured model comparison.",
+  "license": "MIT; see the repository LICENSE",
+  "sources": {
+    "examples/showcase/showcase.css": "8c07b197ee705534e4ee329bb70bfe0bca662fcd83692db07ba896b43571ae8d",
+    "examples/showcase/website.html": "98644b98caa192add86246a37583da2e3821c3c1e0c933f3066f028dd90b06bb",
+    "examples/showcase/writing.html": "b4cd6bbe6dba7e2cf2ea77915143139feba20a8ed28611026cc364176a0d1a92",
+    "examples/showcase/code.html": "52d1af1ab238385d7dc959d26e2b357fc0d0b69d0cc910c5034b937b2bfa1dd3",
+    "examples/showcase/mean_before.py": "e89b02cc297e57c29e36c59a327c6f7d04c1f2effd53da2968cc532b2d959516",
+    "examples/showcase/mean_after.py": "a07958a3205d3d7ccbdfd9877a8a5002091336926137184c6a0e1b748634f2f0",
+    "examples/showcase/check_code_example.py": "2df80d101874dc126fd9050359556183e24d6cf58adf59d3eaad425242a37151",
+    "scripts/render_showcase.py": "5b5ffe1436dc5977a725744aae1f33d23c4c8ce214df86f05df903d83c5c1362"
+  },
+  "renderer": {
+    "engine": "WeasyPrint HTML/CSS to PDF; PyMuPDF PDF to PNG",
+    "weasyprint_version": "70.0",
+    "pymupdf_version": "1.26.6",
+    "width_css_px": 1200,
+    "pixels_per_css_px": 2,
+    "network_access": "disabled by local-only resource fetcher",
+    "javascript": "not executed; browser interactions not tested"
+  },
+  "checks": [
+    "Each HTML layout fits on one PDF page",
+    "Title and disclosure are present in extracted rendered text",
+    "Rendered text bounding boxes fit inside the exported image",
+    "Displayed Python functions equal the accompanying source functions",
+    "Displayed empty and nonempty cases plus two preservation controls executed"
+  ],
+  "assets": [
+    {
+      "file": "before-after-website.png",
+      "width": 2400,
+      "height": 2360,
+      "bytes": 319956,
+      "sha256": "8551fd41be914fffef53f339134a3c2880a896c5a94cfd29439a2c269165addc",
+      "source": "examples/showcase/website.html"
+    },
+    {
+      "file": "before-after-writing.png",
+      "width": 2400,
+      "height": 2154,
+      "bytes": 295063,
+      "sha256": "07404e031057e2b8ce5fe322c00b8cef2c8976425717a8fcd259fcf6b3bf8033",
+      "source": "examples/showcase/writing.html"
+    },
+    {
+      "file": "before-after-code.png",
+      "width": 2400,
+      "height": 2054,
+      "bytes": 201797,
+      "sha256": "a7fc5fc7758f600e101b9d3fbf3a8bdfc9e17aadabad44962ed395d3a4514cc5",
+      "source": "examples/showcase/code.html"
+    }
+  ]
+}

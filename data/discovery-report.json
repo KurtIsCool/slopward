@@ -1,0 +1,18 @@
+{
+  "status": "snapshot_only",
+  "reason": "bundled connector search snapshot; no REST crawl in this command",
+  "run": null,
+  "task_states": {},
+  "candidate_count": 730,
+  "new_vs_seed": 676,
+  "public_rest_metadata_count": 0,
+  "source_observations": 865,
+  "historical_gap_tasks": 0,
+  "events": [],
+  "limitations": [
+    "Finite indexed public search scope only; no completeness guarantee.",
+    "Connector and README leads are not audited or endorsed.",
+    "Incremental search is push-based; full reconciliation is scheduled every 30 days.",
+    "Legacy code search is capped and only attempted during full scans; unresolved gaps remain visible."
+  ]
+}

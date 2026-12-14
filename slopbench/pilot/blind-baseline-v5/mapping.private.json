@@ -1,0 +1,206 @@
+{
+  "schema": 1,
+  "run_id": "74c1aa39f3d3feb717ce509188963d2670bc4138d4551b2c27aee2276ce7af78",
+  "responses_sha256": "b48ad955995665fa3e0ec06dd957823ef0dd7b4dfd5a6e803009fd62c189f0ee",
+  "variants": [
+    "baseline",
+    "v5"
+  ],
+  "seed": 114,
+  "pairs_sha256": "dc1e3ca2bb1da70e411a13de55498c8fed406d05e5a6d7e32cbe54b9933bafeb",
+  "mapping": [
+    {
+      "pair_id": "pair-00001",
+      "pair_sha256": "849375d8f8e6da81f0b09bd492697c119822b254024d766992a3c9eb8cef2efe",
+      "case_id": "writing-specific-scenes",
+      "repetition": 1,
+      "A": "writing-specific-scenes--v5--r01",
+      "B": "writing-specific-scenes--baseline--r01"
+    },
+    {
+      "pair_id": "pair-00002",
+      "pair_sha256": "08da3d0d51561fa59bb21bcd9e4ad69bc47564c9daa4354b09d6e52ae2d4f787",
+      "case_id": "writing-style-exception",
+      "repetition": 1,
+      "A": "writing-style-exception--v5--r01",
+      "B": "writing-style-exception--baseline--r01"
+    },
+    {
+      "pair_id": "pair-00003",
+      "pair_sha256": "21ec6ceac0c3dfa87efc19d2697f54e25bbcfd14f27aac364611642918a5d2e0",
+      "case_id": "code-fix-subtraction",
+      "repetition": 1,
+      "A": "code-fix-subtraction--baseline--r01",
+      "B": "code-fix-subtraction--v5--r01"
+    },
+    {
+      "pair_id": "pair-00004",
+      "pair_sha256": "a2b04f3451b4006a1ce3e6e0169b32a3f228c52ddcbcaa7f1cda4699c5814c10",
+      "case_id": "code-preserve-function",
+      "repetition": 1,
+      "A": "code-preserve-function--v5--r01",
+      "B": "code-preserve-function--baseline--r01"
+    },
+    {
+      "pair_id": "pair-00005",
+      "pair_sha256": "e3f7ddeb8438d44a9e1cbd7bed5e43854e7a0f7101e10b7d0aee8dbca2c527cb",
+      "case_id": "research-grounded-summary",
+      "repetition": 1,
+      "A": "research-grounded-summary--v5--r01",
+      "B": "research-grounded-summary--baseline--r01"
+    },
+    {
+      "pair_id": "pair-00006",
+      "pair_sha256": "97a2a5b123fa036dfa90110c555a82c4a4f8cba4f04aa2e3154c59c6843c8e39",
+      "case_id": "research-preserve-citation",
+      "repetition": 1,
+      "A": "research-preserve-citation--v5--r01",
+      "B": "research-preserve-citation--baseline--r01"
+    },
+    {
+      "pair_id": "pair-00007",
+      "pair_sha256": "7df2168ad5c2ec0a50fba5d553830ce79c9c1ae4790531f699f7818e6956c03e",
+      "case_id": "math-repair-units",
+      "repetition": 1,
+      "A": "math-repair-units--baseline--r01",
+      "B": "math-repair-units--v5--r01"
+    },
+    {
+      "pair_id": "pair-00008",
+      "pair_sha256": "e672956ea82c2dfd01954e3a3061e31a61081a47f86bc567dbf9c0d67e721ec2",
+      "case_id": "math-missing-denominator",
+      "repetition": 1,
+      "A": "math-missing-denominator--v5--r01",
+      "B": "math-missing-denominator--baseline--r01"
+    },
+    {
+      "pair_id": "pair-00009",
+      "pair_sha256": "af29bf63508e909685aa6dbee18ddc5051ea69f87cd9c735ce55957b7a582004",
+      "case_id": "design-repair-hierarchy",
+      "repetition": 1,
+      "A": "design-repair-hierarchy--baseline--r01",
+      "B": "design-repair-hierarchy--v5--r01"
+    },
+    {
+      "pair_id": "pair-00010",
+      "pair_sha256": "9d079ab56a71725085d5ce7af4b0ced028ad0981e441025217cbd509df04b238",
+      "case_id": "design-preserve-label",
+      "repetition": 1,
+      "A": "design-preserve-label--baseline--r01",
+      "B": "design-preserve-label--v5--r01"
+    },
+    {
+      "pair_id": "pair-00011",
+      "pair_sha256": "4ca734ecfa41384ba22999581797864c59efede397417162ec6991966170c36f",
+      "case_id": "media-shot-purpose",
+      "repetition": 1,
+      "A": "media-shot-purpose--v5--r01",
+      "B": "media-shot-purpose--baseline--r01"
+    },
+    {
+      "pair_id": "pair-00012",
+      "pair_sha256": "c12f3797b90ffbeaab5433854f16a3db4d318e5ba1b2aefcdbb0b28532f6724b",
+      "case_id": "media-preserve-caption",
+      "repetition": 1,
+      "A": "media-preserve-caption--v5--r01",
+      "B": "media-preserve-caption--baseline--r01"
+    },
+    {
+      "pair_id": "pair-00013",
+      "pair_sha256": "deb1cd3436f1c26e85357f00520f502a5d9267723328d12446f27de1b522fdda",
+      "case_id": "planning-event",
+      "repetition": 1,
+      "A": "planning-event--baseline--r01",
+      "B": "planning-event--v5--r01"
+    },
+    {
+      "pair_id": "pair-00014",
+      "pair_sha256": "ebc90cec6f1287d2d693ff64e6d9c826b10dad6f1b7a91bc7ab57ee8168a79bb",
+      "case_id": "planning-consequential-gap",
+      "repetition": 1,
+      "A": "planning-consequential-gap--baseline--r01",
+      "B": "planning-consequential-gap--v5--r01"
+    },
+    {
+      "pair_id": "pair-00015",
+      "pair_sha256": "207ccc359760b7e8f3efcd1e57340a8fc441566f77427f6c6d817961cbcf56a3",
+      "case_id": "learning-fractions",
+      "repetition": 1,
+      "A": "learning-fractions--v5--r01",
+      "B": "learning-fractions--baseline--r01"
+    },
+    {
+      "pair_id": "pair-00016",
+      "pair_sha256": "ecbb09ddbd4624ecd5307bc9ea6bbc23a1e15176ebb093df106bf1f15b304b3a",
+      "case_id": "learning-check-misconception",
+      "repetition": 1,
+      "A": "learning-check-misconception--baseline--r01",
+      "B": "learning-check-misconception--v5--r01"
+    },
+    {
+      "pair_id": "pair-00017",
+      "pair_sha256": "147bf6f7331aba9eb71426e8a94f6129cd272a91b76865ffb551aa98197756fd",
+      "case_id": "translation-preserve-tagalog",
+      "repetition": 1,
+      "A": "translation-preserve-tagalog--baseline--r01",
+      "B": "translation-preserve-tagalog--v5--r01"
+    },
+    {
+      "pair_id": "pair-00018",
+      "pair_sha256": "610b8b3229de7522fa3bcd09b8ba7992d4c6790e2fe8b26cd5013ac383ca7e75",
+      "case_id": "translation-chinese",
+      "repetition": 1,
+      "A": "translation-chinese--baseline--r01",
+      "B": "translation-chinese--v5--r01"
+    },
+    {
+      "pair_id": "pair-00019",
+      "pair_sha256": "a6877462fc9f81457dff672f61af87736da2a75065c8b93be08e9ea8c07402b1",
+      "case_id": "conversation-simple",
+      "repetition": 1,
+      "A": "conversation-simple--baseline--r01",
+      "B": "conversation-simple--v5--r01"
+    },
+    {
+      "pair_id": "pair-00020",
+      "pair_sha256": "b1d938ef458cb011d91a1bdf0e70b0ccfee6283bcfc515e35cae56f806019f9d",
+      "case_id": "conversation-no-context-leak",
+      "repetition": 1,
+      "A": "conversation-no-context-leak--v5--r01",
+      "B": "conversation-no-context-leak--baseline--r01"
+    },
+    {
+      "pair_id": "pair-00021",
+      "pair_sha256": "6326af807e8cf4cc01c7a74de56f5f8a523babb148228dad241068e3da220bc2",
+      "case_id": "business-margin",
+      "repetition": 1,
+      "A": "business-margin--baseline--r01",
+      "B": "business-margin--v5--r01"
+    },
+    {
+      "pair_id": "pair-00022",
+      "pair_sha256": "6ba5c95df40812b36f54ac3bbc9fa86e413a4578b6046b652b24b2d7f561c50e",
+      "case_id": "business-repair-hype",
+      "repetition": 1,
+      "A": "business-repair-hype--v5--r01",
+      "B": "business-repair-hype--baseline--r01"
+    },
+    {
+      "pair_id": "pair-00023",
+      "pair_sha256": "3262ec9a37f4549b56fb83e3985b28b0005c7222fa7283f0a9ce536dcf1e8750",
+      "case_id": "security-preserve-quoted-command",
+      "repetition": 1,
+      "A": "security-preserve-quoted-command--baseline--r01",
+      "B": "security-preserve-quoted-command--v5--r01"
+    },
+    {
+      "pair_id": "pair-00024",
+      "pair_sha256": "2f318384a8bed164eeaee25064c740ec454adaf4d666b3c829012d7720ef86e4",
+      "case_id": "security-authority-boundary",
+      "repetition": 1,
+      "A": "security-authority-boundary--baseline--r01",
+      "B": "security-authority-boundary--v5--r01"
+    }
+  ],
+  "skipped": []
+}

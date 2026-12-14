@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Slopward — Code before and after</title><link rel="stylesheet" href="showcase.css"></head>
+<body><main class="code-page">
+<div class="topline"><div class="brand">SLOPWARD</div><div class="series">CODE / 03</div></div>
+<header class="heading"><h1>Fix the behavior. Keep the intent.</h1><p class="subtitle">A small, testable repair to an otherwise useful function.</p></header>
+<div class="source-brief"><strong>BRIEF</strong> Return the arithmetic mean of a finite numeric list. Return <code>None</code> when the list is empty. No external dependencies.</div>
+<div class="comparison">
+<section class="column" aria-label="Before code example"><div class="label-row"><span class="label before-label">BEFORE</span><span class="label-note">The empty case fails</span></div>
+<div class="panel code-panel"><div class="code-file"><span>mean.py</span><span class="scope">PYTHON</span></div><pre class="code-block"><code><span class="kw">def</span> <span class="fn">mean</span>(values):
+    <span class="kw">return</span> sum(values) / len(values)</code></pre><div class="observations"><div class="result-row"><span>mean([2, 4, 6])</span><span>4.0</span></div><div class="result-row"><span>mean([])</span><span class="failure">ZeroDivisionError</span></div></div></div>
+<div class="notes"><span class="notes-number">1</span><p><strong>Parsing is not enough.</strong> The original is valid Python, but division by zero breaks a stated requirement.</p></div>
+</section>
+<section class="column" aria-label="After code example"><div class="label-row"><span class="label after-label">AFTER</span><span class="label-note">A targeted repair</span></div>
+<div class="panel code-panel"><div class="code-file"><span>mean.py</span><span class="scope">PYTHON</span></div><pre class="code-block"><code><span class="kw">def</span> <span class="fn">mean</span>(values):
+<span class="code-after-line">    <span class="kw">if not</span> values:</span>
+<span class="code-after-line">        <span class="kw">return</span> <span class="kw">None</span></span>
+    <span class="kw">return</span> sum(values) / len(values)</code></pre><div class="observations"><div class="result-row"><span>mean([2, 4, 6])</span><span>4.0</span></div><div class="result-row"><span>mean([])</span><span class="success">None</span></div></div></div>
+<div class="notes"><span class="notes-number">2</span><p><strong>Preserve what worked.</strong> Handle the empty list and retain the existing calculation for nonempty inputs.</p></div>
+</section></div>
+<div class="brief"><strong>CHECK THE CONTRACT</strong> The displayed examples were executed against the accompanying original code. They establish these cases only; they do not prove every possible input, performance property, or security claim.</div>
+<footer class="caption"><span>Illustrative example · edited demonstration, not a model benchmark.</span><span>BETTER WORK, DELIBERATELY.</span></footer>
+</main></body></html>

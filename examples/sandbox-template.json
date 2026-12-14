@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "image": "example.invalid/reviewed-adapter@sha256:0000000000000000000000000000000000000000000000000000000000000000",
+  "args": ["--input", "/input/draft.txt"],
+  "inputs": ["draft.txt"],
+  "timeout_seconds": 30
+}

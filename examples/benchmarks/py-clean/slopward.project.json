@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "profile": "code",
+  "phase": "preflight",
+  "artifacts": [
+    "script.py"
+  ],
+  "instructions": []
+}

@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "profile": "writing",
+  "phase": "preflight",
+  "artifacts": [
+    "draft.txt"
+  ],
+  "instructions": [],
+  "require_final_newline": true
+}

@@ -1,0 +1,73 @@
+name: Report a quality or evaluation failure
+description: Show a missed defect, damaged good output, or incorrect benchmark judgment
+title: "Quality: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Concrete examples help improve Slopward without imposing one writing style on everyone. Share only material you have permission to make public. An edited illustration is welcome, but label it separately from an actual model response.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Failure type
+      options:
+        - The protocol missed a meaningful defect
+        - The protocol damaged already-good work
+        - A checker produced a false alarm or missed a defect
+        - A benchmark judgment or report is incorrect
+        - Another quality failure
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Slopward version, commit, or corpus hash
+      description: Include a task ID and report ID if the problem concerns an evaluation.
+    validations:
+      required: true
+  - type: textarea
+    id: brief
+    attributes:
+      label: Task and acceptance criteria
+      description: What did the user ask for? What meaning, facts, voice, language, or behavior had to be preserved?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Input, output, and evidence
+      description: Include the relevant original and revised excerpts. For actual model runs, include the model identifier, date, prompts or context, settings if known, and any repeat runs. Mark unknown information as unknown.
+    validations:
+      required: true
+  - type: dropdown
+    id: provenance
+    attributes:
+      label: Example provenance
+      options:
+        - Actual unedited model output
+        - Actual output with disclosed redactions
+        - Authored illustration or synthetic fixture
+        - Checker or grading error without model output
+    validations:
+      required: true
+  - type: textarea
+    id: assessment
+    attributes:
+      label: Why this is a failure
+      description: Point to the unmet criterion or incorrect judgment. Explain any tradeoff or legitimate counterexample a proposed rule should preserve.
+    validations:
+      required: true
+  - type: textarea
+    id: repair
+    attributes:
+      label: Suggested repair and verification
+      description: Optional. Describe a narrowly scoped improvement and how to check it without rewriting historical results.
+  - type: checkboxes
+    id: sharing
+    attributes:
+      label: Evidence check
+      options:
+        - label: I have permission to share this material and removed secrets and private data.
+          required: true
+        - label: I labeled illustrations, redactions, and unknown evaluation details honestly.
+          required: true

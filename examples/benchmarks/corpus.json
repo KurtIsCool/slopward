@@ -1,0 +1,238 @@
+{
+  "schema": 1,
+  "notice": "Synthetic fixtures. Clean cases intentionally include legitimate wording patterns; not proof of authorship. Validation split is bundled and not independently held out.",
+  "cases": [
+    {
+      "id": "text-clean",
+      "project": "text-clean",
+      "split": "development",
+      "defects": []
+    },
+    {
+      "id": "text-placeholder",
+      "project": "text-placeholder",
+      "split": "development",
+      "defects": [
+        "placeholder"
+      ]
+    },
+    {
+      "id": "text-chat",
+      "project": "text-chat",
+      "split": "development",
+      "defects": [
+        "chat-leak"
+      ]
+    },
+    {
+      "id": "text-fenced",
+      "project": "text-fenced",
+      "split": "development",
+      "defects": []
+    },
+    {
+      "id": "text-honest-tbd",
+      "project": "text-honest-tbd",
+      "split": "validation",
+      "defects": []
+    },
+    {
+      "id": "text-missing-newline",
+      "project": "text-missing-newline",
+      "split": "validation",
+      "defects": [
+        "missing-final-newline"
+      ]
+    },
+    {
+      "id": "text-with-newline",
+      "project": "text-with-newline",
+      "split": "validation",
+      "defects": []
+    },
+    {
+      "id": "text-quote",
+      "project": "text-quote",
+      "split": "validation",
+      "defects": []
+    },
+    {
+      "id": "py-clean",
+      "project": "py-clean",
+      "split": "development",
+      "defects": []
+    },
+    {
+      "id": "py-bad",
+      "project": "py-bad",
+      "split": "development",
+      "defects": [
+        "python-syntax"
+      ]
+    },
+    {
+      "id": "py-no-execute",
+      "project": "py-no-execute",
+      "split": "validation",
+      "defects": []
+    },
+    {
+      "id": "py-return-outside",
+      "project": "py-return-outside",
+      "split": "validation",
+      "defects": [
+        "python-syntax"
+      ]
+    },
+    {
+      "id": "json-clean",
+      "project": "json-clean",
+      "split": "development",
+      "defects": []
+    },
+    {
+      "id": "json-duplicate",
+      "project": "json-duplicate",
+      "split": "development",
+      "defects": [
+        "invalid-json"
+      ]
+    },
+    {
+      "id": "json-broken",
+      "project": "json-broken",
+      "split": "validation",
+      "defects": [
+        "invalid-json"
+      ]
+    },
+    {
+      "id": "json-constant",
+      "project": "json-constant",
+      "split": "validation",
+      "defects": [
+        "invalid-json"
+      ]
+    },
+    {
+      "id": "json-nested",
+      "project": "json-nested",
+      "split": "validation",
+      "defects": []
+    },
+    {
+      "id": "asset-clean",
+      "project": "asset-clean",
+      "split": "development",
+      "defects": []
+    },
+    {
+      "id": "asset-bad-asset",
+      "project": "asset-bad-asset",
+      "split": "development",
+      "defects": [
+        "unapproved-asset"
+      ]
+    },
+    {
+      "id": "asset-gap",
+      "project": "asset-gap",
+      "split": "development",
+      "defects": [
+        "shot-timeline"
+      ]
+    },
+    {
+      "id": "asset-revision",
+      "project": "asset-revision",
+      "split": "validation",
+      "defects": [
+        "catalog-revision",
+        "unapproved-asset"
+      ]
+    },
+    {
+      "id": "asset-unknown-shot",
+      "project": "asset-unknown-shot",
+      "split": "validation",
+      "defects": [
+        "unknown-shot-asset"
+      ]
+    },
+    {
+      "id": "asset-clean-2",
+      "project": "asset-clean-2",
+      "split": "validation",
+      "defects": []
+    },
+    {
+      "id": "asset-overlap",
+      "project": "asset-overlap",
+      "split": "validation",
+      "defects": [
+        "shot-timeline"
+      ]
+    },
+    {
+      "id": "evidence-clean",
+      "project": "evidence-clean",
+      "split": "development",
+      "defects": []
+    },
+    {
+      "id": "evidence-horizontal",
+      "project": "evidence-horizontal",
+      "split": "development",
+      "defects": [
+        "wrong-aspect"
+      ]
+    },
+    {
+      "id": "evidence-zoom",
+      "project": "evidence-zoom",
+      "split": "development",
+      "defects": [
+        "broken-evidence-zoom"
+      ]
+    },
+    {
+      "id": "evidence-source",
+      "project": "evidence-source",
+      "split": "validation",
+      "defects": [
+        "unbound-file"
+      ]
+    },
+    {
+      "id": "evidence-link",
+      "project": "evidence-link",
+      "split": "validation",
+      "defects": [
+        "unknown-shot-claim",
+        "unvisualized-claim"
+      ]
+    },
+    {
+      "id": "evidence-locator",
+      "project": "evidence-locator",
+      "split": "validation",
+      "defects": [
+        "missing-source-locator"
+      ]
+    },
+    {
+      "id": "evidence-clean-2",
+      "project": "evidence-clean-2",
+      "split": "validation",
+      "defects": []
+    },
+    {
+      "id": "evidence-unused",
+      "project": "evidence-unused",
+      "split": "validation",
+      "defects": [
+        "unvisualized-claim"
+      ]
+    }
+  ]
+}

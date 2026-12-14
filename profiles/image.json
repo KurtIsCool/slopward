@@ -1,0 +1,50 @@
+{
+  "profile": "image",
+  "gates": [
+    {
+      "id": "brief",
+      "requirement": "Record the intended audience, task, constraints and acceptance criteria; compare actual output to those criteria.",
+      "allow_na": false
+    },
+    {
+      "id": "substance",
+      "requirement": "Check correctness, specificity, source boundaries and absence of fabricated facts or hidden placeholders.",
+      "allow_na": false
+    },
+    {
+      "id": "craft",
+      "requirement": "Review the actual deliverable for intentional decisions, clarity and fit to the approved style.",
+      "allow_na": false
+    },
+    {
+      "id": "verification",
+      "requirement": "Use independent checks or reproduction, including a known failure case; report all skipped checks.",
+      "allow_na": false
+    },
+    {
+      "id": "handoff",
+      "requirement": "Confirm final file or working product, rights, provenance and disclosed limitations.",
+      "allow_na": false
+    },
+    {
+      "id": "composition",
+      "requirement": "Review subject hierarchy, framing, visual intent, lighting and requested style.",
+      "allow_na": false
+    },
+    {
+      "id": "details",
+      "requirement": "Inspect full-resolution anatomy, object integrity, geometry, typography and stray artifacts.",
+      "allow_na": false
+    },
+    {
+      "id": "provenance",
+      "requirement": "Record source assets, rights and any disclosure requirements.",
+      "allow_na": false
+    },
+    {
+      "id": "delivery",
+      "requirement": "Check exact pixel dimensions, crop, format and color handling against the brief.",
+      "allow_na": false
+    }
+  ]
+}

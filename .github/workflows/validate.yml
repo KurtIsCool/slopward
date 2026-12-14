@@ -1,0 +1,57 @@
+name: Slopward validation
+"on": [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+jobs:
+  validate:
+    name: Python ${{ matrix.python }} / ${{ matrix.os }}
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ['3.10', '3.12']
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Report optional check availability
+        shell: python
+        run: |
+          import os
+          import shutil
+          tools = {name: bool(shutil.which(name)) for name in ('node', 'ffmpeg', 'ffprobe')}
+          lines = ['### Optional tools', '']
+          lines += [f'- {name}: {"available" if found else "unavailable"}' for name, found in tools.items()]
+          lines += ['', 'Availability is not a test result. Tests that require absent tools are reported as skipped in the test log. No live Docker adapter execution is performed.', '']
+          summary = '\n'.join(lines)
+          print(summary)
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as handle:
+              handle.write(summary)
+      - name: Run software tests
+        run: python -m unittest discover -s tests -v
+      - name: Check generated catalog
+        run: python scripts/catalog.py --check
+      - name: Check generated browser
+        run: python scripts/browser_catalog.py --check
+      - name: Check generated start page
+        run: python scripts/start_page.py --check
+      - name: Check publication files and manifest
+        run: python scripts/release_check.py
+      - name: Validate public task corpus
+        run: python slopward.py bench validate
+      - name: Validate knowledge records
+        run: python slopward.py knowledge validate
+      - name: Run synthetic checker validation
+        run: python slopward.py lab --split validation
+      - name: Check synthetic asset manifest
+        run: python slopward.py run --root examples/benchmarks/asset-clean --no-cache
+      - name: Check synthetic evidence manifest
+        run: python slopward.py run --root examples/benchmarks/evidence-clean --no-cache

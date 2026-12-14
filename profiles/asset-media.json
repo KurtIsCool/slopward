@@ -1,0 +1,60 @@
+{
+  "profile": "asset-media",
+  "gates": [
+    {
+      "id": "brief",
+      "requirement": "Record the intended audience, task, constraints and acceptance criteria; compare actual output to those criteria.",
+      "allow_na": false
+    },
+    {
+      "id": "substance",
+      "requirement": "Check correctness, specificity, source boundaries and absence of fabricated facts or hidden placeholders.",
+      "allow_na": false
+    },
+    {
+      "id": "craft",
+      "requirement": "Review the actual deliverable for intentional decisions, clarity and fit to the approved style.",
+      "allow_na": false
+    },
+    {
+      "id": "verification",
+      "requirement": "Use independent checks or reproduction, including a known failure case; report all skipped checks.",
+      "allow_na": false
+    },
+    {
+      "id": "handoff",
+      "requirement": "Confirm final file or working product, rights, provenance and disclosed limitations.",
+      "allow_na": false
+    },
+    {
+      "id": "asset",
+      "requirement": "Check approved asset revision, stable asset identifiers, integrity, source rights, and required dependencies.",
+      "allow_na": false
+    },
+    {
+      "id": "animation",
+      "requirement": "Inspect motion, contact, timing, weight, performance, continuity and interaction where applicable.",
+      "allow_na": true
+    },
+    {
+      "id": "camera",
+      "requirement": "Review motivated shot variety, action readability, continuity, focal subject and composition.",
+      "allow_na": false
+    },
+    {
+      "id": "render",
+      "requirement": "Review actual rendered frames and full playback for missing assets, seams, lighting, artifacts, and timing.",
+      "allow_na": false
+    },
+    {
+      "id": "sound",
+      "requirement": "Verify SFX labeling, timing, gain, ambience and licensed asset sources.",
+      "allow_na": true
+    },
+    {
+      "id": "release",
+      "requirement": "Verify requested export specifications, file integrity and independent approval of the actual deliverable.",
+      "allow_na": false
+    }
+  ]
+}

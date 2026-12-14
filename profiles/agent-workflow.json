@@ -1,0 +1,50 @@
+{
+  "profile": "agent-workflow",
+  "gates": [
+    {
+      "id": "brief",
+      "requirement": "Record the intended audience, task, constraints and acceptance criteria; compare actual output to those criteria.",
+      "allow_na": false
+    },
+    {
+      "id": "substance",
+      "requirement": "Check correctness, specificity, source boundaries and absence of fabricated facts or hidden placeholders.",
+      "allow_na": false
+    },
+    {
+      "id": "craft",
+      "requirement": "Review the actual deliverable for intentional decisions, clarity and fit to the approved style.",
+      "allow_na": false
+    },
+    {
+      "id": "verification",
+      "requirement": "Use independent checks or reproduction, including a known failure case; report all skipped checks.",
+      "allow_na": false
+    },
+    {
+      "id": "handoff",
+      "requirement": "Confirm final file or working product, rights, provenance and disclosed limitations.",
+      "allow_na": false
+    },
+    {
+      "id": "permissions",
+      "requirement": "Inspect requested permissions, hooks, external network calls and untrusted instruction boundaries.",
+      "allow_na": false
+    },
+    {
+      "id": "routing",
+      "requirement": "Select only relevant rules and tools; preserve local project conventions and avoid rule conflicts.",
+      "allow_na": false
+    },
+    {
+      "id": "behavior",
+      "requirement": "Run positive and negative task fixtures, including an attempt to report unverified success.",
+      "allow_na": false
+    },
+    {
+      "id": "regression",
+      "requirement": "Compare a baseline with new rules and record missed defects, false positives, cost and runtime.",
+      "allow_na": false
+    }
+  ]
+}

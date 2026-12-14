@@ -1,0 +1,17 @@
+{
+  "workload": {
+    "plain_text_files": 80,
+    "generated_video": true,
+    "repeats": 3,
+    "jobs": 4
+  },
+  "full_median_ms": 267.276,
+  "warm_median_ms": 152.071,
+  "full_over_warm_ratio": 1.758,
+  "cold_executed": 162,
+  "warm_executed": 0,
+  "warm_hits": 162,
+  "one_text_edit_executed": 2,
+  "one_text_edit_hits": 160,
+  "notice": "Synthetic local workload, measured here. Includes hashing, process startup, SQLite and FFmpeg when available. Not a production render-speed claim."
+}

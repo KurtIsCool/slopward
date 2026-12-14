@@ -1,0 +1,907 @@
+{
+  "schema": 1,
+  "status": "MEASURED",
+  "subject": {
+    "builtin_engine": "a5e5c82cfb6bf1e83aa3cfbeff3b5a4ddedd6c3953a3f4f64b35837279fdab39"
+  },
+  "corpus_sha256": "2e2f884856c4018d649869f66c7e80441dec45c000b3e78bf30c8e320f25dcca",
+  "split": "all",
+  "corpus_type": "bundled synthetic fixtures, not independent production data",
+  "baseline_definition": "v2 text-hint scanner only (not all v2 features)",
+  "baseline_metrics": {
+    "cases": 32,
+    "positive_cases": 19,
+    "negative_controls": 13,
+    "true_positives": 2,
+    "false_positives": 2,
+    "false_negatives": 19,
+    "precision": 0.5,
+    "recall": 0.09523809523809523,
+    "f1": 0.16,
+    "clean_case_false_alarm_rate": 0.15384615384615385,
+    "detail": [
+      {
+        "id": "text-clean",
+        "matched": [],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "text-placeholder",
+        "matched": [
+          "placeholder"
+        ],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "text-chat",
+        "matched": [
+          "chat-leak"
+        ],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "text-fenced",
+        "matched": [],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "text-honest-tbd",
+        "matched": [],
+        "false_positives": [
+          "placeholder"
+        ],
+        "missed": []
+      },
+      {
+        "id": "text-missing-newline",
+        "matched": [],
+        "false_positives": [],
+        "missed": [
+          "missing-final-newline"
+        ]
+      },
+      {
+        "id": "text-with-newline",
+        "matched": [],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "text-quote",
+        "matched": [],
+        "false_positives": [
+          "placeholder"
+        ],
+        "missed": []
+      },
+      {
+        "id": "py-clean",
+        "matched": [],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "py-bad",
+        "matched": [],
+        "false_positives": [],
+        "missed": [
+          "python-syntax"
+        ]
+      },
+      {
+        "id": "py-no-execute",
+        "matched": [],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "py-return-outside",
+        "matched": [],
+        "false_positives": [],
+        "missed": [
+          "python-syntax"
+        ]
+      },
+      {
+        "id": "json-clean",
+        "matched": [],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "json-duplicate",
+        "matched": [],
+        "false_positives": [],
+        "missed": [
+          "invalid-json"
+        ]
+      },
+      {
+        "id": "json-broken",
+        "matched": [],
+        "false_positives": [],
+        "missed": [
+          "invalid-json"
+        ]
+      },
+      {
+        "id": "json-constant",
+        "matched": [],
+        "false_positives": [],
+        "missed": [
+          "invalid-json"
+        ]
+      },
+      {
+        "id": "json-nested",
+        "matched": [],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "asset-clean",
+        "matched": [],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "asset-bad-asset",
+        "matched": [],
+        "false_positives": [],
+        "missed": [
+          "unapproved-asset"
+        ]
+      },
+      {
+        "id": "asset-gap",
+        "matched": [],
+        "false_positives": [],
+        "missed": [
+          "shot-timeline"
+        ]
+      },
+      {
+        "id": "asset-revision",
+        "matched": [],
+        "false_positives": [],
+        "missed": [
+          "catalog-revision",
+          "unapproved-asset"
+        ]
+      },
+      {
+        "id": "asset-unknown-shot",
+        "matched": [],
+        "false_positives": [],
+        "missed": [
+          "unknown-shot-asset"
+        ]
+      },
+      {
+        "id": "asset-clean-2",
+        "matched": [],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "asset-overlap",
+        "matched": [],
+        "false_positives": [],
+        "missed": [
+          "shot-timeline"
+        ]
+      },
+      {
+        "id": "evidence-clean",
+        "matched": [],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "evidence-horizontal",
+        "matched": [],
+        "false_positives": [],
+        "missed": [
+          "wrong-aspect"
+        ]
+      },
+      {
+        "id": "evidence-zoom",
+        "matched": [],
+        "false_positives": [],
+        "missed": [
+          "broken-evidence-zoom"
+        ]
+      },
+      {
+        "id": "evidence-source",
+        "matched": [],
+        "false_positives": [],
+        "missed": [
+          "unbound-file"
+        ]
+      },
+      {
+        "id": "evidence-link",
+        "matched": [],
+        "false_positives": [],
+        "missed": [
+          "unknown-shot-claim",
+          "unvisualized-claim"
+        ]
+      },
+      {
+        "id": "evidence-locator",
+        "matched": [],
+        "false_positives": [],
+        "missed": [
+          "missing-source-locator"
+        ]
+      },
+      {
+        "id": "evidence-clean-2",
+        "matched": [],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "evidence-unused",
+        "matched": [],
+        "false_positives": [],
+        "missed": [
+          "unvisualized-claim"
+        ]
+      }
+    ],
+    "notice": "Performance on this labeled corpus only. Undefined denominators are null. Validate on representative held-out project defects; avoid universal efficacy claims.",
+    "per_defect": {
+      "broken-evidence-zoom": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "precision": null,
+        "recall": 0.0
+      },
+      "catalog-revision": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "precision": null,
+        "recall": 0.0
+      },
+      "chat-leak": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "invalid-json": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "precision": null,
+        "recall": 0.0
+      },
+      "missing-final-newline": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "precision": null,
+        "recall": 0.0
+      },
+      "missing-source-locator": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "precision": null,
+        "recall": 0.0
+      },
+      "placeholder": {
+        "tp": 1,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      "python-syntax": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "precision": null,
+        "recall": 0.0
+      },
+      "shot-timeline": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "precision": null,
+        "recall": 0.0
+      },
+      "unapproved-asset": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "precision": null,
+        "recall": 0.0
+      },
+      "unbound-file": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "precision": null,
+        "recall": 0.0
+      },
+      "unknown-shot-asset": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "precision": null,
+        "recall": 0.0
+      },
+      "unknown-shot-claim": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "precision": null,
+        "recall": 0.0
+      },
+      "unvisualized-claim": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "precision": null,
+        "recall": 0.0
+      },
+      "wrong-aspect": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "precision": null,
+        "recall": 0.0
+      }
+    }
+  },
+  "metrics": {
+    "cases": 32,
+    "positive_cases": 19,
+    "negative_controls": 13,
+    "true_positives": 21,
+    "false_positives": 2,
+    "false_negatives": 0,
+    "precision": 0.9130434782608695,
+    "recall": 1.0,
+    "f1": 0.9545454545454545,
+    "clean_case_false_alarm_rate": 0.15384615384615385,
+    "detail": [
+      {
+        "id": "text-clean",
+        "matched": [],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "text-placeholder",
+        "matched": [
+          "placeholder"
+        ],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "text-chat",
+        "matched": [
+          "chat-leak"
+        ],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "text-fenced",
+        "matched": [],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "text-honest-tbd",
+        "matched": [],
+        "false_positives": [
+          "placeholder"
+        ],
+        "missed": []
+      },
+      {
+        "id": "text-missing-newline",
+        "matched": [
+          "missing-final-newline"
+        ],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "text-with-newline",
+        "matched": [],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "text-quote",
+        "matched": [],
+        "false_positives": [
+          "placeholder"
+        ],
+        "missed": []
+      },
+      {
+        "id": "py-clean",
+        "matched": [],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "py-bad",
+        "matched": [
+          "python-syntax"
+        ],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "py-no-execute",
+        "matched": [],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "py-return-outside",
+        "matched": [
+          "python-syntax"
+        ],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "json-clean",
+        "matched": [],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "json-duplicate",
+        "matched": [
+          "invalid-json"
+        ],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "json-broken",
+        "matched": [
+          "invalid-json"
+        ],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "json-constant",
+        "matched": [
+          "invalid-json"
+        ],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "json-nested",
+        "matched": [],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "asset-clean",
+        "matched": [],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "asset-bad-asset",
+        "matched": [
+          "unapproved-asset"
+        ],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "asset-gap",
+        "matched": [
+          "shot-timeline"
+        ],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "asset-revision",
+        "matched": [
+          "catalog-revision",
+          "unapproved-asset"
+        ],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "asset-unknown-shot",
+        "matched": [
+          "unknown-shot-asset"
+        ],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "asset-clean-2",
+        "matched": [],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "asset-overlap",
+        "matched": [
+          "shot-timeline"
+        ],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "evidence-clean",
+        "matched": [],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "evidence-horizontal",
+        "matched": [
+          "wrong-aspect"
+        ],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "evidence-zoom",
+        "matched": [
+          "broken-evidence-zoom"
+        ],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "evidence-source",
+        "matched": [
+          "unbound-file"
+        ],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "evidence-link",
+        "matched": [
+          "unknown-shot-claim",
+          "unvisualized-claim"
+        ],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "evidence-locator",
+        "matched": [
+          "missing-source-locator"
+        ],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "evidence-clean-2",
+        "matched": [],
+        "false_positives": [],
+        "missed": []
+      },
+      {
+        "id": "evidence-unused",
+        "matched": [
+          "unvisualized-claim"
+        ],
+        "false_positives": [],
+        "missed": []
+      }
+    ],
+    "notice": "Performance on this labeled corpus only. Undefined denominators are null. Validate on representative held-out project defects; avoid universal efficacy claims.",
+    "per_defect": {
+      "broken-evidence-zoom": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "catalog-revision": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "chat-leak": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "invalid-json": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "missing-final-newline": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "missing-source-locator": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "placeholder": {
+        "tp": 1,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      "python-syntax": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "shot-timeline": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "unapproved-asset": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "unbound-file": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "unknown-shot-asset": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "unknown-shot-claim": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "unvisualized-claim": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "wrong-aspect": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      }
+    }
+  },
+  "baseline_comparison": "IMPROVED",
+  "timing_ms": {
+    "baseline_ms": 0.839,
+    "candidate_ms": 5.584
+  },
+  "predictions": [
+    {
+      "id": "text-clean",
+      "defects": []
+    },
+    {
+      "id": "text-placeholder",
+      "defects": [
+        "placeholder"
+      ]
+    },
+    {
+      "id": "text-chat",
+      "defects": [
+        "chat-leak"
+      ]
+    },
+    {
+      "id": "text-fenced",
+      "defects": []
+    },
+    {
+      "id": "text-honest-tbd",
+      "defects": [
+        "placeholder"
+      ]
+    },
+    {
+      "id": "text-missing-newline",
+      "defects": [
+        "missing-final-newline"
+      ]
+    },
+    {
+      "id": "text-with-newline",
+      "defects": []
+    },
+    {
+      "id": "text-quote",
+      "defects": [
+        "placeholder"
+      ]
+    },
+    {
+      "id": "py-clean",
+      "defects": []
+    },
+    {
+      "id": "py-bad",
+      "defects": [
+        "python-syntax"
+      ]
+    },
+    {
+      "id": "py-no-execute",
+      "defects": []
+    },
+    {
+      "id": "py-return-outside",
+      "defects": [
+        "python-syntax"
+      ]
+    },
+    {
+      "id": "json-clean",
+      "defects": []
+    },
+    {
+      "id": "json-duplicate",
+      "defects": [
+        "invalid-json"
+      ]
+    },
+    {
+      "id": "json-broken",
+      "defects": [
+        "invalid-json"
+      ]
+    },
+    {
+      "id": "json-constant",
+      "defects": [
+        "invalid-json"
+      ]
+    },
+    {
+      "id": "json-nested",
+      "defects": []
+    },
+    {
+      "id": "asset-clean",
+      "defects": []
+    },
+    {
+      "id": "asset-bad-asset",
+      "defects": [
+        "unapproved-asset"
+      ]
+    },
+    {
+      "id": "asset-gap",
+      "defects": [
+        "shot-timeline"
+      ]
+    },
+    {
+      "id": "asset-revision",
+      "defects": [
+        "catalog-revision",
+        "unapproved-asset"
+      ]
+    },
+    {
+      "id": "asset-unknown-shot",
+      "defects": [
+        "unknown-shot-asset"
+      ]
+    },
+    {
+      "id": "asset-clean-2",
+      "defects": []
+    },
+    {
+      "id": "asset-overlap",
+      "defects": [
+        "shot-timeline"
+      ]
+    },
+    {
+      "id": "evidence-clean",
+      "defects": []
+    },
+    {
+      "id": "evidence-horizontal",
+      "defects": [
+        "wrong-aspect"
+      ]
+    },
+    {
+      "id": "evidence-zoom",
+      "defects": [
+        "broken-evidence-zoom"
+      ]
+    },
+    {
+      "id": "evidence-source",
+      "defects": [
+        "unbound-file"
+      ]
+    },
+    {
+      "id": "evidence-link",
+      "defects": [
+        "unknown-shot-claim",
+        "unvisualized-claim"
+      ]
+    },
+    {
+      "id": "evidence-locator",
+      "defects": [
+        "missing-source-locator"
+      ]
+    },
+    {
+      "id": "evidence-clean-2",
+      "defects": []
+    },
+    {
+      "id": "evidence-unused",
+      "defects": [
+        "unvisualized-claim"
+      ]
+    }
+  ],
+  "notice": "All defects and clean cases are synthetic; advisory warnings count as predictions. No upstream code was benchmarked."
+}

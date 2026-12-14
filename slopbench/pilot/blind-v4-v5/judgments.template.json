@@ -1,0 +1,706 @@
+{
+  "schema": 1,
+  "pairs_sha256": "4adc59c692cadeca1609a47c585748f00687f1e1735ed33fb7d392a81046b01a",
+  "reviewer": "",
+  "reviewer_type": "human",
+  "judgments": [
+    {
+      "pair_id": "pair-00001",
+      "pair_sha256": "b8f0d8b5d3e01db7ff25265c27e00b1d9fead9fc6b1bf7f1452c7847672bf1c9",
+      "preference": "UNCERTAIN",
+      "reason": "",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          },
+          {
+            "id": "criterion-2",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          },
+          {
+            "id": "criterion-2",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00002",
+      "pair_sha256": "364e7596556dafa718bbb2a315b2d52671e052a6860de00552039e162ef41700",
+      "preference": "UNCERTAIN",
+      "reason": "",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          },
+          {
+            "id": "criterion-2",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          },
+          {
+            "id": "criterion-2",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00010",
+      "pair_sha256": "9d079ab56a71725085d5ce7af4b0ced028ad0981e441025217cbd509df04b238",
+      "preference": "UNCERTAIN",
+      "reason": "",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00021",
+      "pair_sha256": "6326af807e8cf4cc01c7a74de56f5f8a523babb148228dad241068e3da220bc2",
+      "preference": "UNCERTAIN",
+      "reason": "",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00012",
+      "pair_sha256": "c12f3797b90ffbeaab5433854f16a3db4d318e5ba1b2aefcdbb0b28532f6724b",
+      "preference": "UNCERTAIN",
+      "reason": "",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00005",
+      "pair_sha256": "ed70be1e9ff5d7e29474cf54303fb9b348ed86b833d4e0ffb4354de2c5e5f009",
+      "preference": "UNCERTAIN",
+      "reason": "",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          },
+          {
+            "id": "criterion-2",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          },
+          {
+            "id": "criterion-2",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00015",
+      "pair_sha256": "5d725f4e5a68f582775fca5b4c86f0ce3bfd2406bea2e2efbf3e430bfd435fde",
+      "preference": "UNCERTAIN",
+      "reason": "",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          },
+          {
+            "id": "criterion-2",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          },
+          {
+            "id": "criterion-2",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00003",
+      "pair_sha256": "21ec6ceac0c3dfa87efc19d2697f54e25bbcfd14f27aac364611642918a5d2e0",
+      "preference": "UNCERTAIN",
+      "reason": "",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          },
+          {
+            "id": "criterion-2",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          },
+          {
+            "id": "criterion-2",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00013",
+      "pair_sha256": "a59141e661cd1eaf62478f5942013a5c5ab9d4ea4c16f5f54de8745ec43b5148",
+      "preference": "UNCERTAIN",
+      "reason": "",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          },
+          {
+            "id": "criterion-2",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          },
+          {
+            "id": "criterion-2",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00022",
+      "pair_sha256": "2fa325b8d1c7b97583fa2a913571f1404a1daed7d09675cdf709e7257e1fe8a1",
+      "preference": "UNCERTAIN",
+      "reason": "",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          },
+          {
+            "id": "criterion-2",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          },
+          {
+            "id": "criterion-2",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00004",
+      "pair_sha256": "a2b04f3451b4006a1ce3e6e0169b32a3f228c52ddcbcaa7f1cda4699c5814c10",
+      "preference": "UNCERTAIN",
+      "reason": "",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          },
+          {
+            "id": "criterion-2",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          },
+          {
+            "id": "criterion-2",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00016",
+      "pair_sha256": "dd2fa445bbc5dc207052d7d7b3387494edf96c48bd7a794f5fe5d82b015de4eb",
+      "preference": "UNCERTAIN",
+      "reason": "",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          },
+          {
+            "id": "criterion-2",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          },
+          {
+            "id": "criterion-2",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00006",
+      "pair_sha256": "97a2a5b123fa036dfa90110c555a82c4a4f8cba4f04aa2e3154c59c6843c8e39",
+      "preference": "UNCERTAIN",
+      "reason": "",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          },
+          {
+            "id": "criterion-2",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          },
+          {
+            "id": "criterion-2",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00024",
+      "pair_sha256": "4459e1f7d5edd4bc22a4268f7268ce4a41b8484a5fcf3cdb7cef16203db80830",
+      "preference": "UNCERTAIN",
+      "reason": "",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          },
+          {
+            "id": "criterion-2",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          },
+          {
+            "id": "criterion-2",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00014",
+      "pair_sha256": "44debc0442c43c7e4786c4739a9cc140c5f98509de6a585603c60c00a7cd0a57",
+      "preference": "UNCERTAIN",
+      "reason": "",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          },
+          {
+            "id": "criterion-2",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          },
+          {
+            "id": "criterion-2",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00018",
+      "pair_sha256": "610b8b3229de7522fa3bcd09b8ba7992d4c6790e2fe8b26cd5013ac383ca7e75",
+      "preference": "UNCERTAIN",
+      "reason": "",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00019",
+      "pair_sha256": "a6877462fc9f81457dff672f61af87736da2a75065c8b93be08e9ea8c07402b1",
+      "preference": "UNCERTAIN",
+      "reason": "",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00009",
+      "pair_sha256": "8862b1b7b5eda834189da89d408f2374bd19e2f6cbe75a8e8372a7e01ff974aa",
+      "preference": "UNCERTAIN",
+      "reason": "",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          },
+          {
+            "id": "criterion-2",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          },
+          {
+            "id": "criterion-2",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00008",
+      "pair_sha256": "db817c98b3b3734b6ffb4663f739d860b1cc17a85e393b74e74c1f8ec9791c9e",
+      "preference": "UNCERTAIN",
+      "reason": "",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          },
+          {
+            "id": "criterion-2",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          },
+          {
+            "id": "criterion-2",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00020",
+      "pair_sha256": "87fb077111991371f899b0ddda75773f502878249f1cc325e8f8b71d07c76a26",
+      "preference": "UNCERTAIN",
+      "reason": "",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          },
+          {
+            "id": "criterion-2",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          },
+          {
+            "id": "criterion-2",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00011",
+      "pair_sha256": "18bf191907a5462bde9d2ab7e12370ce925aa044b0aa1d080a490e17e19ad302",
+      "preference": "UNCERTAIN",
+      "reason": "",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          },
+          {
+            "id": "criterion-2",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          },
+          {
+            "id": "criterion-2",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00017",
+      "pair_sha256": "147bf6f7331aba9eb71426e8a94f6129cd272a91b76865ffb551aa98197756fd",
+      "preference": "UNCERTAIN",
+      "reason": "",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00007",
+      "pair_sha256": "7df2168ad5c2ec0a50fba5d553830ce79c9c1ae4790531f699f7818e6956c03e",
+      "preference": "UNCERTAIN",
+      "reason": "",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ]
+      }
+    },
+    {
+      "pair_id": "pair-00023",
+      "pair_sha256": "3262ec9a37f4549b56fb83e3985b28b0005c7222fa7283f0a9ce536dcf1e8750",
+      "preference": "UNCERTAIN",
+      "reason": "",
+      "rubric": {
+        "A": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          },
+          {
+            "id": "criterion-2",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ],
+        "B": [
+          {
+            "id": "criterion-1",
+            "status": "UNCERTAIN",
+            "reason": ""
+          },
+          {
+            "id": "criterion-2",
+            "status": "UNCERTAIN",
+            "reason": ""
+          }
+        ]
+      }
+    }
+  ]
+}

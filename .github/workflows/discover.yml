@@ -1,0 +1,80 @@
+name: Slopward discovery
+"on":
+  workflow_dispatch:
+    inputs:
+      profile:
+        description: Search profile
+        default: full
+        type: choice
+        options: [core, full]
+      include_code:
+        description: Include optional authenticated legacy code search
+        default: false
+        type: boolean
+      mode:
+        description: Auto-resume / incremental or full reconciliation
+        default: auto
+        type: choice
+        options: [auto, full, incremental]
+  schedule:
+    - cron: '17 2 * * 1'
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  discover:
+    if: github.event_name == 'workflow_dispatch' || vars.SLOPWARD_ENABLE_SCHEDULED_DISCOVERY == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Run software tests
+        run: python -m unittest discover -s tests -v
+      - name: Check generated catalog
+        run: python scripts/catalog.py --check
+      - name: Check generated browser
+        run: python scripts/browser_catalog.py --check
+      - name: Restore public discovery registry
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: discovery-output/registry.sqlite3
+          key: slopward-discovery-${{ github.ref_name }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            slopward-discovery-${{ github.ref_name }}-
+      - name: Search within request and time budgets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROFILE: ${{ inputs.profile || 'full' }}
+          INCLUDE_CODE: ${{ inputs.include_code || false }}
+          MODE: ${{ inputs.mode || 'auto' }}
+        shell: bash
+        run: |
+          args=(--profile "$PROFILE" --mode "$MODE" --max-requests 500 --max-seconds 2400)
+          if [[ "$INCLUDE_CODE" == "true" ]]; then args+=(--include-code); fi
+          set +e
+          python slopward.py discover "${args[@]}"
+          status=$?
+          echo "Crawler exit status: $status (0=scope complete, 1=gaps, 2=paused)" >> "$GITHUB_STEP_SUMMARY"
+          if [[ "$status" != 0 && "$status" != 1 && "$status" != 2 ]]; then exit "$status"; fi
+      - name: Export searchable browser snapshot
+        run: python scripts/browser_catalog.py --candidates discovery-output/candidates.json --output discovery-output/index.html
+      - name: Save public registry for next run
+        if: success()
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: discovery-output/registry.sqlite3
+          key: slopward-discovery-${{ github.ref_name }}-${{ github.run_id }}-${{ github.run_attempt }}
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: slopward-discovery-${{ github.run_id }}
+          path: discovery-output/
+          if-no-files-found: warn
+          retention-days: 30

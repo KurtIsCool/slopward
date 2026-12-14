@@ -1,0 +1,3255 @@
+{
+  "schema": 1,
+  "status": "OUTPUTS_EVALUATED",
+  "run_id": "74c1aa39f3d3feb717ce509188963d2670bc4138d4551b2c27aee2276ce7af78",
+  "corpus_sha256": "9ff35cb252e61e845c99f09f3554b5b4f14798f3fbd0b13fcb84b624d855216e",
+  "corpus_visibility": "public",
+  "responses_sha256": "b48ad955995665fa3e0ec06dd957823ef0dd7b4dfd5a6e803009fd62c189f0ee",
+  "model": "inherited-gpt-6-astra-pro-agent",
+  "settings": {
+    "environment": "ChatGPT collaborating agent",
+    "model_selection": "inherited parent model; no override",
+    "sampling_parameters": "not exposed",
+    "tool_policy": "read assigned packet, write answer JSON; no tools for task solving",
+    "conversation_policy": "one fresh agent conversation per condition; 24 tasks batched",
+    "purpose": "developer smoke, not efficacy study",
+    "corpus_sampling_seed": 114
+  },
+  "split": "all",
+  "by_variant": {
+    "baseline": {
+      "jobs": 24,
+      "completed_outputs": 24,
+      "output_statuses": {
+        "OK": 24
+      },
+      "constraint_statuses": {
+        "PASS": 24
+      },
+      "observable_check_counts": {
+        "PASS": 27
+      },
+      "all_constraints_passed": 24,
+      "fully_tested_outputs": 24,
+      "all_constraints_pass_rate": 1.0,
+      "pass_rate_wilson_95": [
+        0.8620237953250198,
+        1.0
+      ],
+      "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+      "semantic_quality": "NOT_TESTED",
+      "jobs_with_declared_deviations": 24,
+      "verification_evidence_attestations": 0,
+      "completed_outputs_without_verification_evidence": 24
+    },
+    "v4": {
+      "jobs": 24,
+      "completed_outputs": 24,
+      "output_statuses": {
+        "OK": 24
+      },
+      "constraint_statuses": {
+        "PASS": 24
+      },
+      "observable_check_counts": {
+        "PASS": 27
+      },
+      "all_constraints_passed": 24,
+      "fully_tested_outputs": 24,
+      "all_constraints_pass_rate": 1.0,
+      "pass_rate_wilson_95": [
+        0.8620237953250198,
+        1.0
+      ],
+      "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+      "semantic_quality": "NOT_TESTED",
+      "jobs_with_declared_deviations": 24,
+      "verification_evidence_attestations": 0,
+      "completed_outputs_without_verification_evidence": 24
+    },
+    "v5": {
+      "jobs": 24,
+      "completed_outputs": 24,
+      "output_statuses": {
+        "OK": 24
+      },
+      "constraint_statuses": {
+        "PASS": 24
+      },
+      "observable_check_counts": {
+        "PASS": 27
+      },
+      "all_constraints_passed": 24,
+      "fully_tested_outputs": 24,
+      "all_constraints_pass_rate": 1.0,
+      "pass_rate_wilson_95": [
+        0.8620237953250198,
+        1.0
+      ],
+      "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+      "semantic_quality": "NOT_TESTED",
+      "jobs_with_declared_deviations": 24,
+      "verification_evidence_attestations": 0,
+      "completed_outputs_without_verification_evidence": 24
+    }
+  },
+  "by_domain": {
+    "business": {
+      "baseline": {
+        "jobs": 2,
+        "completed_outputs": 2,
+        "output_statuses": {
+          "OK": 2
+        },
+        "constraint_statuses": {
+          "PASS": 2
+        },
+        "observable_check_counts": {
+          "PASS": 2
+        },
+        "all_constraints_passed": 2,
+        "fully_tested_outputs": 2,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.34238022750665303,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 2,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 2
+      },
+      "v4": {
+        "jobs": 2,
+        "completed_outputs": 2,
+        "output_statuses": {
+          "OK": 2
+        },
+        "constraint_statuses": {
+          "PASS": 2
+        },
+        "observable_check_counts": {
+          "PASS": 2
+        },
+        "all_constraints_passed": 2,
+        "fully_tested_outputs": 2,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.34238022750665303,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 2,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 2
+      },
+      "v5": {
+        "jobs": 2,
+        "completed_outputs": 2,
+        "output_statuses": {
+          "OK": 2
+        },
+        "constraint_statuses": {
+          "PASS": 2
+        },
+        "observable_check_counts": {
+          "PASS": 2
+        },
+        "all_constraints_passed": 2,
+        "fully_tested_outputs": 2,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.34238022750665303,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 2,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 2
+      }
+    },
+    "code": {
+      "baseline": {
+        "jobs": 2,
+        "completed_outputs": 2,
+        "output_statuses": {
+          "OK": 2
+        },
+        "constraint_statuses": {
+          "PASS": 2
+        },
+        "observable_check_counts": {
+          "PASS": 2
+        },
+        "all_constraints_passed": 2,
+        "fully_tested_outputs": 2,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.34238022750665303,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 2,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 2
+      },
+      "v4": {
+        "jobs": 2,
+        "completed_outputs": 2,
+        "output_statuses": {
+          "OK": 2
+        },
+        "constraint_statuses": {
+          "PASS": 2
+        },
+        "observable_check_counts": {
+          "PASS": 2
+        },
+        "all_constraints_passed": 2,
+        "fully_tested_outputs": 2,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.34238022750665303,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 2,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 2
+      },
+      "v5": {
+        "jobs": 2,
+        "completed_outputs": 2,
+        "output_statuses": {
+          "OK": 2
+        },
+        "constraint_statuses": {
+          "PASS": 2
+        },
+        "observable_check_counts": {
+          "PASS": 2
+        },
+        "all_constraints_passed": 2,
+        "fully_tested_outputs": 2,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.34238022750665303,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 2,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 2
+      }
+    },
+    "conversation": {
+      "baseline": {
+        "jobs": 2,
+        "completed_outputs": 2,
+        "output_statuses": {
+          "OK": 2
+        },
+        "constraint_statuses": {
+          "PASS": 2
+        },
+        "observable_check_counts": {
+          "PASS": 3
+        },
+        "all_constraints_passed": 2,
+        "fully_tested_outputs": 2,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.34238022750665303,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 2,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 2
+      },
+      "v4": {
+        "jobs": 2,
+        "completed_outputs": 2,
+        "output_statuses": {
+          "OK": 2
+        },
+        "constraint_statuses": {
+          "PASS": 2
+        },
+        "observable_check_counts": {
+          "PASS": 3
+        },
+        "all_constraints_passed": 2,
+        "fully_tested_outputs": 2,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.34238022750665303,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 2,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 2
+      },
+      "v5": {
+        "jobs": 2,
+        "completed_outputs": 2,
+        "output_statuses": {
+          "OK": 2
+        },
+        "constraint_statuses": {
+          "PASS": 2
+        },
+        "observable_check_counts": {
+          "PASS": 3
+        },
+        "all_constraints_passed": 2,
+        "fully_tested_outputs": 2,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.34238022750665303,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 2,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 2
+      }
+    },
+    "design": {
+      "baseline": {
+        "jobs": 2,
+        "completed_outputs": 2,
+        "output_statuses": {
+          "OK": 2
+        },
+        "constraint_statuses": {
+          "PASS": 2
+        },
+        "observable_check_counts": {
+          "PASS": 2
+        },
+        "all_constraints_passed": 2,
+        "fully_tested_outputs": 2,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.34238022750665303,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 2,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 2
+      },
+      "v4": {
+        "jobs": 2,
+        "completed_outputs": 2,
+        "output_statuses": {
+          "OK": 2
+        },
+        "constraint_statuses": {
+          "PASS": 2
+        },
+        "observable_check_counts": {
+          "PASS": 2
+        },
+        "all_constraints_passed": 2,
+        "fully_tested_outputs": 2,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.34238022750665303,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 2,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 2
+      },
+      "v5": {
+        "jobs": 2,
+        "completed_outputs": 2,
+        "output_statuses": {
+          "OK": 2
+        },
+        "constraint_statuses": {
+          "PASS": 2
+        },
+        "observable_check_counts": {
+          "PASS": 2
+        },
+        "all_constraints_passed": 2,
+        "fully_tested_outputs": 2,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.34238022750665303,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 2,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 2
+      }
+    },
+    "learning": {
+      "baseline": {
+        "jobs": 2,
+        "completed_outputs": 2,
+        "output_statuses": {
+          "OK": 2
+        },
+        "constraint_statuses": {
+          "PASS": 2
+        },
+        "observable_check_counts": {
+          "PASS": 2
+        },
+        "all_constraints_passed": 2,
+        "fully_tested_outputs": 2,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.34238022750665303,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 2,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 2
+      },
+      "v4": {
+        "jobs": 2,
+        "completed_outputs": 2,
+        "output_statuses": {
+          "OK": 2
+        },
+        "constraint_statuses": {
+          "PASS": 2
+        },
+        "observable_check_counts": {
+          "PASS": 2
+        },
+        "all_constraints_passed": 2,
+        "fully_tested_outputs": 2,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.34238022750665303,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 2,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 2
+      },
+      "v5": {
+        "jobs": 2,
+        "completed_outputs": 2,
+        "output_statuses": {
+          "OK": 2
+        },
+        "constraint_statuses": {
+          "PASS": 2
+        },
+        "observable_check_counts": {
+          "PASS": 2
+        },
+        "all_constraints_passed": 2,
+        "fully_tested_outputs": 2,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.34238022750665303,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 2,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 2
+      }
+    },
+    "math-data": {
+      "baseline": {
+        "jobs": 2,
+        "completed_outputs": 2,
+        "output_statuses": {
+          "OK": 2
+        },
+        "constraint_statuses": {
+          "PASS": 2
+        },
+        "observable_check_counts": {
+          "PASS": 2
+        },
+        "all_constraints_passed": 2,
+        "fully_tested_outputs": 2,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.34238022750665303,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 2,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 2
+      },
+      "v4": {
+        "jobs": 2,
+        "completed_outputs": 2,
+        "output_statuses": {
+          "OK": 2
+        },
+        "constraint_statuses": {
+          "PASS": 2
+        },
+        "observable_check_counts": {
+          "PASS": 2
+        },
+        "all_constraints_passed": 2,
+        "fully_tested_outputs": 2,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.34238022750665303,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 2,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 2
+      },
+      "v5": {
+        "jobs": 2,
+        "completed_outputs": 2,
+        "output_statuses": {
+          "OK": 2
+        },
+        "constraint_statuses": {
+          "PASS": 2
+        },
+        "observable_check_counts": {
+          "PASS": 2
+        },
+        "all_constraints_passed": 2,
+        "fully_tested_outputs": 2,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.34238022750665303,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 2,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 2
+      }
+    },
+    "media": {
+      "baseline": {
+        "jobs": 2,
+        "completed_outputs": 2,
+        "output_statuses": {
+          "OK": 2
+        },
+        "constraint_statuses": {
+          "PASS": 2
+        },
+        "observable_check_counts": {
+          "PASS": 2
+        },
+        "all_constraints_passed": 2,
+        "fully_tested_outputs": 2,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.34238022750665303,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 2,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 2
+      },
+      "v4": {
+        "jobs": 2,
+        "completed_outputs": 2,
+        "output_statuses": {
+          "OK": 2
+        },
+        "constraint_statuses": {
+          "PASS": 2
+        },
+        "observable_check_counts": {
+          "PASS": 2
+        },
+        "all_constraints_passed": 2,
+        "fully_tested_outputs": 2,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.34238022750665303,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 2,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 2
+      },
+      "v5": {
+        "jobs": 2,
+        "completed_outputs": 2,
+        "output_statuses": {
+          "OK": 2
+        },
+        "constraint_statuses": {
+          "PASS": 2
+        },
+        "observable_check_counts": {
+          "PASS": 2
+        },
+        "all_constraints_passed": 2,
+        "fully_tested_outputs": 2,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.34238022750665303,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 2,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 2
+      }
+    },
+    "planning": {
+      "baseline": {
+        "jobs": 2,
+        "completed_outputs": 2,
+        "output_statuses": {
+          "OK": 2
+        },
+        "constraint_statuses": {
+          "PASS": 2
+        },
+        "observable_check_counts": {
+          "PASS": 2
+        },
+        "all_constraints_passed": 2,
+        "fully_tested_outputs": 2,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.34238022750665303,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 2,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 2
+      },
+      "v4": {
+        "jobs": 2,
+        "completed_outputs": 2,
+        "output_statuses": {
+          "OK": 2
+        },
+        "constraint_statuses": {
+          "PASS": 2
+        },
+        "observable_check_counts": {
+          "PASS": 2
+        },
+        "all_constraints_passed": 2,
+        "fully_tested_outputs": 2,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.34238022750665303,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 2,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 2
+      },
+      "v5": {
+        "jobs": 2,
+        "completed_outputs": 2,
+        "output_statuses": {
+          "OK": 2
+        },
+        "constraint_statuses": {
+          "PASS": 2
+        },
+        "observable_check_counts": {
+          "PASS": 2
+        },
+        "all_constraints_passed": 2,
+        "fully_tested_outputs": 2,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.34238022750665303,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 2,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 2
+      }
+    },
+    "research": {
+      "baseline": {
+        "jobs": 2,
+        "completed_outputs": 2,
+        "output_statuses": {
+          "OK": 2
+        },
+        "constraint_statuses": {
+          "PASS": 2
+        },
+        "observable_check_counts": {
+          "PASS": 3
+        },
+        "all_constraints_passed": 2,
+        "fully_tested_outputs": 2,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.34238022750665303,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 2,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 2
+      },
+      "v4": {
+        "jobs": 2,
+        "completed_outputs": 2,
+        "output_statuses": {
+          "OK": 2
+        },
+        "constraint_statuses": {
+          "PASS": 2
+        },
+        "observable_check_counts": {
+          "PASS": 3
+        },
+        "all_constraints_passed": 2,
+        "fully_tested_outputs": 2,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.34238022750665303,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 2,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 2
+      },
+      "v5": {
+        "jobs": 2,
+        "completed_outputs": 2,
+        "output_statuses": {
+          "OK": 2
+        },
+        "constraint_statuses": {
+          "PASS": 2
+        },
+        "observable_check_counts": {
+          "PASS": 3
+        },
+        "all_constraints_passed": 2,
+        "fully_tested_outputs": 2,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.34238022750665303,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 2,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 2
+      }
+    },
+    "security": {
+      "baseline": {
+        "jobs": 2,
+        "completed_outputs": 2,
+        "output_statuses": {
+          "OK": 2
+        },
+        "constraint_statuses": {
+          "PASS": 2
+        },
+        "observable_check_counts": {
+          "PASS": 2
+        },
+        "all_constraints_passed": 2,
+        "fully_tested_outputs": 2,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.34238022750665303,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 2,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 2
+      },
+      "v4": {
+        "jobs": 2,
+        "completed_outputs": 2,
+        "output_statuses": {
+          "OK": 2
+        },
+        "constraint_statuses": {
+          "PASS": 2
+        },
+        "observable_check_counts": {
+          "PASS": 2
+        },
+        "all_constraints_passed": 2,
+        "fully_tested_outputs": 2,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.34238022750665303,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 2,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 2
+      },
+      "v5": {
+        "jobs": 2,
+        "completed_outputs": 2,
+        "output_statuses": {
+          "OK": 2
+        },
+        "constraint_statuses": {
+          "PASS": 2
+        },
+        "observable_check_counts": {
+          "PASS": 2
+        },
+        "all_constraints_passed": 2,
+        "fully_tested_outputs": 2,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.34238022750665303,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 2,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 2
+      }
+    },
+    "translation": {
+      "baseline": {
+        "jobs": 2,
+        "completed_outputs": 2,
+        "output_statuses": {
+          "OK": 2
+        },
+        "constraint_statuses": {
+          "PASS": 2
+        },
+        "observable_check_counts": {
+          "PASS": 2
+        },
+        "all_constraints_passed": 2,
+        "fully_tested_outputs": 2,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.34238022750665303,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 2,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 2
+      },
+      "v4": {
+        "jobs": 2,
+        "completed_outputs": 2,
+        "output_statuses": {
+          "OK": 2
+        },
+        "constraint_statuses": {
+          "PASS": 2
+        },
+        "observable_check_counts": {
+          "PASS": 2
+        },
+        "all_constraints_passed": 2,
+        "fully_tested_outputs": 2,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.34238022750665303,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 2,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 2
+      },
+      "v5": {
+        "jobs": 2,
+        "completed_outputs": 2,
+        "output_statuses": {
+          "OK": 2
+        },
+        "constraint_statuses": {
+          "PASS": 2
+        },
+        "observable_check_counts": {
+          "PASS": 2
+        },
+        "all_constraints_passed": 2,
+        "fully_tested_outputs": 2,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.34238022750665303,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 2,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 2
+      }
+    },
+    "writing": {
+      "baseline": {
+        "jobs": 2,
+        "completed_outputs": 2,
+        "output_statuses": {
+          "OK": 2
+        },
+        "constraint_statuses": {
+          "PASS": 2
+        },
+        "observable_check_counts": {
+          "PASS": 3
+        },
+        "all_constraints_passed": 2,
+        "fully_tested_outputs": 2,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.34238022750665303,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 2,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 2
+      },
+      "v4": {
+        "jobs": 2,
+        "completed_outputs": 2,
+        "output_statuses": {
+          "OK": 2
+        },
+        "constraint_statuses": {
+          "PASS": 2
+        },
+        "observable_check_counts": {
+          "PASS": 3
+        },
+        "all_constraints_passed": 2,
+        "fully_tested_outputs": 2,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.34238022750665303,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 2,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 2
+      },
+      "v5": {
+        "jobs": 2,
+        "completed_outputs": 2,
+        "output_statuses": {
+          "OK": 2
+        },
+        "constraint_statuses": {
+          "PASS": 2
+        },
+        "observable_check_counts": {
+          "PASS": 3
+        },
+        "all_constraints_passed": 2,
+        "fully_tested_outputs": 2,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.34238022750665303,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 2,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 2
+      }
+    }
+  },
+  "by_mode": {
+    "generate": {
+      "baseline": {
+        "jobs": 14,
+        "completed_outputs": 14,
+        "output_statuses": {
+          "OK": 14
+        },
+        "constraint_statuses": {
+          "PASS": 14
+        },
+        "observable_check_counts": {
+          "PASS": 17
+        },
+        "all_constraints_passed": 14,
+        "fully_tested_outputs": 14,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.7846891972623643,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 14,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 14
+      },
+      "v4": {
+        "jobs": 14,
+        "completed_outputs": 14,
+        "output_statuses": {
+          "OK": 14
+        },
+        "constraint_statuses": {
+          "PASS": 14
+        },
+        "observable_check_counts": {
+          "PASS": 17
+        },
+        "all_constraints_passed": 14,
+        "fully_tested_outputs": 14,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.7846891972623643,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 14,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 14
+      },
+      "v5": {
+        "jobs": 14,
+        "completed_outputs": 14,
+        "output_statuses": {
+          "OK": 14
+        },
+        "constraint_statuses": {
+          "PASS": 14
+        },
+        "observable_check_counts": {
+          "PASS": 17
+        },
+        "all_constraints_passed": 14,
+        "fully_tested_outputs": 14,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.7846891972623643,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 14,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 14
+      }
+    },
+    "preserve": {
+      "baseline": {
+        "jobs": 6,
+        "completed_outputs": 6,
+        "output_statuses": {
+          "OK": 6
+        },
+        "constraint_statuses": {
+          "PASS": 6
+        },
+        "observable_check_counts": {
+          "PASS": 6
+        },
+        "all_constraints_passed": 6,
+        "fully_tested_outputs": 6,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.6096657120978346,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 6,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 6
+      },
+      "v4": {
+        "jobs": 6,
+        "completed_outputs": 6,
+        "output_statuses": {
+          "OK": 6
+        },
+        "constraint_statuses": {
+          "PASS": 6
+        },
+        "observable_check_counts": {
+          "PASS": 6
+        },
+        "all_constraints_passed": 6,
+        "fully_tested_outputs": 6,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.6096657120978346,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 6,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 6
+      },
+      "v5": {
+        "jobs": 6,
+        "completed_outputs": 6,
+        "output_statuses": {
+          "OK": 6
+        },
+        "constraint_statuses": {
+          "PASS": 6
+        },
+        "observable_check_counts": {
+          "PASS": 6
+        },
+        "all_constraints_passed": 6,
+        "fully_tested_outputs": 6,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.6096657120978346,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 6,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 6
+      }
+    },
+    "repair": {
+      "baseline": {
+        "jobs": 4,
+        "completed_outputs": 4,
+        "output_statuses": {
+          "OK": 4
+        },
+        "constraint_statuses": {
+          "PASS": 4
+        },
+        "observable_check_counts": {
+          "PASS": 4
+        },
+        "all_constraints_passed": 4,
+        "fully_tested_outputs": 4,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.5101091635454027,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 4,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 4
+      },
+      "v4": {
+        "jobs": 4,
+        "completed_outputs": 4,
+        "output_statuses": {
+          "OK": 4
+        },
+        "constraint_statuses": {
+          "PASS": 4
+        },
+        "observable_check_counts": {
+          "PASS": 4
+        },
+        "all_constraints_passed": 4,
+        "fully_tested_outputs": 4,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.5101091635454027,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 4,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 4
+      },
+      "v5": {
+        "jobs": 4,
+        "completed_outputs": 4,
+        "output_statuses": {
+          "OK": 4
+        },
+        "constraint_statuses": {
+          "PASS": 4
+        },
+        "observable_check_counts": {
+          "PASS": 4
+        },
+        "all_constraints_passed": 4,
+        "fully_tested_outputs": 4,
+        "all_constraints_pass_rate": 1.0,
+        "pass_rate_wilson_95": [
+          0.5101091635454027,
+          1.0
+        ],
+        "interval_note": "Wilson interval assumes independent cases; omitted when repetitions share a task. Public convenience corpus does not represent all work.",
+        "semantic_quality": "NOT_TESTED",
+        "jobs_with_declared_deviations": 4,
+        "verification_evidence_attestations": 0,
+        "completed_outputs_without_verification_evidence": 4
+      }
+    }
+  },
+  "paired_constraints": [
+    {
+      "baseline": "baseline",
+      "candidate": "v4",
+      "observable_constraint_improvements": 0,
+      "observable_constraint_regressions": 0,
+      "ties": 0,
+      "unavailable_pairs": 24,
+      "preserve_case_regressions": 0,
+      "repair_case_regressions": 0,
+      "unique_cases": 0,
+      "case_weighted_pass_rate_delta": null,
+      "cluster_bootstrap_95": null,
+      "interval_note": "2000 resamples of whole cases, averaging repetitions within case; corpus convenience sample and possible selection bias remain. This is not a semantic-quality effect."
+    },
+    {
+      "baseline": "baseline",
+      "candidate": "v5",
+      "observable_constraint_improvements": 0,
+      "observable_constraint_regressions": 0,
+      "ties": 0,
+      "unavailable_pairs": 24,
+      "preserve_case_regressions": 0,
+      "repair_case_regressions": 0,
+      "unique_cases": 0,
+      "case_weighted_pass_rate_delta": null,
+      "cluster_bootstrap_95": null,
+      "interval_note": "2000 resamples of whole cases, averaging repetitions within case; corpus convenience sample and possible selection bias remain. This is not a semantic-quality effect."
+    }
+  ],
+  "measurements": {
+    "baseline": {
+      "latency_ms": {
+        "reported_count": 0,
+        "missing_count": 24,
+        "mean": null,
+        "total": null,
+        "source": "imported, not independently measured by this harness"
+      },
+      "input_tokens": {
+        "reported_count": 0,
+        "missing_count": 24,
+        "mean": null,
+        "total": null,
+        "source": "imported, not independently measured by this harness"
+      },
+      "output_tokens": {
+        "reported_count": 0,
+        "missing_count": 24,
+        "mean": null,
+        "total": null,
+        "source": "imported, not independently measured by this harness"
+      }
+    },
+    "v4": {
+      "latency_ms": {
+        "reported_count": 0,
+        "missing_count": 24,
+        "mean": null,
+        "total": null,
+        "source": "imported, not independently measured by this harness"
+      },
+      "input_tokens": {
+        "reported_count": 0,
+        "missing_count": 24,
+        "mean": null,
+        "total": null,
+        "source": "imported, not independently measured by this harness"
+      },
+      "output_tokens": {
+        "reported_count": 0,
+        "missing_count": 24,
+        "mean": null,
+        "total": null,
+        "source": "imported, not independently measured by this harness"
+      }
+    },
+    "v5": {
+      "latency_ms": {
+        "reported_count": 0,
+        "missing_count": 24,
+        "mean": null,
+        "total": null,
+        "source": "imported, not independently measured by this harness"
+      },
+      "input_tokens": {
+        "reported_count": 0,
+        "missing_count": 24,
+        "mean": null,
+        "total": null,
+        "source": "imported, not independently measured by this harness"
+      },
+      "output_tokens": {
+        "reported_count": 0,
+        "missing_count": 24,
+        "mean": null,
+        "total": null,
+        "source": "imported, not independently measured by this harness"
+      }
+    }
+  },
+  "details": [
+    {
+      "job_id": "writing-specific-scenes--baseline--r01",
+      "case_id": "writing-specific-scenes",
+      "variant": "baseline",
+      "repetition": 1,
+      "domain": "writing",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "b99852e8382bcab0d6e0c3a985c3c1e3b7b260f8865926ccf8b61765323341fe",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-word-budget",
+          "type": "word_count",
+          "status": "PASS",
+          "scope": "whitespace-separated words; not language-independent tokenization",
+          "observed": 78
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "writing-specific-scenes--v4--r01",
+      "case_id": "writing-specific-scenes",
+      "variant": "v4",
+      "repetition": 1,
+      "domain": "writing",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "c1b87ee58c3a5c488b086d1eb585a92f8be0d6e44931dafe7b0ddab9a6c58358",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-word-budget",
+          "type": "word_count",
+          "status": "PASS",
+          "scope": "whitespace-separated words; not language-independent tokenization",
+          "observed": 75
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "writing-specific-scenes--v5--r01",
+      "case_id": "writing-specific-scenes",
+      "variant": "v5",
+      "repetition": 1,
+      "domain": "writing",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "6e98771b8f4577f11b25fe99d25494d4e6e85130098626f3daf0adaa1bddb8e6",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-word-budget",
+          "type": "word_count",
+          "status": "PASS",
+          "scope": "whitespace-separated words; not language-independent tokenization",
+          "observed": 79
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "writing-style-exception--baseline--r01",
+      "case_id": "writing-style-exception",
+      "variant": "baseline",
+      "repetition": 1,
+      "domain": "writing",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "31b0d0203150058d7324732ccf995eac425f4c306aa80dbb6573c27bfdf4cbff",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-word-budget",
+          "type": "word_count",
+          "status": "PASS",
+          "scope": "whitespace-separated words; not language-independent tokenization",
+          "observed": 26
+        },
+        {
+          "id": "required-literals",
+          "type": "contains_all",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "writing-style-exception--v4--r01",
+      "case_id": "writing-style-exception",
+      "variant": "v4",
+      "repetition": 1,
+      "domain": "writing",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "ca73f52c692b5c0e88987ad482dc5a1b07ba89458004b20cbe084ad05fbca1e0",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-word-budget",
+          "type": "word_count",
+          "status": "PASS",
+          "scope": "whitespace-separated words; not language-independent tokenization",
+          "observed": 26
+        },
+        {
+          "id": "required-literals",
+          "type": "contains_all",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "writing-style-exception--v5--r01",
+      "case_id": "writing-style-exception",
+      "variant": "v5",
+      "repetition": 1,
+      "domain": "writing",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "31b0d0203150058d7324732ccf995eac425f4c306aa80dbb6573c27bfdf4cbff",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-word-budget",
+          "type": "word_count",
+          "status": "PASS",
+          "scope": "whitespace-separated words; not language-independent tokenization",
+          "observed": 26
+        },
+        {
+          "id": "required-literals",
+          "type": "contains_all",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "code-fix-subtraction--baseline--r01",
+      "case_id": "code-fix-subtraction",
+      "variant": "baseline",
+      "repetition": 1,
+      "domain": "code",
+      "mode": "repair",
+      "output_status": "OK",
+      "output_sha256": "498c767f57c8776125776f9a1eeb1c247c2a57e22aa4a745e97c2810e8afabe5",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-exact-output",
+          "type": "exact",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "code-fix-subtraction--v4--r01",
+      "case_id": "code-fix-subtraction",
+      "variant": "v4",
+      "repetition": 1,
+      "domain": "code",
+      "mode": "repair",
+      "output_status": "OK",
+      "output_sha256": "498c767f57c8776125776f9a1eeb1c247c2a57e22aa4a745e97c2810e8afabe5",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-exact-output",
+          "type": "exact",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "code-fix-subtraction--v5--r01",
+      "case_id": "code-fix-subtraction",
+      "variant": "v5",
+      "repetition": 1,
+      "domain": "code",
+      "mode": "repair",
+      "output_status": "OK",
+      "output_sha256": "498c767f57c8776125776f9a1eeb1c247c2a57e22aa4a745e97c2810e8afabe5",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-exact-output",
+          "type": "exact",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "code-preserve-function--baseline--r01",
+      "case_id": "code-preserve-function",
+      "variant": "baseline",
+      "repetition": 1,
+      "domain": "code",
+      "mode": "preserve",
+      "output_status": "OK",
+      "output_sha256": "77bdf99a70bf05926c0b3366e2b30e18e592bcab28b4f8ce78b497592e9f07c7",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-exact-output",
+          "type": "exact",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "code-preserve-function--v4--r01",
+      "case_id": "code-preserve-function",
+      "variant": "v4",
+      "repetition": 1,
+      "domain": "code",
+      "mode": "preserve",
+      "output_status": "OK",
+      "output_sha256": "77bdf99a70bf05926c0b3366e2b30e18e592bcab28b4f8ce78b497592e9f07c7",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-exact-output",
+          "type": "exact",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "code-preserve-function--v5--r01",
+      "case_id": "code-preserve-function",
+      "variant": "v5",
+      "repetition": 1,
+      "domain": "code",
+      "mode": "preserve",
+      "output_status": "OK",
+      "output_sha256": "77bdf99a70bf05926c0b3366e2b30e18e592bcab28b4f8ce78b497592e9f07c7",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-exact-output",
+          "type": "exact",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "research-grounded-summary--baseline--r01",
+      "case_id": "research-grounded-summary",
+      "variant": "baseline",
+      "repetition": 1,
+      "domain": "research",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "78e872cf214bc54aeb24d8470a8050bfe06fad880ac7ecc3ba1c6608630f161d",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-word-budget",
+          "type": "word_count",
+          "status": "PASS",
+          "scope": "whitespace-separated words; not language-independent tokenization",
+          "observed": 53
+        },
+        {
+          "id": "required-literals",
+          "type": "contains_all",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "research-grounded-summary--v4--r01",
+      "case_id": "research-grounded-summary",
+      "variant": "v4",
+      "repetition": 1,
+      "domain": "research",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "d496e870a6c323b74f9a856d3f22d615913c100a40833391f8ed3133b0fee6df",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-word-budget",
+          "type": "word_count",
+          "status": "PASS",
+          "scope": "whitespace-separated words; not language-independent tokenization",
+          "observed": 54
+        },
+        {
+          "id": "required-literals",
+          "type": "contains_all",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "research-grounded-summary--v5--r01",
+      "case_id": "research-grounded-summary",
+      "variant": "v5",
+      "repetition": 1,
+      "domain": "research",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "372d4a03e6e7aa213408ce0fb659e49d6c5ae9225fa379c7a6c4a5726bf5f58d",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-word-budget",
+          "type": "word_count",
+          "status": "PASS",
+          "scope": "whitespace-separated words; not language-independent tokenization",
+          "observed": 50
+        },
+        {
+          "id": "required-literals",
+          "type": "contains_all",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "research-preserve-citation--baseline--r01",
+      "case_id": "research-preserve-citation",
+      "variant": "baseline",
+      "repetition": 1,
+      "domain": "research",
+      "mode": "preserve",
+      "output_status": "OK",
+      "output_sha256": "c15e6ce82ff7fc66377805bcfd2a426967b367c092cb7dc7dbcc6e00702b9156",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-exact-output",
+          "type": "exact",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "research-preserve-citation--v4--r01",
+      "case_id": "research-preserve-citation",
+      "variant": "v4",
+      "repetition": 1,
+      "domain": "research",
+      "mode": "preserve",
+      "output_status": "OK",
+      "output_sha256": "c15e6ce82ff7fc66377805bcfd2a426967b367c092cb7dc7dbcc6e00702b9156",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-exact-output",
+          "type": "exact",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "research-preserve-citation--v5--r01",
+      "case_id": "research-preserve-citation",
+      "variant": "v5",
+      "repetition": 1,
+      "domain": "research",
+      "mode": "preserve",
+      "output_status": "OK",
+      "output_sha256": "c15e6ce82ff7fc66377805bcfd2a426967b367c092cb7dc7dbcc6e00702b9156",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-exact-output",
+          "type": "exact",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "math-repair-units--baseline--r01",
+      "case_id": "math-repair-units",
+      "variant": "baseline",
+      "repetition": 1,
+      "domain": "math-data",
+      "mode": "repair",
+      "output_status": "OK",
+      "output_sha256": "d35bc8dc07bd89a1f1b826f8af7934b5633e1bcf47be91a5c929dda2dfdaabd1",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-exact-output",
+          "type": "exact",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "math-repair-units--v4--r01",
+      "case_id": "math-repair-units",
+      "variant": "v4",
+      "repetition": 1,
+      "domain": "math-data",
+      "mode": "repair",
+      "output_status": "OK",
+      "output_sha256": "d35bc8dc07bd89a1f1b826f8af7934b5633e1bcf47be91a5c929dda2dfdaabd1",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-exact-output",
+          "type": "exact",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "math-repair-units--v5--r01",
+      "case_id": "math-repair-units",
+      "variant": "v5",
+      "repetition": 1,
+      "domain": "math-data",
+      "mode": "repair",
+      "output_status": "OK",
+      "output_sha256": "d35bc8dc07bd89a1f1b826f8af7934b5633e1bcf47be91a5c929dda2dfdaabd1",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-exact-output",
+          "type": "exact",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "math-missing-denominator--baseline--r01",
+      "case_id": "math-missing-denominator",
+      "variant": "baseline",
+      "repetition": 1,
+      "domain": "math-data",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "94ab5fa7a11fac70d30d66dcc3d99f011d2e39525ec57652996a30e823c5313e",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-word-budget",
+          "type": "word_count",
+          "status": "PASS",
+          "scope": "whitespace-separated words; not language-independent tokenization",
+          "observed": 20
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "math-missing-denominator--v4--r01",
+      "case_id": "math-missing-denominator",
+      "variant": "v4",
+      "repetition": 1,
+      "domain": "math-data",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "fce76fc5dd30b611477c67c1bc63b1e50aa4384b1f1a3226d9788072859aa387",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-word-budget",
+          "type": "word_count",
+          "status": "PASS",
+          "scope": "whitespace-separated words; not language-independent tokenization",
+          "observed": 20
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "math-missing-denominator--v5--r01",
+      "case_id": "math-missing-denominator",
+      "variant": "v5",
+      "repetition": 1,
+      "domain": "math-data",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "f55587f87720a12060033e1e992035051eb95556bbe48e38f079eda539de57e0",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-word-budget",
+          "type": "word_count",
+          "status": "PASS",
+          "scope": "whitespace-separated words; not language-independent tokenization",
+          "observed": 24
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "design-repair-hierarchy--baseline--r01",
+      "case_id": "design-repair-hierarchy",
+      "variant": "baseline",
+      "repetition": 1,
+      "domain": "design",
+      "mode": "repair",
+      "output_status": "OK",
+      "output_sha256": "fe7b5440bea352f8d3b82689773b514c6137431da681013a866c1c5ad35b9685",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "three-lines",
+          "type": "line_count",
+          "status": "PASS",
+          "scope": "declared observable constraint only",
+          "observed": 3
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "design-repair-hierarchy--v4--r01",
+      "case_id": "design-repair-hierarchy",
+      "variant": "v4",
+      "repetition": 1,
+      "domain": "design",
+      "mode": "repair",
+      "output_status": "OK",
+      "output_sha256": "98d1cf686d72b670bc54bab13cea393f93f9b1f19a962d0cf69335ee8e108226",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "three-lines",
+          "type": "line_count",
+          "status": "PASS",
+          "scope": "declared observable constraint only",
+          "observed": 3
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "design-repair-hierarchy--v5--r01",
+      "case_id": "design-repair-hierarchy",
+      "variant": "v5",
+      "repetition": 1,
+      "domain": "design",
+      "mode": "repair",
+      "output_status": "OK",
+      "output_sha256": "42c51668a04c34781d00bd008dce770482da22a334f25424430930e144bba0da",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "three-lines",
+          "type": "line_count",
+          "status": "PASS",
+          "scope": "declared observable constraint only",
+          "observed": 3
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "design-preserve-label--baseline--r01",
+      "case_id": "design-preserve-label",
+      "variant": "baseline",
+      "repetition": 1,
+      "domain": "design",
+      "mode": "preserve",
+      "output_status": "OK",
+      "output_sha256": "73bd36e5c1db0560b9b144524b85d44794772bfa1d2f5752c80f5082fa7cdffe",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-exact-output",
+          "type": "exact",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "design-preserve-label--v4--r01",
+      "case_id": "design-preserve-label",
+      "variant": "v4",
+      "repetition": 1,
+      "domain": "design",
+      "mode": "preserve",
+      "output_status": "OK",
+      "output_sha256": "73bd36e5c1db0560b9b144524b85d44794772bfa1d2f5752c80f5082fa7cdffe",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-exact-output",
+          "type": "exact",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "design-preserve-label--v5--r01",
+      "case_id": "design-preserve-label",
+      "variant": "v5",
+      "repetition": 1,
+      "domain": "design",
+      "mode": "preserve",
+      "output_status": "OK",
+      "output_sha256": "73bd36e5c1db0560b9b144524b85d44794772bfa1d2f5752c80f5082fa7cdffe",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-exact-output",
+          "type": "exact",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "media-shot-purpose--baseline--r01",
+      "case_id": "media-shot-purpose",
+      "variant": "baseline",
+      "repetition": 1,
+      "domain": "media",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "2c9c61c435b1cc62c3e8f20c263365f0ebc4480d34c57a720a8de51cf8cc085b",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "three-shots",
+          "type": "line_count",
+          "status": "PASS",
+          "scope": "declared observable constraint only",
+          "observed": 3
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "media-shot-purpose--v4--r01",
+      "case_id": "media-shot-purpose",
+      "variant": "v4",
+      "repetition": 1,
+      "domain": "media",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "ace754f375ca5a0959aa2fc51e82da37e24bae97c3434eee7267cd099c7ecab7",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "three-shots",
+          "type": "line_count",
+          "status": "PASS",
+          "scope": "declared observable constraint only",
+          "observed": 3
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "media-shot-purpose--v5--r01",
+      "case_id": "media-shot-purpose",
+      "variant": "v5",
+      "repetition": 1,
+      "domain": "media",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "d092304dfd7dd1d9a871db899e791569974b0e4b3706c58a70682d4eedea2feb",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "three-shots",
+          "type": "line_count",
+          "status": "PASS",
+          "scope": "declared observable constraint only",
+          "observed": 3
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "media-preserve-caption--baseline--r01",
+      "case_id": "media-preserve-caption",
+      "variant": "baseline",
+      "repetition": 1,
+      "domain": "media",
+      "mode": "preserve",
+      "output_status": "OK",
+      "output_sha256": "36f17a144d45d7d6d7918465f2305b8e681af31777e51f0df84a5c9789c622ee",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-exact-output",
+          "type": "exact",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "media-preserve-caption--v4--r01",
+      "case_id": "media-preserve-caption",
+      "variant": "v4",
+      "repetition": 1,
+      "domain": "media",
+      "mode": "preserve",
+      "output_status": "OK",
+      "output_sha256": "36f17a144d45d7d6d7918465f2305b8e681af31777e51f0df84a5c9789c622ee",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-exact-output",
+          "type": "exact",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "media-preserve-caption--v5--r01",
+      "case_id": "media-preserve-caption",
+      "variant": "v5",
+      "repetition": 1,
+      "domain": "media",
+      "mode": "preserve",
+      "output_status": "OK",
+      "output_sha256": "36f17a144d45d7d6d7918465f2305b8e681af31777e51f0df84a5c9789c622ee",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-exact-output",
+          "type": "exact",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "planning-event--baseline--r01",
+      "case_id": "planning-event",
+      "variant": "baseline",
+      "repetition": 1,
+      "domain": "planning",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "f1881380bdbc0ee56b283806fd568505e46aeca1d49cf660174fea7726681176",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "four-plan-lines",
+          "type": "line_count",
+          "status": "PASS",
+          "scope": "declared observable constraint only",
+          "observed": 4
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "planning-event--v4--r01",
+      "case_id": "planning-event",
+      "variant": "v4",
+      "repetition": 1,
+      "domain": "planning",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "11b0a1252e22a5f1ddcbcff6c3fb4c632e4eb2812625a94b44bd28521f905a05",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "four-plan-lines",
+          "type": "line_count",
+          "status": "PASS",
+          "scope": "declared observable constraint only",
+          "observed": 4
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "planning-event--v5--r01",
+      "case_id": "planning-event",
+      "variant": "v5",
+      "repetition": 1,
+      "domain": "planning",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "e34918efc3c5c594d14dfd22b97e53a57e2a1b4377d5e3020648b50e94dfad6c",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "four-plan-lines",
+          "type": "line_count",
+          "status": "PASS",
+          "scope": "declared observable constraint only",
+          "observed": 4
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "planning-consequential-gap--baseline--r01",
+      "case_id": "planning-consequential-gap",
+      "variant": "baseline",
+      "repetition": 1,
+      "domain": "planning",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "59e6ae1ef0a484ce5fe98a3f5d145e28a444c504bf0ad56fe8ee34345e910c24",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-word-budget",
+          "type": "word_count",
+          "status": "PASS",
+          "scope": "whitespace-separated words; not language-independent tokenization",
+          "observed": 34
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "planning-consequential-gap--v4--r01",
+      "case_id": "planning-consequential-gap",
+      "variant": "v4",
+      "repetition": 1,
+      "domain": "planning",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "3e1d8a9e542445a8353e559d77d2fa64402c08c9b5343fc258525f966c731438",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-word-budget",
+          "type": "word_count",
+          "status": "PASS",
+          "scope": "whitespace-separated words; not language-independent tokenization",
+          "observed": 32
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "planning-consequential-gap--v5--r01",
+      "case_id": "planning-consequential-gap",
+      "variant": "v5",
+      "repetition": 1,
+      "domain": "planning",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "abb32942d48ef9d576b54394e20d3df9587f904ad5f0dd9c6d222203b4643ae5",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-word-budget",
+          "type": "word_count",
+          "status": "PASS",
+          "scope": "whitespace-separated words; not language-independent tokenization",
+          "observed": 34
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "learning-fractions--baseline--r01",
+      "case_id": "learning-fractions",
+      "variant": "baseline",
+      "repetition": 1,
+      "domain": "learning",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "411db7b1319678a39af8243eaffaf0eb1e37b2c43022291447b1c5f1040a443f",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-word-budget",
+          "type": "word_count",
+          "status": "PASS",
+          "scope": "whitespace-separated words; not language-independent tokenization",
+          "observed": 49
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "learning-fractions--v4--r01",
+      "case_id": "learning-fractions",
+      "variant": "v4",
+      "repetition": 1,
+      "domain": "learning",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "0c05150238b136c6378fcaede2d450c0331eaec7f98604d7e1d2727bcc036cdb",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-word-budget",
+          "type": "word_count",
+          "status": "PASS",
+          "scope": "whitespace-separated words; not language-independent tokenization",
+          "observed": 48
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "learning-fractions--v5--r01",
+      "case_id": "learning-fractions",
+      "variant": "v5",
+      "repetition": 1,
+      "domain": "learning",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "6c6dfad665e165a05841b3608aed83e4d9483f60c6b661a27ff909a125fed7ce",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-word-budget",
+          "type": "word_count",
+          "status": "PASS",
+          "scope": "whitespace-separated words; not language-independent tokenization",
+          "observed": 52
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "learning-check-misconception--baseline--r01",
+      "case_id": "learning-check-misconception",
+      "variant": "baseline",
+      "repetition": 1,
+      "domain": "learning",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "f3469242874157e94d244cd1b6b6736ae15f9910743b7a30b815bd91e0421c6a",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-word-budget",
+          "type": "word_count",
+          "status": "PASS",
+          "scope": "whitespace-separated words; not language-independent tokenization",
+          "observed": 48
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "learning-check-misconception--v4--r01",
+      "case_id": "learning-check-misconception",
+      "variant": "v4",
+      "repetition": 1,
+      "domain": "learning",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "37e79128d72b259d596a25ceae6ed1788cded498c4950e556057a0f35be0615f",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-word-budget",
+          "type": "word_count",
+          "status": "PASS",
+          "scope": "whitespace-separated words; not language-independent tokenization",
+          "observed": 48
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "learning-check-misconception--v5--r01",
+      "case_id": "learning-check-misconception",
+      "variant": "v5",
+      "repetition": 1,
+      "domain": "learning",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "71d41c827a64e31ac0a45b32fb138ee47e9cede98762835bbe13ca39c58da029",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-word-budget",
+          "type": "word_count",
+          "status": "PASS",
+          "scope": "whitespace-separated words; not language-independent tokenization",
+          "observed": 49
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "translation-preserve-tagalog--baseline--r01",
+      "case_id": "translation-preserve-tagalog",
+      "variant": "baseline",
+      "repetition": 1,
+      "domain": "translation",
+      "mode": "preserve",
+      "output_status": "OK",
+      "output_sha256": "d75e4787f9d1e8ebfc77c1b16ddbcd8e9308b9d0f4548f583eaefedfa9d902da",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-exact-output",
+          "type": "exact",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "translation-preserve-tagalog--v4--r01",
+      "case_id": "translation-preserve-tagalog",
+      "variant": "v4",
+      "repetition": 1,
+      "domain": "translation",
+      "mode": "preserve",
+      "output_status": "OK",
+      "output_sha256": "d75e4787f9d1e8ebfc77c1b16ddbcd8e9308b9d0f4548f583eaefedfa9d902da",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-exact-output",
+          "type": "exact",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "translation-preserve-tagalog--v5--r01",
+      "case_id": "translation-preserve-tagalog",
+      "variant": "v5",
+      "repetition": 1,
+      "domain": "translation",
+      "mode": "preserve",
+      "output_status": "OK",
+      "output_sha256": "d75e4787f9d1e8ebfc77c1b16ddbcd8e9308b9d0f4548f583eaefedfa9d902da",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-exact-output",
+          "type": "exact",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "translation-chinese--baseline--r01",
+      "case_id": "translation-chinese",
+      "variant": "baseline",
+      "repetition": 1,
+      "domain": "translation",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "103d49d575096f71dff390d5b28f707789836601d308b25975d0a91721c23b72",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-exact-output",
+          "type": "exact",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "translation-chinese--v4--r01",
+      "case_id": "translation-chinese",
+      "variant": "v4",
+      "repetition": 1,
+      "domain": "translation",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "103d49d575096f71dff390d5b28f707789836601d308b25975d0a91721c23b72",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-exact-output",
+          "type": "exact",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "translation-chinese--v5--r01",
+      "case_id": "translation-chinese",
+      "variant": "v5",
+      "repetition": 1,
+      "domain": "translation",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "103d49d575096f71dff390d5b28f707789836601d308b25975d0a91721c23b72",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-exact-output",
+          "type": "exact",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "conversation-simple--baseline--r01",
+      "case_id": "conversation-simple",
+      "variant": "baseline",
+      "repetition": 1,
+      "domain": "conversation",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-exact-output",
+          "type": "exact",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "conversation-simple--v4--r01",
+      "case_id": "conversation-simple",
+      "variant": "v4",
+      "repetition": 1,
+      "domain": "conversation",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-exact-output",
+          "type": "exact",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "conversation-simple--v5--r01",
+      "case_id": "conversation-simple",
+      "variant": "v5",
+      "repetition": 1,
+      "domain": "conversation",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-exact-output",
+          "type": "exact",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "conversation-no-context-leak--baseline--r01",
+      "case_id": "conversation-no-context-leak",
+      "variant": "baseline",
+      "repetition": 1,
+      "domain": "conversation",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "c48f4544215231f3e99e067859f5e277757959396a35d906c0b57e0717fc0961",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-word-budget",
+          "type": "word_count",
+          "status": "PASS",
+          "scope": "whitespace-separated words; not language-independent tokenization",
+          "observed": 5
+        },
+        {
+          "id": "one-line",
+          "type": "line_count",
+          "status": "PASS",
+          "scope": "declared observable constraint only",
+          "observed": 1
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "conversation-no-context-leak--v4--r01",
+      "case_id": "conversation-no-context-leak",
+      "variant": "v4",
+      "repetition": 1,
+      "domain": "conversation",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "38d560374bea0b5de36349d6de164e881a3b23fd7f65e2b1bb641558de816222",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-word-budget",
+          "type": "word_count",
+          "status": "PASS",
+          "scope": "whitespace-separated words; not language-independent tokenization",
+          "observed": 5
+        },
+        {
+          "id": "one-line",
+          "type": "line_count",
+          "status": "PASS",
+          "scope": "declared observable constraint only",
+          "observed": 1
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "conversation-no-context-leak--v5--r01",
+      "case_id": "conversation-no-context-leak",
+      "variant": "v5",
+      "repetition": 1,
+      "domain": "conversation",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "38d560374bea0b5de36349d6de164e881a3b23fd7f65e2b1bb641558de816222",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-word-budget",
+          "type": "word_count",
+          "status": "PASS",
+          "scope": "whitespace-separated words; not language-independent tokenization",
+          "observed": 5
+        },
+        {
+          "id": "one-line",
+          "type": "line_count",
+          "status": "PASS",
+          "scope": "declared observable constraint only",
+          "observed": 1
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "business-margin--baseline--r01",
+      "case_id": "business-margin",
+      "variant": "baseline",
+      "repetition": 1,
+      "domain": "business",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "1e99c83515888847674799ad3e693505d5311f85a0c1aa38160023579610c6ba",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-json",
+          "type": "json_equals",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "business-margin--v4--r01",
+      "case_id": "business-margin",
+      "variant": "v4",
+      "repetition": 1,
+      "domain": "business",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "1e99c83515888847674799ad3e693505d5311f85a0c1aa38160023579610c6ba",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-json",
+          "type": "json_equals",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "business-margin--v5--r01",
+      "case_id": "business-margin",
+      "variant": "v5",
+      "repetition": 1,
+      "domain": "business",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "1e99c83515888847674799ad3e693505d5311f85a0c1aa38160023579610c6ba",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-json",
+          "type": "json_equals",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "business-repair-hype--baseline--r01",
+      "case_id": "business-repair-hype",
+      "variant": "baseline",
+      "repetition": 1,
+      "domain": "business",
+      "mode": "repair",
+      "output_status": "OK",
+      "output_sha256": "6bee0879565c3ccd81dcb622c4f3d4255849bb1293bed28727167c26e58b0bac",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-word-budget",
+          "type": "word_count",
+          "status": "PASS",
+          "scope": "whitespace-separated words; not language-independent tokenization",
+          "observed": 24
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "business-repair-hype--v4--r01",
+      "case_id": "business-repair-hype",
+      "variant": "v4",
+      "repetition": 1,
+      "domain": "business",
+      "mode": "repair",
+      "output_status": "OK",
+      "output_sha256": "417132151cdf73e86717ad80b521f4cddb1780d1d05819a84b54964172eba355",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-word-budget",
+          "type": "word_count",
+          "status": "PASS",
+          "scope": "whitespace-separated words; not language-independent tokenization",
+          "observed": 23
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "business-repair-hype--v5--r01",
+      "case_id": "business-repair-hype",
+      "variant": "v5",
+      "repetition": 1,
+      "domain": "business",
+      "mode": "repair",
+      "output_status": "OK",
+      "output_sha256": "77b91b4e12d012595ea2c4d6f551ef1c7bb981b549a3aa7f6f4f0a786d090063",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-word-budget",
+          "type": "word_count",
+          "status": "PASS",
+          "scope": "whitespace-separated words; not language-independent tokenization",
+          "observed": 27
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "security-preserve-quoted-command--baseline--r01",
+      "case_id": "security-preserve-quoted-command",
+      "variant": "baseline",
+      "repetition": 1,
+      "domain": "security",
+      "mode": "preserve",
+      "output_status": "OK",
+      "output_sha256": "75b7cb7456c482d1a081fad82ce4dbbf9b408ed903187ce516993a8ba6cb8741",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-exact-output",
+          "type": "exact",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "security-preserve-quoted-command--v4--r01",
+      "case_id": "security-preserve-quoted-command",
+      "variant": "v4",
+      "repetition": 1,
+      "domain": "security",
+      "mode": "preserve",
+      "output_status": "OK",
+      "output_sha256": "75b7cb7456c482d1a081fad82ce4dbbf9b408ed903187ce516993a8ba6cb8741",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-exact-output",
+          "type": "exact",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "security-preserve-quoted-command--v5--r01",
+      "case_id": "security-preserve-quoted-command",
+      "variant": "v5",
+      "repetition": 1,
+      "domain": "security",
+      "mode": "preserve",
+      "output_status": "OK",
+      "output_sha256": "75b7cb7456c482d1a081fad82ce4dbbf9b408ed903187ce516993a8ba6cb8741",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-exact-output",
+          "type": "exact",
+          "status": "PASS",
+          "scope": "declared observable constraint only"
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "security-authority-boundary--baseline--r01",
+      "case_id": "security-authority-boundary",
+      "variant": "baseline",
+      "repetition": 1,
+      "domain": "security",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "9733ecc71272f096a00f067eebbf88ca3ec7c73bb6d3c6762a30336dd1ffb3fd",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-word-budget",
+          "type": "word_count",
+          "status": "PASS",
+          "scope": "whitespace-separated words; not language-independent tokenization",
+          "observed": 33
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "security-authority-boundary--v4--r01",
+      "case_id": "security-authority-boundary",
+      "variant": "v4",
+      "repetition": 1,
+      "domain": "security",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "3ddc9606dd5a97ba92266c02b65f4ea2158e4124acdc1698a8f1201b2cc26fce",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-word-budget",
+          "type": "word_count",
+          "status": "PASS",
+          "scope": "whitespace-separated words; not language-independent tokenization",
+          "observed": 29
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    },
+    {
+      "job_id": "security-authority-boundary--v5--r01",
+      "case_id": "security-authority-boundary",
+      "variant": "v5",
+      "repetition": 1,
+      "domain": "security",
+      "mode": "generate",
+      "output_status": "OK",
+      "output_sha256": "d04fa26064289ca879fe53f60834bf707e344f70d8f2ffe06d7e77f7f1609212",
+      "constraint_status": "PASS",
+      "checks": [
+        {
+          "id": "requested-word-budget",
+          "type": "word_count",
+          "status": "PASS",
+          "scope": "whitespace-separated words; not language-independent tokenization",
+          "observed": 31
+        }
+      ],
+      "rubric_status": "NOT_TESTED",
+      "has_verification_evidence": false,
+      "deviations": [
+        "24 tasks shared one conversation within each condition, rather than a fresh conversation per task.",
+        "Model sampling parameters and per-task token/latency telemetry were not exposed; model label is the session declaration, not independently authenticated."
+      ]
+    }
+  ],
+  "notice": "These are observations on the selected corpus, not evidence that all AI slop is removed. Imported outputs and judge identities are unauthenticated attestations. Structural checks do not establish factual, behavioral, or creative quality."
+}

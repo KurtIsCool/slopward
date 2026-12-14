@@ -1,0 +1,61 @@
+{
+  "cases": 6,
+  "positive_cases": 3,
+  "negative_controls": 3,
+  "true_positives": 4,
+  "false_positives": 1,
+  "false_negatives": 0,
+  "precision": 0.8,
+  "recall": 1.0,
+  "f1": 0.888888888888889,
+  "clean_case_false_alarm_rate": 0.3333333333333333,
+  "detail": [
+    {
+      "id": "clean",
+      "matched": [],
+      "false_positives": [],
+      "missed": []
+    },
+    {
+      "id": "placeholder",
+      "matched": [
+        "placeholder"
+      ],
+      "false_positives": [],
+      "missed": []
+    },
+    {
+      "id": "chat-leak",
+      "matched": [
+        "chat-leak"
+      ],
+      "false_positives": [],
+      "missed": []
+    },
+    {
+      "id": "legitimate-mention",
+      "matched": [],
+      "false_positives": [
+        "placeholder"
+      ],
+      "missed": []
+    },
+    {
+      "id": "quoted-code",
+      "matched": [],
+      "false_positives": [],
+      "missed": []
+    },
+    {
+      "id": "two-defects",
+      "matched": [
+        "chat-leak",
+        "placeholder"
+      ],
+      "false_positives": [],
+      "missed": []
+    }
+  ],
+  "notice": "Performance on this labeled corpus only. Undefined denominators are null. Validate on representative held-out project defects; avoid universal efficacy claims.",
+  "target_failures": []
+}

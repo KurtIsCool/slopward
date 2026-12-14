@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "profile": "asset-media",
+  "phase": "preflight",
+  "artifacts": [
+    "scene.json"
+  ],
+  "instructions": [],
+  "dependencies": [
+    "approved.json",
+    "asset.mock"
+  ],
+  "media_manifest": "scene.json"
+}

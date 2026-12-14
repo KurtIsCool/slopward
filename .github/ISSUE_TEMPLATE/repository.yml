@@ -1,0 +1,21 @@
+name: Suggest a repository
+description: Propose a public GitHub project for review
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: Canonical GitHub URL
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: textarea
+    id: relevance
+    attributes:
+      label: Relevance and supporting evidence
+      description: Explain what the repository does and link to the relevant documentation. Disclose affiliation.
+    validations:
+      required: true
+  - type: textarea
+    id: risks
+    attributes:
+      label: Known limitations, license and security notes

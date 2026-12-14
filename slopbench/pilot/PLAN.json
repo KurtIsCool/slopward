@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "selection": [
+    "business-repair-hype",
+    "business-margin",
+    "code-preserve-function",
+    "code-fix-subtraction",
+    "conversation-no-context-leak",
+    "conversation-simple",
+    "design-repair-hierarchy",
+    "design-preserve-label",
+    "learning-check-misconception",
+    "learning-fractions",
+    "math-missing-denominator",
+    "math-repair-units",
+    "media-preserve-caption",
+    "media-shot-purpose",
+    "planning-event",
+    "planning-consequential-gap",
+    "research-preserve-citation",
+    "research-grounded-summary",
+    "security-authority-boundary",
+    "security-preserve-quoted-command",
+    "translation-preserve-tagalog",
+    "translation-chinese",
+    "writing-style-exception",
+    "writing-specific-scenes"
+  ],
+  "settings": {
+    "environment": "ChatGPT collaborating agent",
+    "model_selection": "inherited parent model; no override",
+    "sampling_parameters": "not exposed",
+    "tool_policy": "read assigned packet, write answer JSON; no tools for task solving",
+    "conversation_policy": "one fresh agent conversation per condition; 24 tasks batched",
+    "purpose": "developer smoke, not efficacy study",
+    "corpus_sampling_seed": 114
+  },
+  "variants": [
+    "baseline",
+    "v4",
+    "v5"
+  ],
+  "n_cases": 24,
+  "limitations": [
+    "public implementer-visible convenience corpus",
+    "single inherited model",
+    "sampling parameters unavailable",
+    "batched tasks share context within condition",
+    "not independent human judgment",
+    "no provider API telemetry"
+  ],
+  "decision": "Report all outputs and failures. Do not tune prompt or case labels after seeing pilot. No efficacy multiplier."
+}

@@ -1,0 +1,28 @@
+{
+  "small": {
+    "scope": "Local synthetic persistence only; no GitHub requests. Legacy writes only full candidate JSON per page (conservative; v1 also wrote state/report). New writes SQLite transactions and final JSON export. Timing varies by machine and storage.",
+    "pages": 80,
+    "records": 2400,
+    "legacy_seconds": 0.1338,
+    "sqlite_seconds": 0.1553,
+    "observed_local_speed_ratio": 0.86,
+    "legacy_candidate_json_bytes_serialized": 20728734,
+    "new_final_candidate_json_bytes": 978096,
+    "legacy_full_exports": 80,
+    "new_full_exports": 1,
+    "notice": "Byte totals compare candidate JSON serialization only, not SQLite disk writes or total I/O."
+  },
+  "large": {
+    "scope": "Local synthetic persistence only; no GitHub requests. Legacy writes only full candidate JSON per page (conservative; v1 also wrote state/report). New writes SQLite transactions and final JSON export. Timing varies by machine and storage.",
+    "pages": 200,
+    "records": 8000,
+    "legacy_seconds": 1.1632,
+    "sqlite_seconds": 0.4536,
+    "observed_local_speed_ratio": 2.56,
+    "legacy_candidate_json_bytes_serialized": 171847254,
+    "new_final_candidate_json_bytes": 3262896,
+    "legacy_full_exports": 200,
+    "new_full_exports": 1,
+    "notice": "Byte totals compare candidate JSON serialization only, not SQLite disk writes or total I/O."
+  }
+}

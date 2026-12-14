@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "run_id": "74c1aa39f3d3feb717ce509188963d2670bc4138d4551b2c27aee2276ce7af78",
+  "spec": {
+    "schema": 1,
+    "nonce": "4c5cdfdf67ea18d223902e63",
+    "model": "inherited-gpt-6-astra-pro-agent",
+    "settings": {
+      "environment": "ChatGPT collaborating agent",
+      "model_selection": "inherited parent model; no override",
+      "sampling_parameters": "not exposed",
+      "tool_policy": "read assigned packet, write answer JSON; no tools for task solving",
+      "conversation_policy": "one fresh agent conversation per condition; 24 tasks batched",
+      "purpose": "developer smoke, not efficacy study",
+      "corpus_sampling_seed": 114
+    },
+    "settings_sha256": "0f87307e5d3c2683a57807b96bbea13d3691c64ecddf5a9cbaa7f9a8bfadd016",
+    "corpus_sha256": "9ff35cb252e61e845c99f09f3554b5b4f14798f3fbd0b13fcb84b624d855216e",
+    "corpus_visibility": "public",
+    "selected_case_ids": [
+      "writing-specific-scenes",
+      "writing-style-exception",
+      "code-fix-subtraction",
+      "code-preserve-function",
+      "research-grounded-summary",
+      "research-preserve-citation",
+      "math-repair-units",
+      "math-missing-denominator",
+      "design-repair-hierarchy",
+      "design-preserve-label",
+      "media-shot-purpose",
+      "media-preserve-caption",
+      "planning-event",
+      "planning-consequential-gap",
+      "learning-fractions",
+      "learning-check-misconception",
+      "translation-preserve-tagalog",
+      "translation-chinese",
+      "conversation-simple",
+      "conversation-no-context-leak",
+      "business-margin",
+      "business-repair-hype",
+      "security-preserve-quoted-command",
+      "security-authority-boundary"
+    ],
+    "split": "all",
+    "repeat": 1,
+    "variants": [
+      "baseline",
+      "v4",
+      "v5"
+    ],
+    "protocol_sha256": {
+      "baseline": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "v4": "5d9fdf9211720f1437cd42fa7b8a4ee164a8649cb1ce4e34460fc0e2d12c86ec",
+      "v5": "dc78b4780144f76ecd61ee6564f575ffc536faa587e1799cb3eb36012a41ec9b"
+    }
+  },
+  "cases_sha256": "64d2e276e785439178532646641097c2b8588edd3a2968179e3d9b1b7547e834",
+  "jobs_sha256": "9973e503b4e4002fdf94b3fad2bd5c0c43a3d623ed82170a5756f3ea0a0b11f6",
+  "notice": "These are observations on the selected corpus, not evidence that all AI slop is removed. Imported outputs and judge identities are unauthenticated attestations. Structural checks do not establish factual, behavioral, or creative quality.",
+  "execution": "NOT_RUN"
+}

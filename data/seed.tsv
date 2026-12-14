@@ -1,0 +1,160 @@
+repo	category	scope	evidence	source	description
+miqdadbadjuber/anti-slop	multi-domain	core	repository	-	Agent rules and delivery checks for UI, prose, and code.
+muris11/anti-ai-slop	multi-domain	core	repository	-	Domain-specific audits for design, accessibility, copy, motion, and implementation.
+misbahsy/anti-ai-slop	writing	core	repository	-	Multi-gate editing and sanitation workflow for prose.
+mowfxy/anti-slop	ui-design	core	repository	-	Website completeness and functional delivery checks; verify canonical owner before installation.
+waddle36/anti-ai-slop	multi-domain	core	repository	-	Cross-domain visual and writing pattern guide.
+molveau/skills	ui-design	core	repository	-	Design, motion, UX and delivery guidance including an anti-slop audit.
+kjmagnan1s/anti-slop	writing	core	repository	-	Voice-preserving editing with a corpus and regression checks.
+bdouble/anti-slop	writing	core	repository	-	Prose editing guidance and deterministic linter.
+DevgenX/slop-skills	agent-workflow	core	repository	-	Engineering, writing and design practices with verification references.
+eskayML/anti-slop	writing	core	repository	-	Register-aware prose rules and validator.
+ALVZ93/anti-slop	multi-domain	core	repository	-	Quality review guidance for software, visual design and content.
+dharmawan-id/anti-ai-slop	writing	core	repository	-	English and Indonesian editing standard, CLI and MCP interface.
+VernSG/anti-slop	code-pr	core	repository	-	Commit and pull request language hygiene.
+claudiusararu/unslop-ui-skill	ui-design	core	repository	-	Catalog of generic interface patterns and design alternatives.
+phcodesage/anti-slop-atlas	directories	core	repository	-	Index of frontend design skills and supporting resources.
+nyrthoughts/anti-slop-design	ui-design	core	repository	-	Combined design guidance, audits and installation tooling.
+peakoss/anti-slop	code-pr	core	repository	-	Configurable pull request quality checks; prefer report-only evaluation first.
+shannhk/avoid-slop	directories	core	repository	-	Directory of writing, frontend and code anti-slop projects.
+hardikpandya/stop-slop	writing	core	repository	-	Editing guidance for repetitive prose structures and filler.
+nattergabriel/unslop	multi-domain	core	repository	-	Preventive and diagnostic rules for copy, code, naming and UI.
+modem-dev/slop-scan	code-lint	core	repository	-	Static JavaScript and TypeScript checks with benchmark baselines.
+humanizer-tools/slop-humanizer	writing	core	repository	-	Combined editing patterns and self-review guidance.
+isatimur/de-slop	writing	core	repository	-	Meaning-preserving revision with explicit flags for unsupported claims.
+Studio-Groei/anti-slop	ui-design	core	repository	-	Iterative web design and taste curation workflow.
+flamehaven01/AI-SLOP-Detector	code-lint	core	topic	https://github.com/topics/slop-detector	Static analysis for stubs and inflated documentation.
+scanaislop/aislop	code-lint	core	topic	https://github.com/topics/ai-slop	Deterministic checks for duplication, dead code and unsafe implementation.
+seyedehsanhadi/sloptrim	writing-lint	core	topic	https://github.com/topics/ai-slop	Local prose pattern checker.
+manavmishra/ZeroSlop	writing	core	topic	https://github.com/topics/ai-slop	Writing cleanup skill and local tools.
+funboy322/avoid-ai-design	ui-design	core	topic	https://github.com/topics/ai-slop	Frontend audit and rewrite guidance with scanner.
+FeedHive/ai-slop-detector	writing-lint	core	topic	https://github.com/topics/ai-slop	Text pattern catalog and skill.
+ehmo/slopkit	writing	core	topic	https://github.com/topics/ai-slop	Editing shipped prose and agent communication.
+LeonardNJU/code-humanizer	code-lint	core	topic	https://github.com/topics/ai-slop	Behavior-preserving cleanup of generated code.
+buildomator/buildomator	agent-workflow	core	topic	https://github.com/topics/ai-slop	Plan, implement, verify and record development work.
+superdesigndev/superdesign-prompts	ui-design	core	topic	https://github.com/topics/ai-slop	Reference prompts for frontend design direction.
+Leonxlnx/taste-skill	ui-design	core	topic	https://github.com/topics/anti-slop	Art direction and browser-based design checks.
+pbakaus/impeccable	ui-design	core	topic	https://github.com/topics/anti-slop	Design review, iteration and generic-pattern detection.
+mocasus/unprompted	ui-design	core	topic	https://github.com/topics/anti-slop	Design generation with accessibility and evidence gates.
+jalaalrd/anti-ai-slop-writing	writing	core	topic	https://github.com/topics/anti-slop	Generation-time writing constraints.
+educlopez/ui-craft	ui-design	core	topic	https://github.com/topics/anti-slop	Design engineering guidance for coding agents.
+antfu/eslint-plugin-slop	code-lint	core	topic	https://github.com/topics/anti-slop	ESLint checks targeting poor generated code patterns.
+AThevon/genjutsu	motion-creative	core	topic	https://github.com/topics/anti-ai-slop	Interaction, animation and motion-design skills.
+thakur698/universal-ui-skills	ui-design	core	topic	https://github.com/topics/antislop	Web and mobile design and visual QA guidance.
+aint/ai	agent-workflow	core	topic	https://github.com/topics/antislop	Productivity-oriented agent setup targeting low-quality output.
+Nagacash/social-post-forge	writing	core	topic	https://github.com/topics/antislop	Content repurposing and editorial checks for social posts.
+mgiovani/stopslop	multi-domain	core	topic	https://github.com/topics/ai-slop-detector	Static checks across code, prose, styling and imagery.
+markstent/slop-chips	writing	core	topic	https://github.com/topics/ai-slop-detector	Plain-language editing of common AI-like patterns.
+zSofisticated/ai-slop-detector-gem	writing	core	topic	https://github.com/topics/ai-slop-detector	Prompt-based draft critique and revision.
+apurvrdx1/tagore	writing	core	topic	https://github.com/topics/anti-slop?l=shell&o=asc&s=updated	Prose pattern catalog and scoring rubric.
+Jondolf/ai-commit-check	code-pr	adjacent	topic	https://github.com/topics/anti-slop?l=shell&o=asc&s=updated	Detects AI-related commit metadata; not a code quality verdict.
+mud-mos23/nstup-taste	ui-design	core	topic	https://github.com/topics/anti-slop?l=shell&o=asc&s=updated	Guidance against templated web aesthetics.
+Wakelock/uSloplist	filtering	core	topic	https://github.com/topics/ai-slop-detection?o=desc&s=updated	Browser rules targeting AI and spam content.
+jv-k/deslopper	writing-lint	core	topic	https://github.com/topics/ai-slop-detection?o=desc&s=updated	Deterministic linter for prose patterns.
+acf1210/bureau	motion-creative	core	topic	https://github.com/topics/anti-ai-slop?o=desc&s=updated	Reference-driven design exploration and review workflow.
+erenthedeveloper0/form-and-force	motion-creative	core	topic	https://github.com/topics/anti-ai-slop?s=updated	Creative direction, web motion and design audits.
+yckonnnnn/zack-design-skills	ui-design	core	topic	https://github.com/topics/anti-ai-slop?s=updated	Chinese-language interface design skills and review criteria.
+Stevoisiak/Stevos-AI-Blocklist	filtering	core	repository	-	Filter rules for AI-labeled content and generative features.
+yureitzk/human-first-search	filtering	core	repository	-	Search result filters and date controls.
+Deaeath/stop-the-slop	filtering	core	repository	-	Local YouTube channel flagging extension.
+ravsau/awesome-ai-slop-removal	directories	core	repository	-	Index and taxonomy for editing, detecting and preventing slop.
+SMSD75/SynthScope	media-detection	adjacent	repository	-	Image and video detector comparison and benchmarking.
+Protogy-Labs/sidearmDRM	provenance	adjacent	repository	-	Media protection, similarity detection and provenance tools.
+MatrixA/aicheck	media-detection	adjacent	repository	-	Offline metadata and watermark inspection for media.
+umarmsharif/ai-presentation-builder	documents-slides	core	repository	-	Presentation construction with render-tested patterns and design QA.
+jhuse25/anti-slop-design-skills	documents-slides	core	repository	-	Design and editorial review for web, decks and documents.
+Mo-Awadalla/anti-slop	code-lint	core	repository	-	Evidence-led diagnosis and bounded refactoring workflow.
+StartupBros-com/ai-anti-slop	filtering	core	repository	-	X reply and account filtering; lists are not proof of authorship.
+iCodeCraft/anti-slop	code-pr	core	repository	-	Small-diff engineering, security and PR review skills.
+coderbuzz/agent-toolkit	agent-workflow	core	repository	-	Agent toolkit incorporating anti-slop guidance and verification.
+zhuyansen/awesome-humanizer-skills	directories	core	repository	-	Large multilingual index of humanization and anti-slop skills.
+s04/awesome-anti-slop	directories	core	repository	-	Writing skills, prompts and research index.
+MrSpideyNihal/FixMySlop	multi-domain	core	repository	-	Static UI and code checks with agent-oriented repair reports.
+laylavish/uBlockOrigin-HUGE-AI-Blocklist	filtering	core	repository	-	Curated filters for AI imagery sites in search results.
+jared-the-automator/d-slop	filtering	core	repository	-	Browser text filtering and provenance signals.
+jhpacker/slopguard	media-detection	core	repository	-	Local image labeling based on metadata and classifiers.
+dxhou/AI-Generated-Video-Detection	directories	adjacent	repository	-	Survey and bibliography of synthetic video detection methods.
+ant-research/Awesome-AIGC-Image-Video-Detection	directories	adjacent	repository	-	Research directory for synthetic media detection.
+aglio-lab/ai-evaluation-tools	directories	adjacent	repository	-	Directory of evaluation and factuality methods.
+hi-paris/FakeParts	media-detection	adjacent	repository	-	Benchmark and detector adapters for manipulated video regions.
+OWASP/AISVS	fact-eval	adjacent	repository	-	AI security verification standard with model-behavior guidance.
+DharambirAgrawal/LLM-hallucination-Research	fact-eval	adjacent	repository	-	Local experiments comparing factuality and consistency methods.
+mutual-solutions/c2pa-hub	provenance	adjacent	repository	-	C2PA-validated media search and test assets.
+Shad107/ai-hallucination-benchmarks	directories	adjacent	repository	-	Index of hallucination studies and benchmarks.
+contentauth/c2patool	provenance	adjacent	repository	-	CLI for displaying and adding signed media manifests.
+AdrianCeja/c2pa-inspector	provenance	adjacent	repository	-	Desktop UI for inspecting Content Credentials.
+AdrianCeja/c2pa-web	provenance	adjacent	repository	-	Browser-local Content Credentials inspector.
+encypherai/encypher-c2pa	provenance	adjacent	repository	-	Verification-oriented C2PA SDK.
+Vipulvh12/hallucination-detection-framework	fact-eval	adjacent	repository	-	Research combining consistency and evidence-based checking.
+thanhauco/hallucination-detection	fact-eval	adjacent	repository	-	Experimental hallucination detection pipeline.
+shoegazerstella/ai-music-detector	audio-detection	adjacent	repository	-	Research ensemble for synthetic music classification.
+Vchitect/VBench	media-quality	adjacent	repository	-	Video generation evaluation dimensions and benchmarks.
+lynote-ai/ai-image-detector	media-detection	adjacent	repository	-	Probabilistic synthetic image detector and reports.
+lynote-ai/ai-text-detector	text-detection	adjacent	index	https://github.com/lynote-ai/ai-image-detector	Related AI text detection project linked by the image detector.
+lynote-ai/humanize-text	writing	core	index	https://github.com/lynote-ai/ai-image-detector	Related text editing project linked by the image detector.
+wehnnit/anti-slop	agent-workflow	core	repository	-	Local orchestration dashboard for multiple coding agents.
+yjtlab/awesome-aigc-image-detection	directories	adjacent	repository	-	Survey index for synthetic image detection papers and datasets.
+TegarTheGreat/SuperMD	multi-domain	core	repository	-	Composable profession-specific quality prompts.
+NinaSo/ai-music-detector	audio-detection	adjacent	repository	-	Prototype combining audio embeddings and spectral features.
+lucadagati/ai-text-detector	text-detection	adjacent	repository	-	Academic-text detector research and highlighting tools.
+yoselabs/agent-harness	agent-workflow	core	repository	-	Deterministic infrastructure and development hygiene checks.
+Vegoni/music-forensics	audio-detection	adjacent	repository	-	Audio metadata and spectral inspection CLI.
+jasp-nerd/robust-ai-text-detection	text-detection	adjacent	repository	-	Robustness experiments for generated-text detection.
+liyih/IAPL	media-detection	adjacent	repository	-	Research implementation for generalizable synthetic image detection.
+cianbond/ai-music-detector	audio-detection	adjacent	repository	-	Music detector trained on spectral representations.
+blader/humanizer	writing	core	index	https://github.com/shannhk/avoid-slop	Prose pattern review and voice-aware revision.
+mshumer/unslop	model-research	core	index	https://github.com/s04/awesome-anti-slop	Empirical profiling of recurring model defaults.
+conorbronsdon/avoid-ai-writing	writing	core	index	https://github.com/s04/awesome-anti-slop	Writing audit and rewrite with voice profiles.
+petergyang/no-ai-slop	writing	core	index	https://github.com/bdouble/anti-slop	Editorial diagnosis of formulaic prose structures.
+aashaexo/soundshuman	writing-lint	core	index	https://github.com/shannhk/avoid-slop	Rule-based writing quality checks and CI integration.
+dmmulroy/anti-slop	code-lint	core	index	https://github.com/ravsau/awesome-ai-slop-removal	Oxlint-based checks against problematic JS and TS patterns.
+Nutlope/hallmark	ui-design	core	index	https://github.com/ravsau/awesome-ai-slop-removal	Design skill with visual checks for frontend output.
+heydamir/unslop	ui-design	core	index	https://github.com/nyrthoughts/anti-slop-design	Ordered frontend redesign passes.
+anthropics/skills	ui-design	adjacent	index	https://github.com/nyrthoughts/anti-slop-design	Includes a frontend design skill; repository has broader scope.
+elayadesign/ai-design-skills	ui-design	core	index	https://github.com/nyrthoughts/anti-slop-design	Constraint-driven landing-page design guidance.
+Trystan-SA/claude-design-system-prompt	ui-design	core	index	https://github.com/ravsau/awesome-ai-slop-removal	Design system prompt incorporating accessibility guidance.
+yetone/kill-ai-slop	ui-design	core	index	https://github.com/ravsau/awesome-ai-slop-removal	Visual and copy pattern field guide.
+Gesso-Build/skills	ui-design	core	index	https://github.com/ravsau/awesome-ai-slop-removal	Deterministic HTML and CSS design checks.
+rsionnach/sloppylint	code-lint	core	index	https://github.com/ravsau/awesome-ai-slop-removal	Python code overengineering and hallucination-pattern checks.
+distil-labs/distil-ai-slop-detector	text-detection	core	index	https://github.com/ravsau/awesome-ai-slop-removal	Local browser-based text classifier.
+SicariusSicariiStuff/SLOP_Detector	model-research	core	index	https://github.com/ravsau/awesome-ai-slop-removal	Dictionary-based text and training-data filtering.
+gouwsxander/slop-detector	text-detection	core	index	https://github.com/ravsau/awesome-ai-slop-removal	Detector implementation and walkthrough.
+ctkrug/tellsign	writing-lint	core	index	https://github.com/ravsau/awesome-ai-slop-removal	In-browser phrase and style highlighter.
+epoko77-ai/im-not-ai	writing	core	index	https://github.com/zhuyansen/awesome-humanizer-skills	Korean-language prose cleanup skill.
+ormeilu/avoid-ai-writing-russian	writing	core	index	https://github.com/zhuyansen/awesome-humanizer-skills	Russian-language writing pattern review.
+techwithtk/nopurple	writing	core	index	https://github.com/zhuyansen/awesome-humanizer-skills	Listed as a slop detector; inspect upstream scope before use.
+ameenmo/humanize-skill	writing	core	index	https://github.com/s04/awesome-anti-slop	Editing for clarity and purpose alongside pattern cleanup.
+davidamitchell/Skills	writing	core	index	https://github.com/s04/awesome-anti-slop	Includes a writing checklist for filler and predictable transitions.
+davidcogan/avoid-ai-writing	writing	core	index	https://github.com/s04/awesome-anti-slop	Editing skill emphasizing preservation of claim boundaries.
+firemonster612/human-writing-skill	writing	core	index	https://github.com/s04/awesome-anti-slop	Writing rhythm and register guidance.
+hannsxpeter/humanizer	writing	core	index	https://github.com/s04/awesome-anti-slop	Editing guided by a supplied writing sample.
+Daguilar0123/ai-writing-skill-field-guide	directories	core	index	https://github.com/s04/awesome-anti-slop	Survey of writing skills and evaluation materials.
+NousResearch/autonovel	writing	adjacent	index	https://github.com/s04/awesome-anti-slop	Includes prose-pattern reference for fiction.
+sam-paech/auto-antislop	model-research	core	index	https://github.com/s04/awesome-anti-slop	Model-specific phrase profiling and preference-data pipeline.
+contentauth/c2pa-rs	provenance	adjacent	index	https://github.com/contentauth	Rust SDK for C2PA.
+contentauth/c2pa-python	provenance	adjacent	index	https://github.com/contentauth	Python interface to C2PA tooling.
+contentauth/c2pa-js	provenance	adjacent	index	https://github.com/contentauth	JavaScript C2PA tooling.
+contentauth/c2pa-cpp	provenance	adjacent	index	https://github.com/contentauth	C++ C2PA interface.
+contentauth/c2pa-android	provenance	adjacent	index	https://github.com/orgs/contentauth/repositories	Android C2PA SDK.
+potsawee/selfcheckgpt	fact-eval	adjacent	index	https://github.com/DharambirAgrawal/LLM-hallucination-Research	Sampling-consistency approach to hallucination detection.
+cvs-health/uqlm	fact-eval	adjacent	index	https://github.com/DharambirAgrawal/LLM-hallucination-Research	Uncertainty estimation and consistency methods.
+Liyan06/MiniCheck	fact-eval	adjacent	index	https://github.com/DharambirAgrawal/LLM-hallucination-Research	Sentence-level grounding evaluation.
+tingofurro/summac	fact-eval	adjacent	index	https://github.com/DharambirAgrawal/LLM-hallucination-Research	Document-summary consistency evaluation.
+yuh-zha/AlignScore	fact-eval	adjacent	index	https://github.com/DharambirAgrawal/LLM-hallucination-Research	Information alignment metric.
+MrZoyo/deslop-GPT	code-lint	core	index	https://dislop.com/awesome/	Cleanup guidance targeting unnecessary code and tests.
+ComplexDataLab/OpenFakeDemo	media-detection	adjacent	index	https://github.com/jhpacker/slopguard	Image classifier referenced by SlopGuard.
+Quegenx/agent-skills	multi-domain	core	repository	https://github.com/Quegenx/agent-skills/blob/main/skills/anti-ai-slop/anti-slop/SKILL.md	Cross-domain routing for writing, marketing copy, UI and software reviews.
+adewale/anti-slop-writing	writing	core	repository	https://github.com/adewale/anti-slop-writing/blob/main/skills/anti-slop-writing/SKILL.md	Editorial review guidance for launch copy, technical prose and presentations.
+MengTo/Skills	ui-design	core	repository	https://github.com/MengTo/Skills/blob/main/agent-skills/ui/no-ai-design-slop/SKILL.md	Contains a UI review skill that evaluates generic defaults against established direction.
+SkeinLLC/anti-slop	writing-lint	core	repository	https://github.com/SkeinLLC/anti-slop	Local CLI and editor extension for prose pattern diagnostics.
+gretchenfitze/anti-slop	code-lint	core	repository	https://github.com/gretchenfitze/anti-slop	Read-only TypeScript and React audit followed by staged quality-check rollout.
+mdlamar/ASD-STE100	writing-lint	core	repository	https://github.com/mdlamar/ASD-STE100	Simplified technical English guidance and a linter for agent-authored documentation.
+romanticamaj/awesome-ui-motion-skills	directories	core	repository	https://github.com/romanticamaj/awesome-ui-motion-skills	Index of interface animation, design and visual craft tools.
+Ryuketsukami/ste-plain-writing	writing-lint	core	repository	https://github.com/Ryuketsukami/ste-plain-writing	Technical writing skill with deterministic diagnostics.
+ausrine-labs/anti-slop-kit	writing-lint	core	repository	https://github.com/ausrine-labs/anti-slop-kit	Editorial rules, before-and-after examples and a Python scanner.
+Tillerdawg/AI-Slop-Detector-Browser-Extension	filtering	core	repository	https://github.com/Tillerdawg/AI-Slop-Detector-Browser-Extension	Local browser extension assessing public video metadata; heuristic only.
+Override92/AiSList	filtering	core	repository	https://github.com/Override92/AiSList	Community-maintained YouTube filtering lists; membership is not proof.
+mrlancelot/ai-slop-blocker	filtering	core	repository	https://github.com/mrlancelot/ai-slop-blocker	YouTube browser filter relying on platform synthetic-content disclosures.
+flornkm/slop-detector	filtering	core	repository	https://github.com/flornkm/slop-detector	Experimental local browser probe for stylistic patterns.
+hayattcodes/Slop-Detector	ui-design	core	repository	https://github.com/hayattcodes/Slop-Detector	Computed-style and DOM diagnostics for generic website patterns.
+AgriciDaniel/anti-slop	multi-domain	core	repository	https://github.com/AgriciDaniel/anti-slop	Substance-defect checks across prose, software and documents; does not classify authorship.

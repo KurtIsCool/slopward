@@ -1,0 +1,42 @@
+{
+  "version": "4.0.0",
+  "snapshot": "2026-12-12",
+  "curated_entries": 159,
+  "candidate_entries": 730,
+  "additional_candidates": 676,
+  "distinct_repository_names": 835,
+  "repository_queries": 352,
+  "code_queries": 108,
+  "readme_indexes": 14,
+  "profiles": 12,
+  "quality_gates_across_profiles": 112,
+  "test_count": 94,
+  "test_status": "PASS",
+  "checks": [
+    "94 local tests passed, including generic profile names, exact prompt CLI output, flexible aspect ratio and real FFmpeg fixtures",
+    "catalog and browser freshness",
+    "all-case and validation-split synthetic benchmark regenerated",
+    "local cache benchmark regenerated",
+    "generic media example report and dashboard regenerated",
+    "personal project terminology removed from package"
+  ],
+  "limitations": [
+    "No prompt can guarantee elimination of all AI defects. Standalone prompt effectiveness has not been independently measured across AI providers or on real tasks.",
+    "835 distinct repository names, including 676 additional unreviewed candidates; no exhaustive GitHub claim.",
+    "Six pinned upstream README observations; zero approved tools, no third-party runtime audit.",
+    "32 synthetic benchmark cases for deterministic tooling, not a benchmark of AI-generated content or the prompt; text heuristics remain advisory.",
+    "Direct REST crawl and remote CI not live-tested; Docker isolation unavailable; no native production application integrations or independent visual critic.",
+    "No remote repository published."
+  ],
+  "name": "Slopward",
+  "release_type": "Universal prompt-first quality protocol with optional evidence-based tooling",
+  "first_party_adapters": 10,
+  "inspected_upstreams": 6,
+  "approved_upstreams": 0,
+  "synthetic_benchmark_cases": 32,
+  "synthetic_true_positives": 21,
+  "synthetic_false_positives": 2,
+  "synthetic_false_negatives": 0,
+  "prompt_file": "SLOPWARD.txt",
+  "prompt_sha256": "5d9fdf9211720f1437cd42fa7b8a4ee164a8649cb1ce4e34460fc0e2d12c86ec"
+}

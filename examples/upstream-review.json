@@ -1,0 +1,16 @@
+{
+  "repo": "OWNER/REPO",
+  "commit": null,
+  "role": "specific defect this tool should prevent or detect",
+  "source_files_inspected": [],
+  "license_review": "NOT_TESTED",
+  "permissions_review": "NOT_TESTED",
+  "dependency_review": "NOT_TESTED",
+  "baseline_results": null,
+  "candidate_results": null,
+  "runtime_and_context_cost": null,
+  "known_false_positives": [],
+  "conflicting_rules": [],
+  "decision": "NOT_TESTED",
+  "rationale": "Complete this record only with actual evidence. This is an empty template, not an endorsement."
+}

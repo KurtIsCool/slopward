@@ -1,0 +1,54 @@
+name: Slopward release artifacts
+
+"on":
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Check generated catalog
+        run: python scripts/catalog.py --check
+      - name: Check generated browser
+        run: python scripts/browser_catalog.py --check
+      - name: Check generated start page
+        run: python scripts/start_page.py --check
+      - name: Check publication files and manifest
+        run: python scripts/release_check.py
+      - name: Run software tests
+        run: python -m unittest discover -s tests -v
+      - name: Validate public task corpus
+        run: python slopward.py bench validate
+      - name: Validate knowledge records
+        run: python slopward.py knowledge validate
+      - name: Build release files
+        run: python scripts/package_release.py --output-dir dist
+      - name: Upload files for review
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: slopward-release-${{ github.run_id }}
+          path: |
+            dist/*.zip
+            dist/SHA256SUMS
+          if-no-files-found: error
+          retention-days: 30
+      - name: Explain publication status
+        shell: python
+        run: |
+          import os
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as handle:
+              handle.write('Release files are attached to this workflow run for review. This workflow does not create a tag, publish a GitHub Release, or deploy a site. See docs/RELEASE-CHECKLIST.md before publishing.\n')
